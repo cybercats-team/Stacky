@@ -18,8 +18,8 @@ public:
     public:
         operator bool() { return nullptr != m_item; }
         Item& operator*() { return m_item->value; }
-        Iterator Next() { return Iterator(*this ? nullptr : m_item->next); }
-        Iterator Prev() { return Iterator(*this ? nullptr : m_item->prev); }
+        Iterator Next() { return Iterator(*this ? m_item->next : nullptr); }
+        Iterator Prev() { return Iterator(*this ? m_item->prev : nullptr); }
     private:
         explicit Iterator(ListItem* item = nullptr) : m_item(item) {}
         ListItem* m_item = nullptr;
@@ -125,6 +125,8 @@ public:
         
         if (nullptr == (m_head = head_next)) {
             m_tail = nullptr;
+        } else {
+            m_head->prev = nullptr;
         }
 
         return Head();
@@ -137,6 +139,8 @@ public:
 
         if (nullptr == (m_tail = tail_prev)) {
             m_head = nullptr;
+        } else {
+            m_tail->next = nullptr;
         }
 
         return Tail();
