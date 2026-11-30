@@ -5,6 +5,7 @@
   </Configurations>
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
+    <File Path="Banner.svg" />
     <File Path="License.md" />
     <File Path="Readme.md" />
   </Folder>
