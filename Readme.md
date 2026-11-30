@@ -1,4 +1,4 @@
-![Stacky](./banner.svg)
+![Stacky](./Banner.svg)
 
 A lightweight container library for embedded projects
 
