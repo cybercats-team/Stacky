@@ -8,4 +8,5 @@ A lightweight container library for embedded projects
 
 ## Contains
 
-- StackAlloc - an malloc/free manager replacement working with equal data blocks of specific type
+- `StackAlloc` - an malloc/free manager replacement working with equal data blocks of specific type
+- `LinkedList` - double linked list implementation. Uses `StackAlloc` to allocate items.
