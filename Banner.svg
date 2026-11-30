@@ -1,30 +1,18 @@
-<svg xmlns="http://w3.org" width="380" height="260" viewBox="0 0 380 260">
-  <style>
-    .ascii {
-      font-family: 'DejaVu Sans Mono', 'Consolas', 'Courier New', monospace;
-      font-size: 14px;
-      line-height: 16px;
-      white-space: pre;
-      fill: #1f2328;
-    }
-    @media (prefers-color-scheme: dark) {
-      .ascii {
-        fill: #e6edf3;
-      }
-    }
-  </style>
-  <text x="10" y="24" class="ascii" xml:space="preserve">o═══o══════o════════════o══════o═══o</text>
-  <text x="10" y="40" class="ascii" xml:space="preserve">║   │      │            │      │   ║</text>
-  <text x="10" y="56" class="ascii" xml:space="preserve">╠═══╪══════╧═════╤══════╧══════╪═══╣</text>
-  <text x="10" y="72" class="ascii" xml:space="preserve">║  _____ _             _           ║</text>
-  <text x="10" y="88" class="ascii" xml:space="preserve">║ / ____| |           | |          ║</text>
-  <text x="10" y="104" class="ascii" xml:space="preserve">║| (___ | |_ __ _  ___| | ___   _  ║</text>
-  <text x="10" y="120" class="ascii" xml:space="preserve">║ \___ \| __/ _` |/ __| |/ / | | | ║</text>
-  <text x="10" y="136" class="ascii" xml:space="preserve">║ ____) | || (_| | (__|   &lt;| |_| | ║</text>
-  <text x="10" y="152" class="ascii" xml:space="preserve">║|_____/ \__\__,_|\___|_|\_\\__, | ║</text>
-  <text x="10" y="168" class="ascii" xml:space="preserve">║                            __/ | ║</text>
-  <text x="10" y="184" class="ascii" xml:space="preserve">║                           |___/  ║</text>
-  <text x="10" y="200" class="ascii" xml:space="preserve">╠═══╪══════╤═════╧══════╤══════╪═══╣</text>
-  <text x="10" y="216" class="ascii" xml:space="preserve">║   │      │            │      │   ║</text>
-  <text x="10" y="232" class="ascii" xml:space="preserve">o═══o══════o════════════o══════o═══o</text>
+<svg xmlns="http://w3.org" width="380" height="250" viewBox="0 0 380 250" fill="none">
+    <g font-family="DejaVu Sans Mono, Consolas, Courier New, monospace" font-size="14" fill="#7d8590">
+        <text x="10" y="24" xml:space="preserve">o═══o══════o════════════o══════o═══o</text>
+        <text x="10" y="40" xml:space="preserve">║   │      │            │      │   ║</text>
+        <text x="10" y="56" xml:space="preserve">╠═══╪══════╧═════╤══════╧══════╪═══╣</text>
+        <text x="10" y="72" xml:space="preserve">║  _____ _             _           ║</text>
+        <text x="10" y="88" xml:space="preserve">║ / ____| |           | |          ║</text>
+        <text x="10" y="104" xml:space="preserve">║| (___ | |_ __ _  ___| | ___   _  ║</text>
+        <text x="10" y="120" xml:space="preserve">║ \___ \| __/ _` |/ __| |/ / | | | ║</text>
+        <text x="10" y="136" xml:space="preserve">║ ____) | || (_| | (__|   &lt;| |_| | ║</text>
+        <text x="10" y="152" xml:space="preserve">║|_____/ \__\__,_|\___|_|\_\\__, | ║</text>
+        <text x="10" y="168" xml:space="preserve">║                            __/ | ║</text>
+        <text x="10" y="184" xml:space="preserve">║                           |___/  ║</text>
+        <text x="10" y="200" xml:space="preserve">╠═══╪══════╤═════╧══════╤══════╪═══╣</text>
+        <text x="10" y="216" xml:space="preserve">║   │      │            │      │   ║</text>
+        <text x="10" y="232" xml:space="preserve">o═══o══════o════════════o══════o═══o</text>
+    </g>
 </svg>
