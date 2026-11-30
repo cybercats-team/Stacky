@@ -46,10 +46,11 @@ namespace LinkedList_Tests {
         LinkedList<uint16_t> list(mock);
         
         LinkedList<uint16_t>::ListItem item_mock[3];
-        EXPECT_CALL(mock, Alloc())
-            .WillOnce(Return(item_mock))
-            .WillOnce(Return(&item_mock[1]))
-            .WillOnce(Return(&item_mock[2]));
+        uint16_t index = 0;
+        
+        EXPECT_CALL(mock, Alloc()).Times(3).WillRepeatedly([&item_mock, &index]() {
+            return &item_mock[index++];
+        });        
         
         list.Append(3);
         list.Prepend(1);
@@ -64,21 +65,19 @@ namespace LinkedList_Tests {
         LinkedList<uint16_t> list(mock);
 
         LinkedList<uint16_t>::ListItem item_mock[4];
-        EXPECT_CALL(mock, Alloc())
-            .WillOnce(Return(item_mock))
-            .WillOnce(Return(&item_mock[1]))
-            .WillOnce(Return(&item_mock[2]))
-            .WillOnce(Return(&item_mock[3]));
+        uint16_t index = 0;
 
-        list.Append(1);
-        list.Append(2);
-        list.Append(3);
-        list.Append(4);
+        EXPECT_CALL(mock, Alloc()).Times(4).WillRepeatedly([&item_mock, &index]() {
+            return &item_mock[index++];
+        });
 
-        EXPECT_CALL(mock, Free(item_mock)).Times(1);
-        EXPECT_CALL(mock, Free(&item_mock[1])).Times(1);
-        EXPECT_CALL(mock, Free(&item_mock[2])).Times(1);
-        EXPECT_CALL(mock, Free(&item_mock[3])).Times(1);
+        for (int i = 0; i < 4; ++i) {            
+            list.Append(1 + i);
+        }
+
+        for (int i = 0; i < 4; ++i) {
+            EXPECT_CALL(mock, Free(&item_mock[i])).Times(1);
+        }
 
         list.DeleteAndPrev(list.Tail().Prev());
         list.DeleteAndNext(list.Head().Next());
@@ -94,21 +93,19 @@ namespace LinkedList_Tests {
         auto list_ptr = std::make_unique<LinkedList<uint16_t>>(mock);
 
         LinkedList<uint16_t>::ListItem item_mock[4];
-        EXPECT_CALL(mock, Alloc())
-            .WillOnce(Return(item_mock))
-            .WillOnce(Return(&item_mock[1]))
-            .WillOnce(Return(&item_mock[2]))
-            .WillOnce(Return(&item_mock[3]));
+        uint16_t index = 0;
 
-        list_ptr->Append(1);
-        list_ptr->Append(2);
-        list_ptr->Append(3);
-        list_ptr->Append(4);
+        EXPECT_CALL(mock, Alloc()).Times(4).WillRepeatedly([&item_mock, &index]() {
+            return &item_mock[index++];
+        });
 
-        EXPECT_CALL(mock, Free(item_mock)).Times(1);
-        EXPECT_CALL(mock, Free(&item_mock[1])).Times(1);
-        EXPECT_CALL(mock, Free(&item_mock[2])).Times(1);
-        EXPECT_CALL(mock, Free(&item_mock[3])).Times(1);        
+        for (int i = 0; i < 4; ++i) {
+            list_ptr->Append(1 + i);
+        }
+
+        for (int i = 0; i < 4; ++i) {
+            EXPECT_CALL(mock, Free(&item_mock[i])).Times(1);
+        }
 
         list_ptr.reset();
     }

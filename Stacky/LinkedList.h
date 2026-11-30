@@ -183,9 +183,9 @@ private:
 
     inline Iterator Create(const Item& value) {
         auto* item = m_alloc.Alloc();
-        m_size++;
 
         if (nullptr != item) {
+            m_size++;
             item->value = value;
         }
 
