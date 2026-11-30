@@ -127,7 +127,7 @@ public:
             return it;
         }
 
-        auto& item = iterator.m_item;
+        auto& item = it.m_item;
 
         item->prev = before_item->prev;
         item->next = before_item;
@@ -140,6 +140,7 @@ public:
         auto* head_next = m_head->next;
 
         m_alloc.Free(m_head);
+        m_size--;
         
         if (nullptr == (m_head = head_next)) {
             m_tail = nullptr;
@@ -154,6 +155,7 @@ public:
         auto* tail_prev = m_tail->prev;
 
         m_alloc.Free(m_tail);
+        m_size--;
 
         if (nullptr == (m_tail = tail_prev)) {
             m_head = nullptr;
@@ -217,6 +219,7 @@ private:
 
         m_head = it.m_item;
         m_tail = m_head;
+        return true;
     }
 
     inline void Delete(Iterator& it) {
