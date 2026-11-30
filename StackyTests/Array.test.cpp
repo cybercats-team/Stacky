@@ -8,11 +8,11 @@ protected:
 };
 
 namespace Array_Tests {
+    using namespace Stacky;
 
     // Valid scenarios
-
     TEST_F(Array_Fixtures, DefaultConstructionStartsEmpty) {
-        Stacky::Array<int, 4> array;
+        Array<int, 4> array;
 
         EXPECT_EQ(uint16_t{ 0 }, array.Size());
         EXPECT_EQ(uint16_t{ 4 }, array.Available());
@@ -23,7 +23,7 @@ namespace Array_Tests {
     }
 
     TEST_F(Array_Fixtures, PushBackAddsElementsInOrder) {
-        Stacky::Array<int, 4> array;
+        Array<int, 4> array;
 
         array.PushBack(10);
         array.PushBack(20);
@@ -40,7 +40,7 @@ namespace Array_Tests {
     }
 
     TEST_F(Array_Fixtures, PushBackStoresCopyOfElement) {
-        Stacky::Array<int, 2> array;
+        Array<int, 2> array;
 
         int value = 42;
         array.PushBack(value);
@@ -51,7 +51,7 @@ namespace Array_Tests {
     }
 
     TEST_F(Array_Fixtures, ElementAccessorsReturnCorrectElements) {
-        Stacky::Array<int, 3> array;
+        Array<int, 3> array;
 
         array.PushBack(10);
         array.PushBack(20);
@@ -64,14 +64,14 @@ namespace Array_Tests {
         EXPECT_EQ(22, array.At(1));
 
         // Const operator[] and At().
-        const Stacky::Array<int, 3>& const_array = array;
+        const Array<int, 3>& const_array = array;
 
         EXPECT_EQ(11, const_array[0]);
         EXPECT_EQ(22, const_array.At(1));
     }
 
     TEST_F(Array_Fixtures, BackReturnsLastElementByReference) {
-        Stacky::Array<int, 3> array;
+        Array<int, 3> array;
 
         array.PushBack(10);
         array.PushBack(20);
@@ -80,13 +80,13 @@ namespace Array_Tests {
 
         EXPECT_EQ(42, array.Back());
 
-        const Stacky::Array<int, 3>& const_array = array;
+        const Array<int, 3>& const_array = array;
 
         EXPECT_EQ(42, const_array.Back());
     }
 
     TEST_F(Array_Fixtures, HasReturnsTrueOnlyForExistingElements) {
-        Stacky::Array<int, 3> array;
+        Array<int, 3> array;
 
         EXPECT_FALSE(array.Has(0));
 
@@ -102,7 +102,7 @@ namespace Array_Tests {
     }
 
     TEST_F(Array_Fixtures, PopBackRemovesLastElement) {
-        Stacky::Array<int, 3> array;
+        Array<int, 3> array;
 
         array.PushBack(10);
         array.PushBack(20);
@@ -122,7 +122,7 @@ namespace Array_Tests {
     }
 
     TEST_F(Array_Fixtures, ClearRemovesAllElements) {
-        Stacky::Array<int, 3> array;
+        Array<int, 3> array;
 
         array.PushBack(10);
         array.PushBack(20);
@@ -139,9 +139,8 @@ namespace Array_Tests {
     }
 
     // Error handling / invalid operations
-
     TEST_F(Array_Fixtures, PushBackOnFullArrayDoesNothing) {
-        Stacky::Array<int, 2> array;
+        Array<int, 2> array;
 
         array.PushBack(10);
         array.PushBack(20);
@@ -160,7 +159,7 @@ namespace Array_Tests {
     }
 
     TEST_F(Array_Fixtures, PopBackOnEmptyArrayDoesNothing) {
-        Stacky::Array<int, 2> array;
+        Array<int, 2> array;
 
         array.PopBack();
 
@@ -178,9 +177,8 @@ namespace Array_Tests {
     }
 
     // Edge cases
-
     TEST_F(Array_Fixtures, CapacityOneArray) {
-        Stacky::Array<int, 1> array;
+        Array<int, 1> array;
 
         EXPECT_EQ(uint16_t{ 0 }, array.Size());
         EXPECT_EQ(uint16_t{ 1 }, array.Available());
@@ -204,7 +202,7 @@ namespace Array_Tests {
     }
 
     TEST_F(Array_Fixtures, ArrayCanBeReusedAfterClear) {
-        Stacky::Array<int, 2> array;
+        Array<int, 2> array;
 
         array.PushBack(10);
         array.PushBack(20);
@@ -223,7 +221,7 @@ namespace Array_Tests {
     }
 
     TEST_F(Array_Fixtures, AvailableTracksCapacityAfterEachOperation) {
-        Stacky::Array<int, 3> array;
+        Array<int, 3> array;
 
         EXPECT_EQ(uint16_t{ 3 }, array.Available());
 
