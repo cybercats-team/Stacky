@@ -11,6 +11,9 @@
     <ClCompile Include="LinkedList.test.cpp">
       <Filter>Test Files</Filter>
     </ClCompile>
+    <ClCompile Include="Array.test.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />

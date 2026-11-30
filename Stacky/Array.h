@@ -24,6 +24,8 @@
 
 #include "StdInt.h"
 
+class Array_Fixtures;
+
 namespace Stacky {
     /**
      * @brief Fixed-capacity static array container without dynamic memory allocation.
@@ -33,6 +35,7 @@ namespace Stacky {
      */
     template <class Item, uint16_t Capacity>
     class Array {
+        friend class Array_Fixtures;
     public:
         // Element access
 

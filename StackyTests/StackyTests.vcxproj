@@ -104,6 +104,7 @@
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Array.test.cpp" />
     <ClCompile Include="LinkedList.test.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="pch.cpp">
