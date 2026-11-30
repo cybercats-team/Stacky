@@ -4,8 +4,15 @@
 
 class StackAlloc_Fixtures;
 
+template <class Item>
+struct IStackAlloc {
+    virtual uint16_t Available() = 0;
+    virtual Item* Alloc() = 0;
+    virtual void Free(Item* item_ptr) = 0;
+};
+
 template <class Item, uint16_t Capacity>
-class StackAlloc {
+class StackAlloc : public IStackAlloc<Item> {
     friend class StackAlloc_Fixtures;
 public:
     StackAlloc() {
@@ -14,11 +21,11 @@ public:
         }
     }
 
-    uint16_t Available() {
+    uint16_t Available() override {
         return Capacity - m_allocated;
     }
 
-    Item* Alloc() {
+    Item* Alloc() override {
         if (Capacity == m_allocated) {
             return nullptr;
         }
@@ -30,7 +37,7 @@ public:
         return &m_blocks[block_ptr];
     }
 
-    void Free(Item* item_ptr) {
+    void Free(Item* item_ptr) override {
         // WARN: UB if free twice or more
         uint16_t index = item_ptr - &m_blocks[0];
 

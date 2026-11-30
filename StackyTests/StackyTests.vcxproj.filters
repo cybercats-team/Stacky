@@ -8,6 +8,9 @@
     <ClCompile Include="StackAlloc.test.cpp">
       <Filter>Test Files</Filter>
     </ClCompile>
+    <ClCompile Include="LinkedList.test.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />

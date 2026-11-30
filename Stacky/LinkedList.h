@@ -2,8 +2,9 @@
 
 #include "StackAlloc.h"
 
-template <class Item, uint16_t Capacity>
+template <class Item>
 class LinkedList {
+    friend class LinkedList_Fixtures;
 public:
     struct ListItem {
         Item value{};
@@ -12,6 +13,8 @@ public:
     };
 
     class Iterator {
+        friend class LinkedList<Item>;
+        friend class LinkedList_Fixtures;
     public:
         operator bool() { return nullptr != m_item; }
         Item& operator*() { return m_item->value; }
@@ -22,13 +25,14 @@ public:
         ListItem* m_item = nullptr;
     };
 
-    explicit LinkedList(StackAlloc<ListItem, Capacity>& alloc) : m_alloc(alloc) {}
+    explicit LinkedList(IStackAlloc<ListItem>& alloc) : m_alloc(alloc) {}    
+    uint16_t Size() { return m_size; }
     Iterator Head() { return Iterator(m_head); }
     Iterator Tail() { return Iterator(m_tail); }
 
     ~LinkedList() {
         auto* item = m_head;
-        auto* next = nullptr;
+        ListItem* next = nullptr;
 
         while (nullptr != item) {
             next = item->next;
@@ -45,7 +49,7 @@ public:
             return it;
         }
 
-        auto* item = iterator.m_item;
+        auto* item = it.m_item;
        
         item->next = m_head;
         m_head->prev = item;
@@ -61,7 +65,7 @@ public:
             return it;
         }
 
-        auto* item = iterator.m_item;
+        auto* item = it.m_item;
 
         item->prev = m_tail;
         m_tail->next = item;
@@ -83,7 +87,7 @@ public:
             return it;
         }
 
-        auto& item = iterator.m_item;
+        auto& item = it.m_item;
 
         item->next = after_item->next;
         item->prev = after_item;
@@ -165,18 +169,20 @@ public:
         auto* item_prev = at.m_item->prev;
 
         Delete(at);
-        return Iterator(item_next);
+        return Iterator(item_prev);
     }
 private:
-    StackAlloc<Item, Capacity>& m_alloc;
+    IStackAlloc<ListItem>& m_alloc;
     ListItem* m_head = nullptr;
     ListItem* m_tail = nullptr;
+    uint16_t m_size = 0;
 
     inline Iterator Create(const Item& value) {
         auto* item = m_alloc.Alloc();
+        m_size++;
 
         if (nullptr != item) {
-            item->Value = value;
+            item->value = value;
         }
 
         return Iterator(item);
@@ -192,7 +198,7 @@ private:
     }
 
     inline void Delete(Iterator& it) {
-        auto* item = at.m_item;
+        auto* item = it.m_item;
 
         if (item->prev) {
             item->prev->next = item->next;
@@ -203,5 +209,6 @@ private:
         }
 
         m_alloc.Free(item);
+        m_size--;
     }
 };
