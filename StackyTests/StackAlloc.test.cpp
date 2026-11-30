@@ -5,6 +5,7 @@
 class StackAlloc_Fixtures : public ::testing::Test {
 protected:
     static constexpr const uint16_t kMaxCapacity = 0xffff;
+    template <class Item, uint16_t Capacity> using StackAlloc = Stacky::StackAlloc<Item, Capacity>;
 
     template <class Item, uint16_t Capacity>
     uint16_t GetAllocated(StackAlloc<Item, Capacity>& alloc) {
@@ -33,6 +34,7 @@ protected:
 };
 
 namespace StackAlloc_Tests {
+    using namespace Stacky;
     using SmallString = char[5];
     
     struct DefaultConstructible {

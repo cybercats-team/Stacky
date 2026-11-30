@@ -1,4 +1,5 @@
-#pragma once
+#ifndef STDINT_H
+#define STDINT_H
 
 /**
 * Stacky - A lightweight container library for embedded projects
@@ -27,4 +28,6 @@ using int16_t  = short;
 using uint16_t = unsigned short;
 using int32_t  = long;
 using uint32_t = unsigned long;
+#endif
+
 #endif

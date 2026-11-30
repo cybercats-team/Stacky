@@ -1,243 +1,559 @@
-#pragma once
+#ifndef LINKEDLIST_H
+#define LINKEDLIST_H
 
 /**
-* Stacky - A lightweight container library for embedded projects
-* Copyright (C) 2026  cybercats-team <alexcyberneticist@gmail.com>.
-*
-* This program is free software: you can redistribute it and/or modify
-* it under the terms of the GNU General Public License as published by
-* the Free Software Foundation, either version 3 of the License, or
-* (at your option) any later version.
-
-* This program is distributed in the hope that it will be useful,
-* but WITHOUT ANY WARRANTY; without even the implied warranty of
-* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-* GNU General Public License for more details.
-*
-* You should have received a copy of the GNU General Public License
-* along with this program.  If not, see <http://www.gnu.org/licenses/>.
-*/
+ * @file LinkedList.h
+ * @brief Statically allocated doubly linked list implementation.
+ *
+ * Stacky - A lightweight container library for embedded projects
+ * Copyright (C) 2026 cybercats-team <alexcyberneticist@gmail.com>.
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <http://www.gnu.org/licenses/>.
+ */
 
 #include "StackAlloc.h"
 
-template <class Item>
-class LinkedList {
-    friend class LinkedList_Fixtures;
-public:
-    struct ListItem {
-        Item value{};
-        ListItem* prev = nullptr;
-        ListItem* next = nullptr;
-    };
+class LinkedList_Fixtures;
 
-    class Iterator {
-        friend class LinkedList<Item>;
+namespace Stacky {
+
+    /**
+     * @brief A statically allocated doubly linked list.
+     *
+     * LinkedList provides a doubly linked list implementation that uses
+     * an external stack allocator to manage its nodes.
+     *
+     * Unlike dynamically allocated standard containers, LinkedList does
+     * not allocate memory from the heap. Its maximum capacity is determined
+     * by the capacity of the supplied allocator.
+     *
+     * The allocator must remain valid for the entire lifetime of the list.
+     *
+     * @tparam Item Type of elements stored in the list.
+     *
+     * @note Insertion operations return an invalid Iterator if the allocator
+     *       cannot provide another node.
+     */
+    template <class Item>
+    class LinkedList {
         friend class LinkedList_Fixtures;
+
     public:
-        operator bool() { return nullptr != m_item; }
-        Item& operator*() { return m_item->value; }
-        Iterator Next() { return Iterator(*this ? m_item->next : nullptr); }
-        Iterator Prev() { return Iterator(*this ? m_item->prev : nullptr); }
-    private:
-        explicit Iterator(ListItem* item = nullptr) : m_item(item) {}
-        ListItem* m_item = nullptr;
-    };
 
-    explicit LinkedList(IStackAlloc<ListItem>& alloc) : m_alloc(alloc) {}    
-    uint16_t Size() { return m_size; }
-    Iterator Head() { return Iterator(m_head); }
-    Iterator Tail() { return Iterator(m_tail); }
+        /**
+         * @brief Represents a node in the linked list.
+         *
+         * Each node stores an element and pointers to its neighboring nodes.
+         *
+         * @note This type is used by the stack allocator to define the
+         *       storage required for list elements.
+         */
+        struct ListItem {
+            Item value{};       ///< Value stored in the node.
+            ListItem* prev = nullptr; ///< Pointer to the previous node.
+            ListItem* next = nullptr; ///< Pointer to the next node.
+        };
 
-    ~LinkedList() {
-        auto* item = m_head;
-        ListItem* next = nullptr;
+        /**
+         * @brief Iterator for traversing the linked list.
+         *
+         * An Iterator stores a pointer to a list node and provides access
+         * to its value and neighboring elements.
+         *
+         * An invalid iterator is represented by a null node pointer.
+         *
+         * @note An iterator becomes invalid when the node it references
+         *       is deleted or when the list is cleared.
+         */
+        class Iterator {
+            friend class LinkedList<Item>;
+            friend class LinkedList_Fixtures;
 
-        while (nullptr != item) {
-            next = item->next;
-            
-            m_alloc.Free(item);
-            item = next;
-        }
-    }
+        public:
 
-    Iterator Prepend(const Item& value) {
-        auto it = Create(value);
+            /**
+             * @brief Checks whether the iterator references a valid node.
+             *
+             * @return true if the iterator references a node;
+             *         false otherwise.
+             */
+            operator bool() {
+                return nullptr != m_item;
+            }
 
-        if (!it || Initialize(it)) {
-            return it;
-        }
+            /**
+             * @brief Accesses the value referenced by the iterator.
+             *
+             * @return Reference to the element stored in the current node.
+             *
+             * @pre The iterator must be valid.
+             */
+            Item& operator*() {
+                return m_item->value;
+            }
 
-        auto* item = it.m_item;
-       
-        item->next = m_head;
-        m_head->prev = item;
-        m_head = item;
+            /**
+             * @brief Creates an iterator pointing to the next node.
+             *
+             * @return Iterator pointing to the next node, or an invalid
+             *         iterator if the current iterator is invalid or
+             *         references the last node.
+             */
+            Iterator Next() {
+                return Iterator(*this ? m_item->next : nullptr);
+            }
 
-        return it;
-    }
+            /**
+             * @brief Creates an iterator pointing to the previous node.
+             *
+             * @return Iterator pointing to the previous node, or an invalid
+             *         iterator if the current iterator is invalid or
+             *         references the first node.
+             */
+            Iterator Prev() {
+                return Iterator(*this ? m_item->prev : nullptr);
+            }
 
-    Iterator Append(const Item& value) {
-        auto it = Create(value);
+        private:
 
-        if (!it || Initialize(it)) {
-            return it;
-        }
+            /**
+             * @brief Constructs an iterator for the specified node.
+             *
+             * @param item Pointer to the node to reference.
+             *             Defaults to nullptr.
+             */
+            explicit Iterator(ListItem* item = nullptr)
+                : m_item(item) {}
 
-        auto* item = it.m_item;
+            ListItem* m_item = nullptr; ///< Pointer to the referenced node.
+        };
 
-        item->prev = m_tail;
-        m_tail->next = item;
-        m_tail = item;
+        /**
+         * @brief Constructs an empty linked list.
+         *
+         * @param alloc Reference to the allocator used for managing list nodes.
+         *
+         * @note The list does not take ownership of the allocator.
+         *       The allocator must outlive the list.
+         */
+        explicit LinkedList(IStackAlloc<ListItem>& alloc)
+            : m_alloc(alloc) {}
 
-        return it;
-    }
-
-    Iterator InsertAfter(Iterator& at, const Item& value) {
-        auto* after_item = at.m_item;
-
-        if (m_tail == after_item) {
-            return Append(value);
-        }
-
-        auto it = Create(value);
-
-        if (!it) {
-            return it;
-        }
-
-        auto* item = it.m_item;
-
-        item->next = after_item->next;
-        item->prev = after_item;
-
-        after_item->next->prev = item;
-        after_item->next = item;
-
-        return it;
-    }
-
-    Iterator InsertBefore(Iterator& at, const Item& value) {
-        auto* before_item = at.m_item;
-
-        if (m_head == before_item) {
-            return Prepend(value);
-        }
-
-        auto it = Create(value);
-
-        if (!it) {
-            return it;
-        }
-
-        auto* item = it.m_item;
-
-        item->prev = before_item->prev;
-        item->next = before_item;
-
-        before_item->prev->next = item;
-        before_item->prev = item;
-
-        return it;
-    }
-
-    Iterator DeleteHead() {
-        auto* head_next = m_head->next;
-
-        m_alloc.Free(m_head);
-        m_size--;
-        
-        if (nullptr == (m_head = head_next)) {
-            m_tail = nullptr;
-        } else {
-            m_head->prev = nullptr;
+        /**
+         * @brief Gets the number of elements currently stored in the list.
+         *
+         * @return Current number of elements.
+         */
+        uint16_t Size() {
+            return m_size;
         }
 
-        return Head();
-    }
+        /**
+         * @brief Gets an iterator to the first element.
+         *
+         * @return Iterator pointing to the first element, or an invalid
+         *         iterator if the list is empty.
+         */
+        Iterator Head() {
+            return Iterator(m_head);
+        }
 
-    Iterator DeleteTail() {
-        auto* tail_prev = m_tail->prev;
+        /**
+         * @brief Gets an iterator to the last element.
+         *
+         * @return Iterator pointing to the last element, or an invalid
+         *         iterator if the list is empty.
+         */
+        Iterator Tail() {
+            return Iterator(m_tail);
+        }
 
-        m_alloc.Free(m_tail);
-        m_size--;
+        /**
+         * @brief Removes all elements from the list.
+         *
+         * Releases all allocated nodes back to the allocator and resets
+         * the list to its initial empty state.
+         *
+         * @note All iterators referencing elements in the list become invalid.
+         *
+         * @complexity O(n), where n is the number of elements in the list.
+         */
+        void Clear() {
+            auto* item = m_head;
+            ListItem* next = nullptr;
 
-        if (nullptr == (m_tail = tail_prev)) {
+            while (nullptr != item) {
+                next = item->next;
+
+                m_alloc.Free(item);
+                item = next;
+            }
+
+            m_size = 0;
             m_head = nullptr;
-        } else {
-            m_tail->next = nullptr;
+            m_tail = nullptr;
         }
 
-        return Tail();
-    }
-
-    Iterator DeleteAndNext(Iterator& at) {
-        if (m_head == at.m_item) {
-            return DeleteHead();
+        /**
+         * @brief Destroys the linked list.
+         *
+         * Releases all remaining nodes by calling Clear().
+         *
+         * @note The allocator must remain valid until the list is destroyed.
+         */
+        ~LinkedList() {
+            Clear();
         }
 
-        if (m_tail == at.m_item) {
-            return DeleteTail().Next();
+        /**
+         * @brief Inserts an element at the beginning of the list.
+         *
+         * @param value Element value to insert.
+         *
+         * @return Iterator pointing to the newly inserted element.
+         *         Returns an invalid iterator if allocation fails.
+         *
+         * @complexity O(1).
+         */
+        Iterator Prepend(const Item& value) {
+            auto it = Create(value);
+
+            if (!it || Initialize(it)) {
+                return it;
+            }
+
+            auto* item = it.m_item;
+
+            item->next = m_head;
+            m_head->prev = item;
+            m_head = item;
+
+            return it;
         }
 
-        auto* item_next = at.m_item->next;
+        /**
+         * @brief Inserts an element at the end of the list.
+         *
+         * @param value Element value to insert.
+         *
+         * @return Iterator pointing to the newly inserted element.
+         *         Returns an invalid iterator if allocation fails.
+         *
+         * @complexity O(1).
+         */
+        Iterator Append(const Item& value) {
+            auto it = Create(value);
 
-        Delete(at);
-        return Iterator(item_next);
-    }
+            if (!it || Initialize(it)) {
+                return it;
+            }
 
-    Iterator DeleteAndPrev(Iterator& at) {
-        if (m_tail == at.m_item) {
-            return DeleteTail();
+            auto* item = it.m_item;
+
+            item->prev = m_tail;
+            m_tail->next = item;
+            m_tail = item;
+
+            return it;
         }
 
-        if (m_head == at.m_item) {
-            return DeleteHead().Prev();
+        /**
+         * @brief Inserts an element immediately after the specified element.
+         *
+         * @param at Iterator referencing the element after which the new
+         *           element will be inserted.
+         * @param value Element value to insert.
+         *
+         * @return Iterator pointing to the newly inserted element.
+         *         Returns an invalid iterator if allocation fails.
+         *
+         * @pre The iterator must be valid and reference an element
+         *      belonging to this list.
+         *
+         * @note If the specified element is the last element, Append()
+         *       is used.
+         *
+         * @complexity O(1).
+         */
+        Iterator InsertAfter(Iterator& at, const Item& value) {
+            auto* after_item = at.m_item;
+
+            if (m_tail == after_item) {
+                return Append(value);
+            }
+
+            auto it = Create(value);
+
+            if (!it) {
+                return it;
+            }
+
+            auto* item = it.m_item;
+
+            item->next = after_item->next;
+            item->prev = after_item;
+
+            after_item->next->prev = item;
+            after_item->next = item;
+
+            return it;
         }
 
-        auto* item_prev = at.m_item->prev;
+        /**
+         * @brief Inserts an element immediately before the specified element.
+         *
+         * @param at Iterator referencing the element before which the new
+         *           element will be inserted.
+         * @param value Element value to insert.
+         *
+         * @return Iterator pointing to the newly inserted element.
+         *         Returns an invalid iterator if allocation fails.
+         *
+         * @pre The iterator must be valid and reference an element
+         *      belonging to this list.
+         *
+         * @note If the specified element is the first element, Prepend()
+         *       is used.
+         *
+         * @complexity O(1).
+         */
+        Iterator InsertBefore(Iterator& at, const Item& value) {
+            auto* before_item = at.m_item;
 
-        Delete(at);
-        return Iterator(item_prev);
-    }
-private:
-    IStackAlloc<ListItem>& m_alloc;
-    ListItem* m_head = nullptr;
-    ListItem* m_tail = nullptr;
-    uint16_t m_size = 0;
+            if (m_head == before_item) {
+                return Prepend(value);
+            }
 
-    inline Iterator Create(const Item& value) {
-        auto* item = m_alloc.Alloc();
+            auto it = Create(value);
 
-        if (nullptr != item) {
-            m_size++;
-            item->value = value;
+            if (!it) {
+                return it;
+            }
+
+            auto* item = it.m_item;
+
+            item->prev = before_item->prev;
+            item->next = before_item;
+
+            before_item->prev->next = item;
+            before_item->prev = item;
+
+            return it;
         }
 
-        return Iterator(item);
-    }
+        /**
+         * @brief Removes the first element from the list.
+         *
+         * Releases the first node back to the allocator and updates
+         * the list's head pointer.
+         *
+         * @return Iterator pointing to the new first element, or an invalid
+         *         iterator if the list becomes empty.
+         *
+         * @pre The list must not be empty.
+         *
+         * @complexity O(1).
+         */
+        Iterator DeleteHead() {
+            auto* head_next = m_head->next;
 
-    inline bool Initialize(Iterator& it) {
-        if (nullptr != m_tail) {
-            return false;
+            m_alloc.Free(m_head);
+            m_size--;
+
+            if (nullptr == (m_head = head_next)) {
+                m_tail = nullptr;
+            }
+            else {
+                m_head->prev = nullptr;
+            }
+
+            return Head();
         }
 
-        m_head = it.m_item;
-        m_tail = m_head;
-        return true;
-    }
+        /**
+         * @brief Removes the last element from the list.
+         *
+         * Releases the last node back to the allocator and updates
+         * the list's tail pointer.
+         *
+         * @return Iterator pointing to the new last element, or an invalid
+         *         iterator if the list becomes empty.
+         *
+         * @pre The list must not be empty.
+         *
+         * @complexity O(1).
+         */
+        Iterator DeleteTail() {
+            auto* tail_prev = m_tail->prev;
 
-    inline void Delete(Iterator& it) {
-        auto* item = it.m_item;
+            m_alloc.Free(m_tail);
+            m_size--;
 
-        if (item->prev) {
-            item->prev->next = item->next;
+            if (nullptr == (m_tail = tail_prev)) {
+                m_head = nullptr;
+            }
+            else {
+                m_tail->next = nullptr;
+            }
+
+            return Tail();
         }
 
-        if (item->next) {
-            item->next->prev = item->prev;
+        /**
+         * @brief Removes the element referenced by an iterator and returns
+         *        an iterator to the next element.
+         *
+         * @param at Iterator referencing the element to remove.
+         *
+         * @return Iterator pointing to the element that followed the removed
+         *         element, or an invalid iterator if no next element exists.
+         *
+         * @pre The iterator must be valid and reference an element
+         *      belonging to this list.
+         *
+         * @note If the first element is removed, DeleteHead() is used.
+         *       If the last element is removed, the returned iterator is invalid.
+         *
+         * @complexity O(1).
+         */
+        Iterator DeleteAndNext(Iterator& at) {
+            if (m_head == at.m_item) {
+                return DeleteHead();
+            }
+
+            if (m_tail == at.m_item) {
+                return DeleteTail().Next();
+            }
+
+            auto* item_next = at.m_item->next;
+
+            Delete(at);
+            return Iterator(item_next);
         }
 
-        m_alloc.Free(item);
-        m_size--;
-    }
-};
+        /**
+         * @brief Removes the element referenced by an iterator and returns
+         *        an iterator to the previous element.
+         *
+         * @param at Iterator referencing the element to remove.
+         *
+         * @return Iterator pointing to the element that preceded the removed
+         *         element, or an invalid iterator if no previous element exists.
+         *
+         * @pre The iterator must be valid and reference an element
+         *      belonging to this list.
+         *
+         * @note If the last element is removed, DeleteTail() is used.
+         *       If the first element is removed, the returned iterator is invalid.
+         *
+         * @complexity O(1).
+         */
+        Iterator DeleteAndPrev(Iterator& at) {
+            if (m_tail == at.m_item) {
+                return DeleteTail();
+            }
+
+            if (m_head == at.m_item) {
+                return DeleteHead().Prev();
+            }
+
+            auto* item_prev = at.m_item->prev;
+
+            Delete(at);
+            return Iterator(item_prev);
+        }
+
+    private:
+
+        IStackAlloc<ListItem>& m_alloc; ///< Allocator used for node management.
+        ListItem* m_head = nullptr;     ///< Pointer to the first node.
+        ListItem* m_tail = nullptr;     ///< Pointer to the last node.
+        uint16_t m_size = 0;            ///< Number of elements in the list.
+
+        /**
+         * @brief Allocates and initializes a new list node.
+         *
+         * Requests a node from the allocator and assigns the specified value.
+         * Increments the list size if allocation succeeds.
+         *
+         * @param value Value to store in the new node.
+         *
+         * @return Iterator pointing to the allocated node, or an invalid
+         *         iterator if allocation fails.
+         *
+         * @note This method does not link the node into the list.
+         */
+        inline Iterator Create(const Item& value) {
+            auto* item = m_alloc.Alloc();
+
+            if (nullptr != item) {
+                m_size++;
+                item->value = value;
+            }
+
+            return Iterator(item);
+        }
+
+        /**
+         * @brief Initializes the list with its first element.
+         *
+         * Sets both the head and tail pointers to the supplied node
+         * when the list is empty.
+         *
+         * @param it Iterator referencing the node to initialize the list with.
+         *
+         * @return true if the list was empty and initialization succeeded;
+         *         false if the list already contains elements.
+         */
+        inline bool Initialize(Iterator& it) {
+            if (nullptr != m_tail) {
+                return false;
+            }
+
+            m_head = it.m_item;
+            m_tail = m_head;
+            return true;
+        }
+
+        /**
+         * @brief Removes a node from the list.
+         *
+         * Updates the neighboring nodes' links, releases the node back
+         * to the allocator, and decrements the list size.
+         *
+         * @param it Iterator referencing the node to remove.
+         *
+         * @pre The iterator must be valid and reference a node belonging
+         *      to this list.
+         *
+         * @note This method does not update the iterator itself.
+         */
+        inline void Delete(Iterator& it) {
+            auto* item = it.m_item;
+
+            if (item->prev) {
+                item->prev->next = item->next;
+            }
+
+            if (item->next) {
+                item->next->prev = item->prev;
+            }
+
+            m_alloc.Free(item);
+            m_size--;
+        }
+    };
+}
+
+#endif // LINKEDLIST_H

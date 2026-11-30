@@ -6,6 +6,9 @@
 class LinkedList_Fixtures : public ::testing::Test {
 protected:
     template <class Item>
+    using LinkedList = Stacky::LinkedList<Item>;
+
+    template <class Item>
     typename LinkedList<Item>::ListItem* GetIteratorItem(typename LinkedList<Item>::Iterator& it) {
         return it.m_item;
     }
@@ -37,6 +40,8 @@ protected:
 };
 
 namespace LinkedList_Tests {
+    using namespace Stacky;
+
     template <class Item>
     class StackAllocMock : public IStackAlloc<Item> {
     public:
@@ -124,6 +129,39 @@ namespace LinkedList_Tests {
         }
 
         list_ptr.reset();
+    }
+
+    TEST_F(LinkedList_Fixtures, ValidScenarios_Clear_ShouldCallFreeSetZeroSizeAndHeadTailNullptr) {
+        using ::testing::_;
+        using ::testing::Return;
+
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t> list(mock);
+
+        LinkedList<uint16_t>::ListItem item_mock[4];
+        uint16_t index = 0;
+
+        EXPECT_CALL(mock, Alloc()).Times(4).WillRepeatedly([&item_mock, &index]() {
+            return &item_mock[index++];
+        });
+
+        for (int i = 0; i < 4; ++i) {
+            list.Append(1 + i);
+        }
+
+        EXPECT_NE(GetListHead(list), nullptr);
+        EXPECT_NE(GetListTail(list), nullptr);
+        AssertList<uint16_t>(list, { 1, 2, 3, 4 });
+
+        for (int i = 0; i < 4; ++i) {
+            EXPECT_CALL(mock, Free(&item_mock[i])).Times(1);
+        }
+
+        list.Clear();
+
+        EXPECT_EQ(GetListHead(list), nullptr);
+        EXPECT_EQ(GetListTail(list), nullptr);
+        EXPECT_EQ(list.Size(), 0);
     }
 
     TEST_F(LinkedList_Fixtures, ValidScenarios_Create_ShouldIncreaseSize) {
