@@ -298,7 +298,143 @@ namespace LinkedList_Tests {
 
         list.InsertAfter(list.Head(), 2);
         list.InsertBefore(list.Tail(), 4);
-        AssertList<uint16_t>(list, { 1, 2, 3, 4, 5 });
+        AssertList<uint16_t>(list, { 1, 2, 3, 4, 5 }); 
+    }
+
+    TEST_F(LinkedList_Fixtures, ValidScenarios_AppendPrepend_ShouldReturnIterator) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[2];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(2).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);       
+        auto it1 = list.Prepend(1);
+        auto it2 = list.Append(2);
+        
+        EXPECT_EQ(1, *it1);
+        EXPECT_EQ(2, *it2);
+
+        EXPECT_EQ(*(it2.Prev()), 1);
+        EXPECT_EQ(*(it1.Next()), 2);
+    }
+
+    TEST_F(LinkedList_Fixtures, ValidScenarios_InsertAfterBefore_ShouldReturnIterator) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[4];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(4).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);
+        list.Append(1);
+        list.Append(4);
+        
+        auto it1 = list.InsertAfter(list.Head(), 2);
+        auto it2 = list.InsertBefore(list.Tail(), 3);
+
+        EXPECT_EQ(2, *it1);
+        EXPECT_EQ(3, *it2);
+
+        EXPECT_EQ(*(it2.Prev()), 2);
+        EXPECT_EQ(*(it2.Next()), 4);
+        
+        EXPECT_EQ(*(it1.Next()), 3);
+        EXPECT_EQ(*(it1.Prev()), 1);
+    }
+
+    TEST_F(LinkedList_Fixtures, ValidScenarios_Delete_ShouldReturnPrevNextIterator) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[5];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(5).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);
+        for (int i = 0; i < 5; ++i) {
+            list.Append(1 + i);
+        }
+
+        EXPECT_EQ(*list.DeleteAndNext(list.Head().Next()), 3);
+        EXPECT_EQ(*list.DeleteAndPrev(list.Tail().Prev()), 3);
+    }
+
+    TEST_F(LinkedList_Fixtures, ValidScenarios_DeleteHeadTail_ShouldReturnPrevNextIterator) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[3];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(3).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);
+        for (int i = 0; i < 3; ++i) {
+            list.Append(1 + i);
+        }
+
+        EXPECT_EQ(*list.DeleteHead(), 2);
+        EXPECT_EQ(*list.DeleteTail(), 2);
+    }
+
+    TEST_F(LinkedList_Fixtures, ValidScenarios_Delete_ShouldIterateAndFilter) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[5];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(5).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);
+        for (int i = 0; i < 5; ++i) {
+            list.Append(1 + i);
+        }
+
+        auto it = list.Head();
+        while (it) {
+            if (0 == (*it % 2)) {
+                it = list.DeleteAndNext(it);
+                continue;
+            }
+
+            it = it.Next();
+        }
+
+        AssertList<uint16_t>(list, { 1, 3, 5 });
+    }
+
+    TEST_F(LinkedList_Fixtures, ValidScenarios_Delete_ShouldIterateReverseAndFilter) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[5];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(5).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);
+        for (int i = 0; i < 5; ++i) {
+            list.Append(1 + i);
+        }
+
+        auto it = list.Tail();
+        while (it) {
+            if (*it % 2) {
+                it = list.DeleteAndPrev(it);
+                continue;
+            }
+
+            it = it.Prev();
+        }
+
+        AssertList<uint16_t>(list, { 2, 4 });
     }
 
     // Error Handling
@@ -365,5 +501,64 @@ namespace LinkedList_Tests {
         list.DeleteTail();
         EXPECT_EQ(GetListHead(list), nullptr);
         EXPECT_EQ(GetListTail(list), nullptr);
+    }
+
+    TEST_F(LinkedList_Fixtures, EdgeCases_InsertAtHeadTailShouldAppendPrepend) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[4];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(4).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);
+        list.Append(2);
+        list.Append(3);
+
+        list.InsertBefore(list.Head(), 1);
+        list.InsertAfter(list.Tail(), 4);
+        AssertList<uint16_t>(list, { 1, 2, 3, 4 });
+    }
+
+    TEST_F(LinkedList_Fixtures, EdgeCases_DeleteAtHeadTailPositionShouldDeleteHeadTail) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[4];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(4).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);
+        list.Append(1);
+        list.Append(2);
+        list.Append(3);
+        list.Append(4);
+
+        list.DeleteAndNext(list.Head());
+        list.DeleteAndPrev(list.Tail());
+        list.DeleteAndPrev(list.Head());
+        list.DeleteAndNext(list.Tail());
+
+        EXPECT_EQ(list.Size(), 0);
+    }
+
+    TEST_F(LinkedList_Fixtures, EdgeCases_DeleteLastItemShouldReturnNullIterator) {
+        StackAllocMock<LinkedList<uint16_t>::ListItem> mock{};
+        LinkedList<uint16_t>::ListItem item_mock[2];
+
+        uint16_t index = 0;
+        EXPECT_CALL(mock, Alloc()).Times(2).WillRepeatedly([&index, &item_mock]() {
+            return &item_mock[index++];
+        });
+
+        LinkedList<uint16_t> list(mock);
+        
+        list.Append(2);
+        EXPECT_FALSE(list.DeleteTail());
+
+        list.Prepend(1);
+        EXPECT_FALSE(list.DeleteHead());
     }
 }

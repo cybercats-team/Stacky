@@ -105,10 +105,12 @@ public:
             return it;
         }
 
-        auto& item = it.m_item;
+        auto* item = it.m_item;
 
         item->next = after_item->next;
         item->prev = after_item;
+
+        after_item->next->prev = item;
         after_item->next = item;
 
         return it;
@@ -127,10 +129,12 @@ public:
             return it;
         }
 
-        auto& item = it.m_item;
+        auto* item = it.m_item;
 
         item->prev = before_item->prev;
         item->next = before_item;
+
+        before_item->prev->next = item;
         before_item->prev = item;
 
         return it;
