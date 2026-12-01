@@ -13,4 +13,4 @@ A lightweight container library for embedded projects
 
 ## Reference
 
-![cybercats-team.github.io/Stacky](https://cybercats-team.github.io/Stacky/namespaces.html)
+[cybercats-team.github.io/Stacky](https://cybercats-team.github.io/Stacky/namespaces.html)
