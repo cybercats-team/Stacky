@@ -90,8 +90,8 @@ Inheritance diagram for Stacky::IStackAlloc&lt; Item &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="structStacky_1_1IStackAlloc__inherit__graph.png" border="0" usemap="#aStacky_1_1IStackAlloc_3_01Item_01_4_inherit__map" alt="Inheritance graph"/></div>
 <map name="aStacky_1_1IStackAlloc_3_01Item_01_4_inherit__map" id="aStacky_1_1IStackAlloc_3_01Item_01_4_inherit__map">
-<area shape="rect" title="Abstract interface for a fixed&#45;size block allocator." alt="" coords="5,5,234,158"/>
-<area shape="rect" href="classStacky_1_1StackAlloc.html" title="Static, deterministic $O(1)$ pool allocator backed by stack/static memory." alt="" coords="29,206,210,494"/>
+<area shape="rect" title="Abstract interface for a fixed&#45;size block allocator." alt="" coords="5,5,234,192"/>
+<area shape="rect" href="classStacky_1_1StackAlloc.html" title="Static, deterministic $O(1)$ pool allocator backed by stack/static memory." alt="" coords="29,240,210,528"/>
 </map>
 </div>
 <div class="dynheader">
@@ -99,12 +99,14 @@ Collaboration diagram for Stacky::IStackAlloc&lt; Item &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="structStacky_1_1IStackAlloc__coll__graph.png" border="0" usemap="#aStacky_1_1IStackAlloc_3_01Item_01_4_coll__map" alt="Collaboration graph"/></div>
 <map name="aStacky_1_1IStackAlloc_3_01Item_01_4_coll__map" id="aStacky_1_1IStackAlloc_3_01Item_01_4_coll__map">
-<area shape="rect" title="Abstract interface for a fixed&#45;size block allocator." alt="" coords="5,5,234,158"/>
+<area shape="rect" title="Abstract interface for a fixed&#45;size block allocator." alt="" coords="5,5,234,192"/>
 </map>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a4b8be17bba87b284a6c162b8a087a1cd"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IStackAlloc.html#a4b8be17bba87b284a6c162b8a087a1cd">~IStackAlloc</a> ()=default</td></tr>
+<tr class="separator:a4b8be17bba87b284a6c162b8a087a1cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a261871949183a288841103f08e7c8012"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IStackAlloc.html#a261871949183a288841103f08e7c8012">Available</a> ()=0</td></tr>
 <tr class="memdesc:a261871949183a288841103f08e7c8012"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of unallocated blocks currently available.  <br /></td></tr>
 <tr class="separator:a261871949183a288841103f08e7c8012"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -127,7 +129,35 @@ struct Stacky::IStackAlloc&lt; Item &gt;</div><p>Abstract interface for a fixed-
 </dl>
 
 <p class="definition">Definition at line <a class="el" href="StackAlloc_8h_source.html#l00039">39</a> of file <a class="el" href="StackAlloc_8h_source.html">StackAlloc.h</a>.</p>
-</div><h2 class="groupheader">Member Function Documentation</h2>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a4b8be17bba87b284a6c162b8a087a1cd" name="a4b8be17bba87b284a6c162b8a087a1cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b8be17bba87b284a6c162b8a087a1cd">&#9670;&#160;</a></span>~IStackAlloc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Item &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="structStacky_1_1IStackAlloc.html">Stacky::IStackAlloc</a>&lt; Item &gt;::~<a class="el" href="structStacky_1_1IStackAlloc.html">IStackAlloc</a> </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
 <a id="a76fc5dfdb149274ee2f19c063b828818" name="a76fc5dfdb149274ee2f19c063b828818"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a76fc5dfdb149274ee2f19c063b828818">&#9670;&#160;</a></span>Alloc()</h2>
 
@@ -157,6 +187,8 @@ template&lt;class Item &gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>Item* Pointer to the allocated block, or <code>nullptr</code> if the pool is full. </dd></dl>
 
 <p>Implemented in <a class="el" href="classStacky_1_1StackAlloc.html#a730c6d262968f360d874e0907edccbf2">Stacky::StackAlloc&lt; Item, Capacity &gt;</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00699">Stacky::LinkedList&lt; Item &gt;::Create()</a>.</p>
 
 </div>
 </div>
@@ -227,6 +259,8 @@ template&lt;class Item &gt; </div>
 </dl>
 
 <p>Implemented in <a class="el" href="classStacky_1_1StackAlloc.html#a09bf81384abe89228265bd64f7bc84e0">Stacky::StackAlloc&lt; Item, Capacity &gt;</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00394">Stacky::LinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00744">Stacky::LinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00570">Stacky::LinkedList&lt; Item &gt;::DeleteHead()</a>, and <a class="el" href="LinkedList_8h_source.html#l00599">Stacky::LinkedList&lt; Item &gt;::DeleteTail()</a>.</p>
 
 </div>
 </div>

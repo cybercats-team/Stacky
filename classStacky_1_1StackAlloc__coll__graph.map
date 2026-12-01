@@ -1,4 +1,4 @@
 <map id="Stacky::StackAlloc&lt; Item, Capacity &gt;" name="Stacky::StackAlloc&lt; Item, Capacity &gt;">
-<area shape="rect" id="node1" title="Static, deterministic $O(1)$ pool allocator backed by stack/static memory." alt="" coords="29,206,210,494"/>
-<area shape="rect" id="node2" href="$structStacky_1_1IStackAlloc.html" title="Abstract interface for a fixed&#45;size block allocator." alt="" coords="5,5,234,158"/>
+<area shape="rect" id="node1" title="Static, deterministic $O(1)$ pool allocator backed by stack/static memory." alt="" coords="29,240,210,528"/>
+<area shape="rect" id="node2" href="$structStacky_1_1IStackAlloc.html" title="Abstract interface for a fixed&#45;size block allocator." alt="" coords="5,5,234,192"/>
 </map>
