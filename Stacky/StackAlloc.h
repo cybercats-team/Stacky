@@ -37,6 +37,8 @@ namespace Stacky {
      */
     template <class Item>
     struct IStackAlloc {
+        virtual ~IStackAlloc() = default;
+
         /**
          * @brief Returns the number of unallocated blocks currently available.
          * @return uint16_t Number of free slots remaining.

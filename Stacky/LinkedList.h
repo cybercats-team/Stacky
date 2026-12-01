@@ -27,30 +27,18 @@
 class LinkedList_Fixtures;
 
 namespace Stacky {
+    template <class Item> class LinkedList;
 
     /**
-     * @brief A statically allocated doubly linked list.
+     * @brief Provides type definitions associated with a linked list.
      *
-     * LinkedList provides a doubly linked list implementation that uses
-     * an external stack allocator to manage its nodes.
-     *
-     * Unlike dynamically allocated standard containers, LinkedList does
-     * not allocate memory from the heap. Its maximum capacity is determined
-     * by the capacity of the supplied allocator.
-     *
-     * The allocator must remain valid for the entire lifetime of the list.
+     * Defines the node type used to store list elements and the iterator
+     * type used to traverse the list.
      *
      * @tparam Item Type of elements stored in the list.
-     *
-     * @note Insertion operations return an invalid Iterator if the allocator
-     *       cannot provide another node.
      */
     template <class Item>
-    class LinkedList {
-        friend class LinkedList_Fixtures;
-
-    public:
-
+    struct LinkedListTraits {
         /**
          * @brief Represents a node in the linked list.
          *
@@ -138,7 +126,221 @@ namespace Stacky {
 
             ListItem* m_item = nullptr; ///< Pointer to the referenced node.
         };
+    };
 
+    /**
+     * @brief Interface for a doubly linked list.
+     *
+     * Defines the common operations supported by linked list
+     * implementations, including element access, insertion, deletion,
+     * and list clearing.
+     *
+     * @tparam Item Type of elements stored in the list.
+     */
+    template <class Item>
+    struct ILinkedList {
+    public:
+        using Iterator = typename LinkedListTraits<Item>::Iterator;
+        using ListItem = typename LinkedListTraits<Item>::ListItem;
+
+        /**
+         * @brief Destroys the linked list interface.
+         *
+         * Provides a virtual destructor to ensure proper destruction
+         * of derived linked list implementations through an interface pointer.
+         */
+        virtual ~ILinkedList() = default;
+
+        /**
+         * @brief Gets the number of elements currently stored in the list.
+         *
+         * @return Current number of elements.
+         */
+        virtual uint16_t Size() = 0;
+
+        /**
+         * @brief Gets an iterator to the first element.
+         *
+         * @return Iterator pointing to the first element, or an invalid
+         *         iterator if the list is empty.
+         */
+        virtual Iterator Head() = 0;
+
+        /**
+         * @brief Gets an iterator to the last element.
+         *
+         * @return Iterator pointing to the last element, or an invalid
+         *         iterator if the list is empty.
+         */
+        virtual Iterator Tail() = 0;
+
+        /**
+         * @brief Removes all elements from the list.
+         *
+         * Releases all allocated nodes back to the allocator and resets
+         * the list to its initial empty state.
+         *
+         * @note All iterators referencing elements in the list become invalid.
+         *
+         * @complexity O(n), where n is the number of elements in the list.
+         */
+        virtual void Clear() = 0;
+
+        /**
+         * @brief Inserts an element at the beginning of the list.
+         *
+         * @param value Element value to insert.
+         *
+         * @return Iterator pointing to the newly inserted element.
+         *         Returns an invalid iterator if allocation fails.
+         *
+         * @complexity O(1).
+         */
+        virtual Iterator Prepend(const Item& value) = 0;
+
+        /**
+         * @brief Inserts an element at the end of the list.
+         *
+         * @param value Element value to insert.
+         *
+         * @return Iterator pointing to the newly inserted element.
+         *         Returns an invalid iterator if allocation fails.
+         *
+         * @complexity O(1).
+         */
+        virtual Iterator Append(const Item& value) = 0;
+
+        /**
+         * @brief Inserts an element immediately after the specified element.
+         *
+         * @param at Iterator referencing the element after which the new
+         *           element will be inserted.
+         * @param value Element value to insert.
+         *
+         * @return Iterator pointing to the newly inserted element.
+         *         Returns an invalid iterator if allocation fails.
+         *
+         * @pre The iterator must be valid and reference an element
+         *      belonging to this list.
+         *
+         * @note If the specified element is the last element, Append()
+         *       is used.
+         *
+         * @complexity O(1).
+         */
+        virtual Iterator InsertAfter(Iterator& at, const Item& value) = 0;
+
+        /**
+         * @brief Inserts an element immediately before the specified element.
+         *
+         * @param at Iterator referencing the element before which the new
+         *           element will be inserted.
+         * @param value Element value to insert.
+         *
+         * @return Iterator pointing to the newly inserted element.
+         *         Returns an invalid iterator if allocation fails.
+         *
+         * @pre The iterator must be valid and reference an element
+         *      belonging to this list.
+         *
+         * @note If the specified element is the first element, Prepend()
+         *       is used.
+         *
+         * @complexity O(1).
+         */
+        virtual Iterator InsertBefore(Iterator& at, const Item& value) = 0;
+
+        /**
+         * @brief Removes the first element from the list.
+         *
+         * Releases the first node back to the allocator and updates
+         * the list's head pointer.
+         *
+         * @return Iterator pointing to the new first element, or an invalid
+         *         iterator if the list becomes empty.
+         *
+         * @pre The list must not be empty.
+         *
+         * @complexity O(1).
+         */
+        virtual Iterator DeleteHead() = 0;
+
+        /**
+         * @brief Removes the last element from the list.
+         *
+         * Releases the last node back to the allocator and updates
+         * the list's tail pointer.
+         *
+         * @return Iterator pointing to the new last element, or an invalid
+         *         iterator if the list becomes empty.
+         *
+         * @pre The list must not be empty.
+         *
+         * @complexity O(1).
+         */
+        virtual Iterator DeleteTail() = 0;
+
+        /**
+         * @brief Removes the element referenced by an iterator and returns
+         *        an iterator to the next element.
+         *
+         * @param at Iterator referencing the element to remove.
+         *
+         * @return Iterator pointing to the element that followed the removed
+         *         element, or an invalid iterator if no next element exists.
+         *
+         * @pre The iterator must be valid and reference an element
+         *      belonging to this list.
+         *
+         * @note If the first element is removed, DeleteHead() is used.
+         *       If the last element is removed, the returned iterator is invalid.
+         *
+         * @complexity O(1).
+         */
+        virtual Iterator DeleteAndNext(Iterator& at) = 0;
+
+        /**
+         * @brief Removes the element referenced by an iterator and returns
+         *        an iterator to the previous element.
+         *
+         * @param at Iterator referencing the element to remove.
+         *
+         * @return Iterator pointing to the element that preceded the removed
+         *         element, or an invalid iterator if no previous element exists.
+         *
+         * @pre The iterator must be valid and reference an element
+         *      belonging to this list.
+         *
+         * @note If the last element is removed, DeleteTail() is used.
+         *       If the first element is removed, the returned iterator is invalid.
+         *
+         * @complexity O(1).
+         */
+        virtual Iterator DeleteAndPrev(Iterator& at) = 0;
+    };
+
+    /**
+     * @brief A statically allocated doubly linked list.
+     *
+     * LinkedList provides a doubly linked list implementation that uses
+     * an external stack allocator to manage its nodes.
+     *
+     * Unlike dynamically allocated standard containers, LinkedList does
+     * not allocate memory from the heap. Its maximum capacity is determined
+     * by the capacity of the supplied allocator.
+     *
+     * The allocator must remain valid for the entire lifetime of the list.
+     *
+     * @tparam Item Type of elements stored in the list.
+     *
+     * @note Insertion operations return an invalid Iterator if the allocator
+     *       cannot provide another node.
+     */
+    template <class Item>
+    class LinkedList : public ILinkedList<Item> {
+        friend class LinkedList_Fixtures;
+
+    public:
         /**
          * @brief Constructs an empty linked list.
          *
@@ -155,7 +357,7 @@ namespace Stacky {
          *
          * @return Current number of elements.
          */
-        uint16_t Size() {
+        uint16_t Size() override {
             return m_size;
         }
 
@@ -165,7 +367,7 @@ namespace Stacky {
          * @return Iterator pointing to the first element, or an invalid
          *         iterator if the list is empty.
          */
-        Iterator Head() {
+        Iterator Head() override {
             return Iterator(m_head);
         }
 
@@ -175,7 +377,7 @@ namespace Stacky {
          * @return Iterator pointing to the last element, or an invalid
          *         iterator if the list is empty.
          */
-        Iterator Tail() {
+        Iterator Tail() override {
             return Iterator(m_tail);
         }
 
@@ -189,7 +391,7 @@ namespace Stacky {
          *
          * @complexity O(n), where n is the number of elements in the list.
          */
-        void Clear() {
+        void Clear() override {
             auto* item = m_head;
             ListItem* next = nullptr;
 
@@ -226,7 +428,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator Prepend(const Item& value) {
+        Iterator Prepend(const Item& value) override {
             auto it = Create(value);
 
             if (!it || Initialize(it)) {
@@ -252,7 +454,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator Append(const Item& value) {
+        Iterator Append(const Item& value) override {
             auto it = Create(value);
 
             if (!it || Initialize(it)) {
@@ -286,7 +488,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator InsertAfter(Iterator& at, const Item& value) {
+        Iterator InsertAfter(Iterator& at, const Item& value) override {
             auto* after_item = at.m_item;
 
             if (m_tail == after_item) {
@@ -328,7 +530,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator InsertBefore(Iterator& at, const Item& value) {
+        Iterator InsertBefore(Iterator& at, const Item& value) override {
             auto* before_item = at.m_item;
 
             if (m_head == before_item) {
@@ -365,7 +567,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator DeleteHead() {
+        Iterator DeleteHead() override {
             auto* head_next = m_head->next;
 
             m_alloc.Free(m_head);
@@ -394,7 +596,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator DeleteTail() {
+        Iterator DeleteTail() override {
             auto* tail_prev = m_tail->prev;
 
             m_alloc.Free(m_tail);
@@ -427,7 +629,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator DeleteAndNext(Iterator& at) {
+        Iterator DeleteAndNext(Iterator& at) override {
             if (m_head == at.m_item) {
                 return DeleteHead();
             }
@@ -459,7 +661,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator DeleteAndPrev(Iterator& at) {
+        Iterator DeleteAndPrev(Iterator& at) override {
             if (m_tail == at.m_item) {
                 return DeleteTail();
             }
