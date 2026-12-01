@@ -21,6 +21,7 @@
   <ItemGroup>
     <ClInclude Include="Array.h" />
     <ClInclude Include="ArrayView.h" />
+    <ClInclude Include="Global.h" />
     <ClInclude Include="LinkedList.h" />
     <ClInclude Include="StdInt.h" />
     <ClInclude Include="StackAlloc.h" />

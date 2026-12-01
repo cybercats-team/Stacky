@@ -17,6 +17,9 @@
     <ClCompile Include="ArrayView.test.cpp">
       <Filter>Test Files</Filter>
     </ClCompile>
+    <ClCompile Include="Global.test.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />
