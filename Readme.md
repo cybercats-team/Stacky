@@ -10,3 +10,7 @@ A lightweight container library for embedded projects
 
 - `StackAlloc` - an malloc/free manager replacement working with equal data blocks of specific type
 - `LinkedList` - double linked list implementation. Uses `StackAlloc` to allocate items.
+
+## Reference
+
+![cybercats-team.github.io/Stacky](https://cybercats-team.github.io/Stacky/namespaces.html)
