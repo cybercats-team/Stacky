@@ -12,6 +12,7 @@ A lightweight container library for embedded projects
 - `LinkedList` - double linked list implementation. Uses `StackAlloc` to allocate items.
 - `Array` - simple dynamic array with fixed maximum capacity.
 - `ArrayView` - simple circular double-ended array container with fixed maximum capacity.
+- `Global` - singletone-like allocator allowing to place large capacity objects statically (globally) instead creating them on stack
 
 ## Reference
 
