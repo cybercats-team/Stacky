@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['initialize_0',['Initialize',['../classStacky_1_1LinkedList.html#a1253ea46a261a7a9cdcde17d88e15351',1,'Stacky::LinkedList']]],
-  ['insertafter_1',['InsertAfter',['../classStacky_1_1LinkedList.html#af69fefd2b09c90238e879581bebd7a49',1,'Stacky::LinkedList']]],
-  ['insertbefore_2',['InsertBefore',['../classStacky_1_1LinkedList.html#af7ffdab96bd299dc0e91cf5452903df6',1,'Stacky::LinkedList']]],
-  ['iterator_3',['Iterator',['../classStacky_1_1LinkedList_1_1Iterator.html#a3b73d6015abfb3f4641afaecc378e5f2',1,'Stacky::LinkedList::Iterator']]]
+  ['has_0',['Has',['../classStacky_1_1Array.html#ac6314214ab33ed7e77fdc8d8fa20668c',1,'Stacky::Array::Has()'],['../classStacky_1_1ArrayView.html#a57859301dd7ac9aaec1177e736754857',1,'Stacky::ArrayView::Has()']]],
+  ['head_1',['Head',['../classStacky_1_1LinkedList.html#acdcfce7cd3672e71e6e0c60ae24d7440',1,'Stacky::LinkedList']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['next_0',['Next',['../classStacky_1_1LinkedList_1_1Iterator.html#a9fd57e07d4c4bc872df7a9e72fd22593',1,'Stacky::LinkedList::Iterator']]]
+  ['linkedlist_0',['LinkedList',['../classStacky_1_1LinkedList.html#ae2c65eec7e2ad527a49d0e020ffc50fa',1,'Stacky::LinkedList']]]
 ];

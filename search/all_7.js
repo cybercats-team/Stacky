@@ -1,8 +1,12 @@
 var searchData=
 [
-  ['linkedlist_0',['LinkedList',['../classStacky_1_1LinkedList.html#ae2c65eec7e2ad527a49d0e020ffc50fa',1,'Stacky::LinkedList::LinkedList()'],['../classStacky_1_1LinkedList.html',1,'Stacky::LinkedList&lt; Item &gt;']]],
-  ['linkedlist_2eh_1',['LinkedList.h',['../LinkedList_8h.html',1,'']]],
-  ['linkedlist_3c_20item_20_3e_2',['LinkedList&lt; Item &gt;',['../classStacky_1_1LinkedList_1_1Iterator.html#ad5a48b99e6e50d11e6edf5115118bdf3',1,'Stacky::LinkedList::Iterator']]],
-  ['linkedlist_5ffixtures_3',['LinkedList_Fixtures',['../classStacky_1_1LinkedList.html#aea3b7887f33dcb7a7b7c7e038f64db86',1,'Stacky::LinkedList::LinkedList_Fixtures()'],['../classStacky_1_1LinkedList_1_1Iterator.html#aea3b7887f33dcb7a7b7c7e038f64db86',1,'Stacky::LinkedList::Iterator::LinkedList_Fixtures()']]],
-  ['listitem_4',['ListItem',['../structStacky_1_1LinkedList_1_1ListItem.html',1,'Stacky::LinkedList']]]
+  ['initialize_0',['Initialize',['../classStacky_1_1LinkedList.html#a1253ea46a261a7a9cdcde17d88e15351',1,'Stacky::LinkedList']]],
+  ['insertafter_1',['InsertAfter',['../classStacky_1_1LinkedList.html#af69fefd2b09c90238e879581bebd7a49',1,'Stacky::LinkedList']]],
+  ['insertbefore_2',['InsertBefore',['../classStacky_1_1LinkedList.html#af7ffdab96bd299dc0e91cf5452903df6',1,'Stacky::LinkedList']]],
+  ['int16_5ft_3',['int16_t',['../StdInt_8h.html#a8b23aa936eec66c1c69ecd7b399ddf19',1,'StdInt.h']]],
+  ['int32_5ft_4',['int32_t',['../StdInt_8h.html#a9a0446ff241a07e51ac07550c55c2870',1,'StdInt.h']]],
+  ['int8_5ft_5',['int8_t',['../StdInt_8h.html#aef0a181fd471ee04962c9ce581a83ca0',1,'StdInt.h']]],
+  ['istackalloc_6',['IStackAlloc',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
+  ['istackalloc_3c_20stacky_3a_3alinkedlist_3a_3alistitem_20_3e_7',['IStackAlloc&lt; Stacky::LinkedList::ListItem &gt;',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
+  ['iterator_8',['Iterator',['../classStacky_1_1LinkedList_1_1Iterator.html#a3b73d6015abfb3f4641afaecc378e5f2',1,'Stacky::LinkedList::Iterator::Iterator()'],['../classStacky_1_1LinkedList_1_1Iterator.html',1,'Stacky::LinkedList&lt; Item &gt;::Iterator']]]
 ];

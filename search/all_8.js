@@ -1,14 +1,8 @@
 var searchData=
 [
-  ['m_5falloc_0',['m_alloc',['../classStacky_1_1LinkedList.html#a1d3de9c09476a4df1092a7c45ed565e3',1,'Stacky::LinkedList']]],
-  ['m_5falloc_5fptr_1',['m_alloc_ptr',['../classStacky_1_1StackAlloc.html#ab6fe3e51f8f3965f8977ba36e7d21071',1,'Stacky::StackAlloc']]],
-  ['m_5fallocated_2',['m_allocated',['../classStacky_1_1StackAlloc.html#a45a77858874a38fc0f9bb5dbd7bf6e9c',1,'Stacky::StackAlloc']]],
-  ['m_5fblocks_3',['m_blocks',['../classStacky_1_1StackAlloc.html#acce4263ace9aebb546e1dc77e6aa95bf',1,'Stacky::StackAlloc']]],
-  ['m_5ffree_5fptr_4',['m_free_ptr',['../classStacky_1_1StackAlloc.html#abe25185f6ac910778af86c557ed42119',1,'Stacky::StackAlloc']]],
-  ['m_5fhead_5',['m_head',['../classStacky_1_1LinkedList.html#a9c0d3264e61a39067ab4a36b7718266c',1,'Stacky::LinkedList']]],
-  ['m_5fitem_6',['m_item',['../classStacky_1_1LinkedList_1_1Iterator.html#a867f98131cd643d107646a3451328301',1,'Stacky::LinkedList::Iterator']]],
-  ['m_5fitems_7',['m_items',['../classStacky_1_1Array.html#a1771f293694f874232b760bdf2733c81',1,'Stacky::Array']]],
-  ['m_5fnext_5fblock_8',['m_next_block',['../classStacky_1_1StackAlloc.html#a0b4f4c28d9409f00371e0c9cfdbf9634',1,'Stacky::StackAlloc']]],
-  ['m_5fsize_9',['m_size',['../classStacky_1_1Array.html#a5662b5c6dbd19a65e019909a3f6b9e70',1,'Stacky::Array::m_size()'],['../classStacky_1_1LinkedList.html#a8577bbaa3e759258564e4c2211c968b9',1,'Stacky::LinkedList::m_size()']]],
-  ['m_5ftail_10',['m_tail',['../classStacky_1_1LinkedList.html#ac533eb2673d49e3b4521bec58e596d97',1,'Stacky::LinkedList']]]
+  ['linkedlist_0',['LinkedList',['../classStacky_1_1LinkedList.html#ae2c65eec7e2ad527a49d0e020ffc50fa',1,'Stacky::LinkedList::LinkedList()'],['../classStacky_1_1LinkedList.html',1,'Stacky::LinkedList&lt; Item &gt;']]],
+  ['linkedlist_2eh_1',['LinkedList.h',['../LinkedList_8h.html',1,'']]],
+  ['linkedlist_3c_20item_20_3e_2',['LinkedList&lt; Item &gt;',['../classStacky_1_1LinkedList_1_1Iterator.html#ad5a48b99e6e50d11e6edf5115118bdf3',1,'Stacky::LinkedList::Iterator']]],
+  ['linkedlist_5ffixtures_3',['LinkedList_Fixtures',['../classStacky_1_1LinkedList.html#aea3b7887f33dcb7a7b7c7e038f64db86',1,'Stacky::LinkedList::LinkedList_Fixtures()'],['../classStacky_1_1LinkedList_1_1Iterator.html#aea3b7887f33dcb7a7b7c7e038f64db86',1,'Stacky::LinkedList::Iterator::LinkedList_Fixtures()']]],
+  ['listitem_4',['ListItem',['../structStacky_1_1LinkedList_1_1ListItem.html',1,'Stacky::LinkedList']]]
 ];

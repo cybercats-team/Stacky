@@ -1,6 +1,7 @@
 <map id="Stacky/StdInt.h" name="Stacky/StdInt.h">
-<area shape="rect" id="node1" title=" " alt="" coords="80,5,198,33"/>
+<area shape="rect" id="node1" title=" " alt="" coords="156,5,274,33"/>
 <area shape="rect" id="node2" href="$Array_8h.html" title="Fixed&#45;capacity statically allocated array container." alt="" coords="5,81,119,109"/>
-<area shape="rect" id="node3" href="$StackAlloc_8h.html" title="Abstract interface for fixed&#45;capacity static memory allocators." alt="" coords="142,81,291,109"/>
-<area shape="rect" id="node4" href="$LinkedList_8h.html" title="Statically allocated doubly linked list implementation." alt="" coords="144,157,289,184"/>
+<area shape="rect" id="node3" href="$ArrayView_8h.html" title="Fixed&#45;capacity circular array container." alt="" coords="142,81,288,109"/>
+<area shape="rect" id="node4" href="$StackAlloc_8h.html" title="Abstract interface for fixed&#45;capacity static memory allocators." alt="" coords="313,81,462,109"/>
+<area shape="rect" id="node5" href="$LinkedList_8h.html" title="Statically allocated doubly linked list implementation." alt="" coords="315,157,460,184"/>
 </map>
