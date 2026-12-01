@@ -11,6 +11,7 @@ A lightweight container library for embedded projects
 - `StackAlloc` - an malloc/free manager replacement working with equal data blocks of specific type
 - `LinkedList` - double linked list implementation. Uses `StackAlloc` to allocate items.
 - `Array` - simple dynamic array with fixed maximum capacity.
+- `ArrayView` - simple circular double-ended array container with fixed maximum capacity.
 
 ## Reference
 

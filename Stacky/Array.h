@@ -134,6 +134,16 @@ namespace Stacky {
             m_size = 0;
         }
 
+        /**
+         * @brief Returns a pointer to the underlying array storage.
+         * @return Pointer to the first element of the array.
+         * @note The returned pointer provides direct access to the entire storage buffer,
+         *       including elements beyond the current Size().
+         */
+        const Item* Data() const {
+            return m_items;
+        }
+
     private:
         Item m_items[Capacity]{}; ///< Underlying static storage buffer.
         uint16_t m_size = 0;      ///< Current number of elements in the array.

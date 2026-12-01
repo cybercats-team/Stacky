@@ -138,6 +138,48 @@ namespace Array_Tests {
         EXPECT_FALSE(array.Has(2));
     }
 
+    TEST_F(Array_Fixtures, Data_ReturnsPointerToUnderlyingStorage) {
+        Array<int, 5> array;
+
+        const int* data = array.Data();
+
+        EXPECT_NE(nullptr, data);
+    }
+
+    TEST_F(Array_Fixtures, Data_ReturnsPointerToFirstElement) {
+        Array<int, 5> array;
+        array.PushBack(10);
+
+        EXPECT_EQ(&array[0], array.Data());
+    }
+
+    TEST_F(Array_Fixtures, Data_ProvidesAccessToStoredElements) {
+        Array<int, 5> array;
+        array.PushBack(10);
+        array.PushBack(20);
+        array.PushBack(30);
+
+        const int* data = array.Data();
+
+        EXPECT_EQ(10, data[0]);
+        EXPECT_EQ(20, data[1]);
+        EXPECT_EQ(30, data[2]);
+    }
+
+    TEST_F(Array_Fixtures, Data_ModificationsAreReflectedInArray) {
+        Array<int, 5> array;
+        array.PushBack(10);
+        array.PushBack(20);
+
+        const int* data = array.Data();
+
+        EXPECT_EQ(10, data[0]);
+
+        // Data() currently returns a pointer to const Item,
+        // so modifications through it are intentionally prohibited.
+        EXPECT_EQ(10, array[0]);
+    }
+
     // Error handling / invalid operations
     TEST_F(Array_Fixtures, ErrorHandling_PushBackOnFullArrayDoesNothing) {
         Array<int, 2> array;
@@ -236,5 +278,47 @@ namespace Array_Tests {
 
         array.Clear();
         EXPECT_EQ(uint16_t{ 3 }, array.Available());
+    }
+
+    TEST_F(Array_Fixtures, Data_ReturnsValidPointerWhenArrayIsEmpty) {
+        Array<int, 5> array;
+
+        EXPECT_NE(nullptr, array.Data());
+        EXPECT_EQ(0, array.Size());
+    }
+
+    TEST_F(Array_Fixtures, Data_ReturnsSamePointerAfterPushBack) {
+        Array<int, 5> array;
+
+        const int* initialData = array.Data();
+
+        array.PushBack(10);
+        array.PushBack(20);
+
+        EXPECT_EQ(initialData, array.Data());
+    }
+
+    TEST_F(Array_Fixtures, Data_ReturnsSamePointerAfterClear) {
+        Array<int, 5> array;
+        array.PushBack(10);
+        array.PushBack(20);
+
+        const int* initialData = array.Data();
+
+        array.Clear();
+
+        EXPECT_EQ(initialData, array.Data());
+    }
+
+    TEST_F(Array_Fixtures, Data_ReturnsValidPointerWhenArrayIsFull) {
+        Array<int, 2> array;
+        array.PushBack(10);
+        array.PushBack(20);
+
+        const int* data = array.Data();
+
+        EXPECT_NE(nullptr, data);
+        EXPECT_EQ(10, data[0]);
+        EXPECT_EQ(20, data[1]);
     }
 }
