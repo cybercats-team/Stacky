@@ -32,6 +32,172 @@
 class ArrayView_Fixtures;
 
 namespace Stacky {
+    /**
+     * @class IArrayView
+     * @brief Interface for fixed-capacity circular array container.
+     *
+     * @tparam Item Type of elements stored in the container.
+     */
+    template <class Item>
+    struct IArrayView {    
+        virtual ~IArrayView() = default;
+
+        /** @name Capacity and Size
+         *  @{
+         */
+
+         /**
+          * @brief Returns the current number of elements.
+          *
+          * @return Number of stored elements.
+          */
+        virtual uint16_t Size() const = 0;
+
+        /**
+         * @brief Returns the number of available element slots.
+         *
+         * @return Remaining capacity.
+         */
+        virtual uint16_t Available() const = 0;
+
+        /**
+         * @brief Checks whether a logical index references an existing element.
+         *
+         * @param index Logical element index.
+         *
+         * @return true if index is within the current container size;
+         *         false otherwise.
+         */
+        virtual bool Has(uint16_t index) const = 0;
+
+        /** @} */
+
+        /** @name Element Modifiers
+         *  @{
+         */
+
+         /**
+          * @brief Inserts an element at the front of the container.
+          *
+          * @param item Element to insert.
+          */
+        virtual void PushFront(const Item& item) = 0;
+
+        /**
+         * @brief Removes the first element.
+         *
+         * @pre Container must not be empty.
+         */
+        virtual void PopFront() = 0;
+
+        /**
+         * @brief Inserts an element at the back of the container.
+         *
+         * @param item Element to insert.
+         */
+        virtual void PushBack(const Item& item) = 0;
+
+        /**
+         * @brief Removes the last element.
+         *
+         * @pre Container must not be empty.
+         */
+        virtual void PopBack() = 0;
+
+        /**
+         * @brief Removes all elements from the container.
+         */
+        virtual void Clear() = 0;
+
+        /** @} */
+
+        /** @name Element Access
+         *  @{
+         */
+
+         /**
+          * @brief Accesses an element by its logical index.
+          *
+          * @param index Logical element index.
+          *
+          * @return Reference to the requested element.
+          *
+          * @pre index < Size().
+          */
+        virtual Item& operator[](uint16_t index) = 0;
+
+        /**
+         * @brief Accesses an element by its logical index (const version).
+         *
+         * @param index Logical element index.
+         *
+         * @return Const reference to the requested element.
+         *
+         * @pre index < Size().
+         */
+        virtual const Item& operator[](uint16_t index) const = 0;
+
+        /**
+         * @brief Accesses an element by its logical index.
+         *
+         * @param index Logical element index.
+         *
+         * @return Reference to the requested element.
+         *
+         * @pre index < Size().
+         */
+        virtual Item& At(uint16_t index) = 0;
+
+        /**
+         * @brief Accesses an element by its logical index (const version).
+         *
+         * @param index Logical element index.
+         *
+         * @return Const reference to the requested element.
+         *
+         * @pre index < Size().
+         */
+        virtual const Item& At(uint16_t index) const = 0;
+
+        /**
+         * @brief Returns a reference to the last element.
+         *
+         * @return Reference to the last element.
+         *
+         * @pre Container must not be empty.
+         */
+        virtual Item& Back() = 0;
+
+        /**
+         * @brief Returns a const reference to the last element.
+         *
+         * @return Const reference to the last element.
+         *
+         * @pre Container must not be empty.
+         */
+        virtual const Item& Back() const = 0;
+
+        /**
+         * @brief Returns a reference to the first element.
+         *
+         * @return Reference to the first element.
+         *
+         * @pre Container must not be empty.
+         */
+        virtual Item& Front() = 0;
+
+        /**
+         * @brief Returns a const reference to the first element.
+         *
+         * @return Const reference to the first element.
+         *
+         * @pre Container must not be empty.
+         */
+        virtual const Item& Front() const = 0;
+
+        /** @} */
+    };
+
      /**
       * @class ArrayView
       * @brief Fixed-capacity circular array container.
@@ -49,7 +215,7 @@ namespace Stacky {
       * @pre Capacity > 0.
       */
     template <class Item, uint16_t Capacity>
-    class ArrayView {
+    class ArrayView : public IArrayView<Item> {
         friend class ArrayView_Fixtures;
     public:
 
@@ -62,7 +228,7 @@ namespace Stacky {
           *
           * @return Number of stored elements.
           */
-        uint16_t Size() const {
+        uint16_t Size() const override {
             return m_size;
         }
 
@@ -71,7 +237,7 @@ namespace Stacky {
          *
          * @return Remaining capacity.
          */
-        uint16_t Available() const {
+        uint16_t Available() const override {
             return Capacity - m_size;
         }
 
@@ -83,7 +249,7 @@ namespace Stacky {
          * @return true if index is within the current container size;
          *         false otherwise.
          */
-        bool Has(uint16_t index) const {
+        bool Has(uint16_t index) const override {
             return index < m_size;
         }
 
@@ -102,7 +268,7 @@ namespace Stacky {
           *
           * @param item Element to insert.
           */
-        void PushFront(const Item& item) {
+        void PushFront(const Item& item) override {
             if (m_size >= Capacity) {
                 return;
             }
@@ -120,7 +286,7 @@ namespace Stacky {
          *
          * @pre Container must not be empty.
          */
-        void PopFront() {
+        void PopFront() override {
             m_start = (m_start == Capacity - 1U) ? 0U : m_start + 1U;
             --m_size;
         }
@@ -132,7 +298,7 @@ namespace Stacky {
          *
          * @param item Element to insert.
          */
-        void PushBack(const Item& item) {
+        void PushBack(const Item& item) override {
             if (m_size >= Capacity) {
                 return;
             }
@@ -145,7 +311,7 @@ namespace Stacky {
          *
          * @pre Container must not be empty.
          */
-        void PopBack() {
+        void PopBack() override {
             --m_size;
         }
 
@@ -155,7 +321,7 @@ namespace Stacky {
          * Resets the logical size and starting position.
          * The underlying storage is not cleared.
          */
-        void Clear() {
+        void Clear() override {
             m_size = 0;
             m_start = 0;
         }
@@ -177,7 +343,7 @@ namespace Stacky {
           *
           * @pre index < Size().
           */
-        Item& operator[](uint16_t index) {
+        Item& operator[](uint16_t index) override {
             return m_items[GetIndex(index)];
         }
 
@@ -192,7 +358,7 @@ namespace Stacky {
          *
          * @pre index < Size().
          */
-        const Item& operator[](uint16_t index) const {
+        const Item& operator[](uint16_t index) const override {
             return m_items[GetIndex(index)];
         }
 
@@ -207,7 +373,7 @@ namespace Stacky {
          *
          * @pre index < Size().
          */
-        Item& At(uint16_t index) {
+        Item& At(uint16_t index) override {
             return m_items[GetIndex(index)];
         }
 
@@ -222,7 +388,7 @@ namespace Stacky {
          *
          * @pre index < Size().
          */
-        const Item& At(uint16_t index) const {
+        const Item& At(uint16_t index) const override {
             return m_items[GetIndex(index)];
         }
 
@@ -233,7 +399,7 @@ namespace Stacky {
          *
          * @pre Container must not be empty.
          */
-        Item& Back() {
+        Item& Back() override {
             return m_items[GetIndex(m_size - 1U)];
         }
 
@@ -244,7 +410,7 @@ namespace Stacky {
          *
          * @pre Container must not be empty.
          */
-        const Item& Back() const {
+        const Item& Back() const override {
             return m_items[GetIndex(m_size - 1U)];
         }
 
@@ -255,7 +421,7 @@ namespace Stacky {
          *
          * @pre Container must not be empty.
          */
-        Item& Front() {
+        Item& Front() override {
             return m_items[GetIndex(0)];
         }
 
@@ -266,7 +432,7 @@ namespace Stacky {
          *
          * @pre Container must not be empty.
          */
-        const Item& Front() const {
+        const Item& Front() const override {
             return m_items[GetIndex(0)];
         }
 

@@ -28,13 +28,119 @@ class Array_Fixtures;
 
 namespace Stacky {
     /**
+     * @class IArrayView
+     * @brief  Fixed-capacity static array container.
+     *
+     * @tparam Item Type of elements stored in the container.
+     */
+    template <class Item>
+    struct IArray {
+        virtual ~IArray() = default;
+
+        // Element access
+
+        /**
+         * @brief Accesses the element at the specified index without bounds checking.
+         * @param index Position of the element to return.
+         * @return Reference to the requested element.
+         */
+        virtual Item& operator[](uint16_t index) = 0;
+
+        /**
+         * @brief Accesses the element at the specified index without bounds checking (const).
+         * @param index Position of the element to return.
+         * @return Const reference to the requested element.
+         */
+        virtual const Item& operator[](uint16_t index) const = 0;
+
+        /**
+         * @brief Accesses the element at the specified index.
+         * @warning Does not perform bounds checking; ensure Has(index) is true before calling.
+         * @param index Position of the element to return.
+         * @return Reference to the requested element.
+         */
+        virtual Item& At(uint16_t index) = 0;
+
+        /**
+         * @brief Accesses the element at the specified index (const).
+         * @warning Does not perform bounds checking; ensure Has(index) is true before calling.
+         * @param index Position of the element to return.
+         * @return Const reference to the requested element.
+         */
+        virtual const Item& At(uint16_t index) const = 0;
+
+        /**
+         * @brief Returns a reference to the last element in the array.
+         * @warning Calling this on an empty array causes undefined behavior.
+         * @return Reference to the last element.
+         */
+        virtual Item& Back() = 0;
+
+        /**
+         * @brief Returns a const reference to the last element in the array.
+         * @warning Calling this on an empty array causes undefined behavior.
+         * @return Const reference to the last element.
+         */
+        virtual const Item& Back() const = 0;
+
+        // Capacity
+
+        /**
+         * @brief Returns the current number of elements in the array.
+         * @return Number of stored elements.
+         */
+        virtual uint16_t Size() const = 0;
+
+        /**
+         * @brief Returns the remaining free space in the array.
+         * @return Number of elements that can still be added (Capacity - Size()).
+         */
+        virtual uint16_t Available() const = 0;
+
+        /**
+         * @brief Checks whether the given index is within the valid range of stored elements.
+         * @param index Index to check.
+         * @return true if index < Size(), false otherwise.
+         */
+        virtual bool Has(uint16_t index) const = 0;
+
+        // Modifiers
+
+        /**
+         * @brief Appends a copy of the given element to the end of the array.
+         * @note If the array is already full (Size() == Capacity), the call is safely ignored.
+         * @param item The element value to append.
+         */
+        virtual void PushBack(const Item& item) = 0;
+
+        /**
+         * @brief Removes the last element of the array.
+         * @note If the array is empty, the call is safely ignored.
+         */
+        virtual void PopBack() = 0;
+
+        /**
+         * @brief Removes all elements from the array by resetting its size to zero.
+         */
+        virtual void Clear() = 0;
+
+        /**
+         * @brief Returns a pointer to the underlying array storage.
+         * @return Pointer to the first element of the array.
+         * @note The returned pointer provides direct access to the entire storage buffer,
+         *       including elements beyond the current Size().
+         */
+        virtual const Item* Data() const = 0;
+    };
+
+    /**
      * @brief Fixed-capacity static array container without dynamic memory allocation.
      *
      * @tparam Item Type of elements stored in the array.
      * @tparam Capacity Maximum number of elements the array can hold.
      */
     template <class Item, uint16_t Capacity>
-    class Array {
+    class Array : public IArray<Item> {
         friend class Array_Fixtures;
     public:
         // Element access
@@ -44,14 +150,14 @@ namespace Stacky {
          * @param index Position of the element to return.
          * @return Reference to the requested element.
          */
-        Item& operator[](uint16_t index) { return m_items[index]; }
+        Item& operator[](uint16_t index) override { return m_items[index]; }
 
         /**
          * @brief Accesses the element at the specified index without bounds checking (const).
          * @param index Position of the element to return.
          * @return Const reference to the requested element.
          */
-        const Item& operator[](uint16_t index) const { return m_items[index]; }
+        const Item& operator[](uint16_t index) const override { return m_items[index]; }
 
         /**
          * @brief Accesses the element at the specified index.
@@ -59,7 +165,7 @@ namespace Stacky {
          * @param index Position of the element to return.
          * @return Reference to the requested element.
          */
-        Item& At(uint16_t index) { return m_items[index]; }
+        Item& At(uint16_t index) override { return m_items[index]; }
 
         /**
          * @brief Accesses the element at the specified index (const).
@@ -67,21 +173,21 @@ namespace Stacky {
          * @param index Position of the element to return.
          * @return Const reference to the requested element.
          */
-        const Item& At(uint16_t index) const { return m_items[index]; }
+        const Item& At(uint16_t index) const override { return m_items[index]; }
 
         /**
          * @brief Returns a reference to the last element in the array.
          * @warning Calling this on an empty array causes undefined behavior.
          * @return Reference to the last element.
          */
-        Item& Back() { return m_items[m_size - 1]; }
+        Item& Back() override { return m_items[m_size - 1]; }
 
         /**
          * @brief Returns a const reference to the last element in the array.
          * @warning Calling this on an empty array causes undefined behavior.
          * @return Const reference to the last element.
          */
-        const Item& Back() const { return m_items[m_size - 1]; }
+        const Item& Back() const override { return m_items[m_size - 1]; }
 
         // Capacity
 
@@ -89,20 +195,20 @@ namespace Stacky {
          * @brief Returns the current number of elements in the array.
          * @return Number of stored elements.
          */
-        uint16_t Size() const { return m_size; }
+        uint16_t Size() const override { return m_size; }
 
         /**
          * @brief Returns the remaining free space in the array.
          * @return Number of elements that can still be added (Capacity - Size()).
          */
-        uint16_t Available() const { return Capacity - m_size; }
+        uint16_t Available() const override { return Capacity - m_size; }
 
         /**
          * @brief Checks whether the given index is within the valid range of stored elements.
          * @param index Index to check.
          * @return true if index < Size(), false otherwise.
          */
-        bool Has(uint16_t index) const { return index < m_size; }
+        bool Has(uint16_t index) const override { return index < m_size; }
 
         // Modifiers
 
@@ -111,7 +217,7 @@ namespace Stacky {
          * @note If the array is already full (Size() == Capacity), the call is safely ignored.
          * @param item The element value to append.
          */
-        void PushBack(const Item& item) {
+        void PushBack(const Item& item) override {
             if (m_size < Capacity) {
                 m_items[m_size++] = item;
             }
@@ -121,7 +227,7 @@ namespace Stacky {
          * @brief Removes the last element of the array.
          * @note If the array is empty, the call is safely ignored.
          */
-        void PopBack() {
+        void PopBack() override {
             if (m_size > 0) {
                 --m_size;
             }
@@ -130,7 +236,7 @@ namespace Stacky {
         /**
          * @brief Removes all elements from the array by resetting its size to zero.
          */
-        void Clear() {
+        void Clear() override {
             m_size = 0;
         }
 
@@ -140,7 +246,7 @@ namespace Stacky {
          * @note The returned pointer provides direct access to the entire storage buffer,
          *       including elements beyond the current Size().
          */
-        const Item* Data() const {
+        const Item* Data() const override {
             return m_items;
         }
 
