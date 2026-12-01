@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['value_0',['value',['../structStacky_1_1LinkedListTraits_1_1ListItem.html#a2a4d16503265c24601eb3dbf881afdc4',1,'Stacky::LinkedListTraits::ListItem']]]
+  ['s_5finstance_0',['s_instance',['../classStacky_1_1Global.html#a9b1ed8a2d10215f70f33d4897106d603',1,'Stacky::Global']]]
 ];

@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['getindex_0',['GetIndex',['../classStacky_1_1ArrayView.html#a19b19ead5ae91421af1626876788d933',1,'Stacky::ArrayView']]]
+  ['get_0',['Get',['../classStacky_1_1Global.html#a773b72469e11b936a4378306d8672374',1,'Stacky::Global']]],
+  ['getindex_1',['GetIndex',['../classStacky_1_1ArrayView.html#a19b19ead5ae91421af1626876788d933',1,'Stacky::ArrayView']]],
+  ['global_2',['Global',['../classStacky_1_1Global.html#ab9035f853bc1341a435aaa00440d0984',1,'Stacky::Global']]]
 ];
