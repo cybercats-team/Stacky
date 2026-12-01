@@ -1,5 +1,5 @@
 var searchData=
 [
   ['free_0',['Free',['../structStacky_1_1IStackAlloc.html#a2298026508ae1534bff9e34be28c4065',1,'Stacky::IStackAlloc::Free()'],['../classStacky_1_1StackAlloc.html#a09bf81384abe89228265bd64f7bc84e0',1,'Stacky::StackAlloc::Free()']]],
-  ['front_1',['Front',['../classStacky_1_1ArrayView.html#af4b43255c30fc2e5dcec97918ac75788',1,'Stacky::ArrayView::Front()'],['../classStacky_1_1ArrayView.html#a99beec2af949847d0f23ab9f1264f2bc',1,'Stacky::ArrayView::Front() const']]]
+  ['front_1',['Front',['../structStacky_1_1IArrayView.html#ae346ae22cf4782a35d0ef4664cf33e05',1,'Stacky::IArrayView::Front()=0'],['../structStacky_1_1IArrayView.html#a10da4b474a7060d7f9f58d61ee6b495d',1,'Stacky::IArrayView::Front() const =0'],['../classStacky_1_1ArrayView.html#a3ae47d9436bae4d41c08b582837c5f81',1,'Stacky::ArrayView::Front() override'],['../classStacky_1_1ArrayView.html#a3f4a10a07c65d06c7fc344f8caf6d2ac',1,'Stacky::ArrayView::Front() const override']]]
 ];
