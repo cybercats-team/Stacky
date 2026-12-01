@@ -1,0 +1,96 @@
+#-------------------------------------------------
+# Project
+#-------------------------------------------------
+PROJECT_NAME           = "Stacky"
+PROJECT_BRIEF          = "Lightweight static container library for embedded projects"
+PROJECT_NUMBER         = 1.0
+OUTPUT_DIRECTORY       = docs
+
+#-------------------------------------------------
+# Input
+#-------------------------------------------------
+INPUT                  = Stacky
+FILE_PATTERNS          = *.h
+RECURSIVE              = YES
+
+#-------------------------------------------------
+# Extraction
+#-------------------------------------------------
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+EXTRACT_ANON_NSPACES   = YES
+
+#-------------------------------------------------
+# C++
+#-------------------------------------------------
+OPTIMIZE_OUTPUT_FOR_C  = NO
+BUILTIN_STL_SUPPORT    = YES
+TYPEDEF_HIDES_STRUCT   = NO
+
+#-------------------------------------------------
+# Templates
+#-------------------------------------------------
+HIDE_UNDOC_MEMBERS     = NO
+HIDE_UNDOC_CLASSES     = NO
+INLINE_INFO            = YES
+
+#-------------------------------------------------
+# Source browsing
+#-------------------------------------------------
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = YES
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+
+#-------------------------------------------------
+# Diagrams
+#-------------------------------------------------
+HAVE_DOT               = YES
+CLASS_DIAGRAMS         = YES
+CALL_GRAPH             = NO
+CALLER_GRAPH           = NO
+UML_LOOK               = YES
+DOT_UML_DETAILS        = YES
+
+#-------------------------------------------------
+# Warnings
+#-------------------------------------------------
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = YES
+
+#-------------------------------------------------
+# HTML output
+#-------------------------------------------------
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+HTML_COLORSTYLE        = AUTO_LIGHT
+
+#-------------------------------------------------
+# LaTeX/PDF
+#-------------------------------------------------
+GENERATE_LATEX         = NO
+
+#-------------------------------------------------
+# Namespace handling
+#-------------------------------------------------
+SHOW_NAMESPACES        = YES
+SHOW_INCLUDE_FILES     = YES
+
+#-------------------------------------------------
+# Preprocessing
+#-------------------------------------------------
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = NO
+EXPAND_ONLY_PREDEF     = NO
+
+#-------------------------------------------------
+# Misc
+#-------------------------------------------------
+QUIET                  = NO
+JAVADOC_AUTOBRIEF      = YES
+MARKDOWN_SUPPORT       = YES
+AUTOLINK_SUPPORT       = YES
+TAB_SIZE               = 4
