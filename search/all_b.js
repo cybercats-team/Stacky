@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['operator_20bool_0',['operator bool',['../classStacky_1_1LinkedListTraits_1_1Iterator.html#a4e0288fbf2f696dae31ca404eb09de70',1,'Stacky::LinkedListTraits::Iterator']]],
-  ['operator_2a_1',['operator*',['../classStacky_1_1LinkedListTraits_1_1Iterator.html#aa22f203e13ab1fe897e7233c64a1e83e',1,'Stacky::LinkedListTraits::Iterator']]],
-  ['operator_5b_5d_2',['operator[]',['../structStacky_1_1IArray.html#a1f930fb3a8907646f2c62b5ab2d80a11',1,'Stacky::IArray::operator[](uint16_t index)=0'],['../structStacky_1_1IArray.html#a6d843f419dcb7ebc3ca365454370ec7e',1,'Stacky::IArray::operator[](uint16_t index) const =0'],['../classStacky_1_1Array.html#a1d3053f20e89d160731cb5f9cee64b7b',1,'Stacky::Array::operator[](uint16_t index) override'],['../classStacky_1_1Array.html#a8649e0cf923158b316a07b891a3d586a',1,'Stacky::Array::operator[](uint16_t index) const override'],['../structStacky_1_1IArrayView.html#a8a769d416f6e170b395181fd9981ce69',1,'Stacky::IArrayView::operator[](uint16_t index)=0'],['../structStacky_1_1IArrayView.html#a9c243a61d57354047e8c814adc8bc68b',1,'Stacky::IArrayView::operator[](uint16_t index) const =0'],['../classStacky_1_1ArrayView.html#a16f3666dd083d7648a7c9ee2212b1ab7',1,'Stacky::ArrayView::operator[](uint16_t index) override'],['../classStacky_1_1ArrayView.html#ac5388fde7992e0dd000b97a695334560',1,'Stacky::ArrayView::operator[](uint16_t index) const override']]]
+  ['next_0',['next',['../structStacky_1_1LinkedListTraits_1_1ListItem.html#a1532fbd0016c743077c544fb8a023bc5',1,'Stacky::LinkedListTraits::ListItem']]],
+  ['next_1',['Next',['../classStacky_1_1LinkedListTraits_1_1Iterator.html#aad5289f1528517eb64c6ec4261db5a79',1,'Stacky::LinkedListTraits::Iterator']]]
 ];

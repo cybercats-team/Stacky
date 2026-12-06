@@ -76,11 +76,15 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#pri-static-methods">Static Private Member Functions</a> &#124;
+<a href="#pri-static-attribs">Static Private Attributes</a> &#124;
 <a href="#friends">Friends</a> &#124;
 <a href="classStacky_1_1Fnv1a-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Stacky::Fnv1a Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>FNV-1a 32-bit hash implementation.  
+ <a href="classStacky_1_1Fnv1a.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="Hash_8h_source.html">Hash.h</a>&gt;</code></p>
 <div class="dynheader">
@@ -88,27 +92,237 @@ Collaboration diagram for Stacky::Fnv1a:</div>
 <div class="dyncontent">
 <div class="center"><img src="classStacky_1_1Fnv1a__coll__graph.png" border="0" usemap="#aStacky_1_1Fnv1a_coll__map" alt="Collaboration graph"/></div>
 <map name="aStacky_1_1Fnv1a_coll__map" id="aStacky_1_1Fnv1a_coll__map">
-<area shape="rect" title=" " alt="" coords="5,5,203,124"/>
+<area shape="rect" title="FNV&#45;1a 32&#45;bit hash implementation." alt="" coords="5,5,203,311"/>
 </map>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
 <tr class="memitem:ae096c935f598d4ae252dfce9e59b5f78"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">HashBytes</a> (const <a class="el" href="StdInt_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a> *first, <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> count)</td></tr>
+<tr class="memdesc:ae096c935f598d4ae252dfce9e59b5f78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the FNV-1a hash of binary data.  <br /></td></tr>
 <tr class="separator:ae096c935f598d4ae252dfce9e59b5f78"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fd3e501308c722298ccc71427cc80f2"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1Fnv1a.html#a7fd3e501308c722298ccc71427cc80f2">HashBytes</a> (const signed char *first, <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> count)</td></tr>
+<tr class="memdesc:a7fd3e501308c722298ccc71427cc80f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the FNV-1a hash of binary data.  <br /></td></tr>
+<tr class="separator:a7fd3e501308c722298ccc71427cc80f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2d1ca76782ef2442d10301d8613046a0"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1Fnv1a.html#a2d1ca76782ef2442d10301d8613046a0">HashBytes</a> (const char *first, <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> count)</td></tr>
+<tr class="memdesc:a2d1ca76782ef2442d10301d8613046a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the FNV-1a hash of a character sequence.  <br /></td></tr>
+<tr class="separator:a2d1ca76782ef2442d10301d8613046a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd2125b3d5b01463380387dfaf8f7141"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1Fnv1a.html#abd2125b3d5b01463380387dfaf8f7141">HashBytes</a> (const char *first)</td></tr>
+<tr class="memdesc:abd2125b3d5b01463380387dfaf8f7141"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the FNV-1a hash of a null-terminated string.  <br /></td></tr>
+<tr class="separator:abd2125b3d5b01463380387dfaf8f7141"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Static Private Attributes</h2></td></tr>
+<tr class="memitem:a34d251560a554e7b744496080569aed9"><td class="memItemLeft" align="right" valign="top">static constexpr <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1Fnv1a.html#a34d251560a554e7b744496080569aed9">kFnvOffsetBasis</a> = 2166136261U</td></tr>
+<tr class="memdesc:a34d251560a554e7b744496080569aed9"><td class="mdescLeft">&#160;</td><td class="mdescRight">FNV-1a 32-bit offset basis.  <br /></td></tr>
+<tr class="separator:a34d251560a554e7b744496080569aed9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acdb362f64a880b058e090c124d220006"><td class="memItemLeft" align="right" valign="top">static constexpr <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1Fnv1a.html#acdb362f64a880b058e090c124d220006">kFnvPrime</a> = 16777619U</td></tr>
+<tr class="memdesc:acdb362f64a880b058e090c124d220006"><td class="mdescLeft">&#160;</td><td class="mdescRight">FNV-1a 32-bit prime.  <br /></td></tr>
+<tr class="separator:acdb362f64a880b058e090c124d220006"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
 <tr class="memitem:a0f3cf97d726ff9cf2278601abe090e67"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
 <tr class="memitem:a0f3cf97d726ff9cf2278601abe090e67"><td class="memTemplItemLeft" align="right" valign="top">class&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStacky_1_1Fnv1a.html#a0f3cf97d726ff9cf2278601abe090e67">Hash</a></td></tr>
 <tr class="separator:a0f3cf97d726ff9cf2278601abe090e67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf14057c50bbfc3c7fcd5d26cd590314"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1Fnv1a.html#aaf14057c50bbfc3c7fcd5d26cd590314">Fnv1a_Fixtures</a></td></tr>
+<tr class="separator:aaf14057c50bbfc3c7fcd5d26cd590314"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock">
-<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00009">9</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<div class="textblock"><p>FNV-1a 32-bit hash implementation. </p>
+<p>Provides internal hashing functions for binary data and null-terminated strings. Binary data is processed by an explicit byte count, while string data is processed until a null terminator or the specified maximum count is reached.</p>
+<p>This is an internal helper used by the <a class="el" href="classStacky_1_1Hash.html">Hash</a> class. </p>
+
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00028">28</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
+<a id="abd2125b3d5b01463380387dfaf8f7141" name="abd2125b3d5b01463380387dfaf8f7141"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd2125b3d5b01463380387dfaf8f7141">&#9670;&#160;</a></span>HashBytes() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> Stacky::Fnv1a::HashBytes </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>first</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the FNV-1a hash of a null-terminated string. </p>
+<p>Processes characters until the null terminator is encountered.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">first</td><td>Pointer to the null-terminated input string.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Calculated 32-bit FNV-1a hash.</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd><code>first</code> must point to a valid null-terminated string. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00158">158</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  158</span>                                                      {</div>
+<div class="line"><span class="lineno">  159</span>        <a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> result = <a class="code hl_variable" href="classStacky_1_1Fnv1a.html#a34d251560a554e7b744496080569aed9">kFnvOffsetBasis</a>;</div>
+<div class="line"><span class="lineno">  160</span>        <span class="keywordtype">char</span> symbol = 0;</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> next = 0; <span class="charliteral">&#39;\0&#39;</span> != (symbol = first[next]); ++next) {</div>
+<div class="line"><span class="lineno">  163</span>            result ^= <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="StdInt_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a><span class="keyword">&gt;</span>(symbol);</div>
+<div class="line"><span class="lineno">  164</span>            result *= <a class="code hl_variable" href="classStacky_1_1Fnv1a.html#acdb362f64a880b058e090c124d220006">kFnvPrime</a>;</div>
+<div class="line"><span class="lineno">  165</span>        }</div>
+<div class="line"><span class="lineno">  166</span> </div>
+<div class="line"><span class="lineno">  167</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  168</span>    }</div>
+<div class="ttc" id="aStdInt_8h_html_a0ba18cab9bd5513695cbe748e9bb4879"><div class="ttname"><a href="StdInt_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a></div><div class="ttdeci">unsigned char uint8_t</div><div class="ttdef"><b>Definition:</b> <a href="StdInt_8h_source.html#l00026">StdInt.h:26</a></div></div>
+<div class="ttc" id="aStdInt_8h_html_ab551ebe9463ca1d57f79f7accd491ed5"><div class="ttname"><a href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a></div><div class="ttdeci">unsigned long uint32_t</div><div class="ttdef"><b>Definition:</b> <a href="StdInt_8h_source.html#l00030">StdInt.h:30</a></div></div>
+<div class="ttc" id="aclassStacky_1_1Fnv1a_html_a34d251560a554e7b744496080569aed9"><div class="ttname"><a href="classStacky_1_1Fnv1a.html#a34d251560a554e7b744496080569aed9">Stacky::Fnv1a::kFnvOffsetBasis</a></div><div class="ttdeci">static constexpr uint32_t kFnvOffsetBasis</div><div class="ttdoc">FNV-1a 32-bit offset basis.</div><div class="ttdef"><b>Definition:</b> <a href="Hash_8h_source.html#l00038">Hash.h:38</a></div></div>
+<div class="ttc" id="aclassStacky_1_1Fnv1a_html_acdb362f64a880b058e090c124d220006"><div class="ttname"><a href="classStacky_1_1Fnv1a.html#acdb362f64a880b058e090c124d220006">Stacky::Fnv1a::kFnvPrime</a></div><div class="ttdeci">static constexpr uint32_t kFnvPrime</div><div class="ttdoc">FNV-1a 32-bit prime.</div><div class="ttdef"><b>Definition:</b> <a href="Hash_8h_source.html#l00045">Hash.h:45</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="Hash_8h_source.html#l00038">kFnvOffsetBasis</a>, and <a class="el" href="Hash_8h_source.html#l00045">kFnvPrime</a>.</p>
+
+</div>
+</div>
+<a id="a2d1ca76782ef2442d10301d8613046a0" name="a2d1ca76782ef2442d10301d8613046a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d1ca76782ef2442d10301d8613046a0">&#9670;&#160;</a></span>HashBytes() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> Stacky::Fnv1a::HashBytes </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>first</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td>
+          <td class="paramname"><em>count</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the FNV-1a hash of a character sequence. </p>
+<p>Processes characters until a null terminator is encountered or <code>count</code> characters have been processed, whichever comes first.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">first</td><td>Pointer to the first character of the input sequence. </td></tr>
+    <tr><td class="paramname">count</td><td>Maximum number of characters to process.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Calculated 32-bit FNV-1a hash.</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>If <code>count</code> is greater than zero, <code>first</code> must point to readable characters up to the first null terminator or <code>count</code> characters. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00138">138</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  141</span>      {</div>
+<div class="line"><span class="lineno">  142</span>        <a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> result = <a class="code hl_variable" href="classStacky_1_1Fnv1a.html#a34d251560a554e7b744496080569aed9">kFnvOffsetBasis</a>;</div>
+<div class="line"><span class="lineno">  143</span> </div>
+<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> next = 0; next &lt; count; ++next) {</div>
+<div class="line"><span class="lineno">  145</span>            <span class="keyword">const</span> <span class="keywordtype">char</span> symbol = first[next];</div>
+<div class="line"><span class="lineno">  146</span> </div>
+<div class="line"><span class="lineno">  147</span>            <span class="keywordflow">if</span> (<span class="charliteral">&#39;\0&#39;</span> == symbol) {</div>
+<div class="line"><span class="lineno">  148</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  149</span>            }</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>            result ^= <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="StdInt_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a><span class="keyword">&gt;</span>(symbol);</div>
+<div class="line"><span class="lineno">  152</span>            result *= <a class="code hl_variable" href="classStacky_1_1Fnv1a.html#acdb362f64a880b058e090c124d220006">kFnvPrime</a>;</div>
+<div class="line"><span class="lineno">  153</span>        }</div>
+<div class="line"><span class="lineno">  154</span> </div>
+<div class="line"><span class="lineno">  155</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  156</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="Hash_8h_source.html#l00038">kFnvOffsetBasis</a>, and <a class="el" href="Hash_8h_source.html#l00045">kFnvPrime</a>.</p>
+
+</div>
+</div>
+<a id="a7fd3e501308c722298ccc71427cc80f2" name="a7fd3e501308c722298ccc71427cc80f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fd3e501308c722298ccc71427cc80f2">&#9670;&#160;</a></span>HashBytes() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> Stacky::Fnv1a::HashBytes </td>
+          <td>(</td>
+          <td class="paramtype">const signed char *&#160;</td>
+          <td class="paramname"><em>first</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td>
+          <td class="paramname"><em>count</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the FNV-1a hash of binary data. </p>
+<p>Processes exactly <code>count</code> bytes, including any null bytes. Signed byte values are interpreted as their corresponding unsigned byte values.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">first</td><td>Pointer to the first byte of the input data. </td></tr>
+    <tr><td class="paramname">count</td><td>Number of bytes to process.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Calculated 32-bit FNV-1a hash.</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>If <code>count</code> is greater than zero, <code>first</code> must point to at least <code>count</code> readable bytes. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00124">124</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  127</span>      {</div>
+<div class="line"><span class="lineno">  128</span>        <a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> result = <a class="code hl_variable" href="classStacky_1_1Fnv1a.html#a34d251560a554e7b744496080569aed9">kFnvOffsetBasis</a>;</div>
+<div class="line"><span class="lineno">  129</span> </div>
+<div class="line"><span class="lineno">  130</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> next = 0; next &lt; count; ++next) {</div>
+<div class="line"><span class="lineno">  131</span>            result ^= <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="StdInt_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a><span class="keyword">&gt;</span>(first[next]);</div>
+<div class="line"><span class="lineno">  132</span>            result *= <a class="code hl_variable" href="classStacky_1_1Fnv1a.html#acdb362f64a880b058e090c124d220006">kFnvPrime</a>;</div>
+<div class="line"><span class="lineno">  133</span>        }</div>
+<div class="line"><span class="lineno">  134</span> </div>
+<div class="line"><span class="lineno">  135</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  136</span>    }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="Hash_8h_source.html#l00038">kFnvOffsetBasis</a>, and <a class="el" href="Hash_8h_source.html#l00045">kFnvPrime</a>.</p>
+
+</div>
+</div>
 <a id="ae096c935f598d4ae252dfce9e59b5f78" name="ae096c935f598d4ae252dfce9e59b5f78"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae096c935f598d4ae252dfce9e59b5f78">&#9670;&#160;</a></span>HashBytes()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae096c935f598d4ae252dfce9e59b5f78">&#9670;&#160;</a></span>HashBytes() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -141,25 +355,59 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00015">15</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   15</span>                                                                         {</div>
-<div class="line"><span class="lineno">   16</span>        <span class="keyword">constexpr</span> <a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> fnv_offset_basis = 2166136261U;</div>
-<div class="line"><span class="lineno">   17</span>        <span class="keyword">constexpr</span> <a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> fnv_prime = 16777619U;</div>
-<div class="line"><span class="lineno">   18</span> </div>
-<div class="line"><span class="lineno">   19</span>        <a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> result = fnv_offset_basis;</div>
-<div class="line"><span class="lineno">   20</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> next = 0; next &lt; count; ++next) {</div>
-<div class="line"><span class="lineno">   21</span>            <span class="comment">// fold in another byte</span></div>
-<div class="line"><span class="lineno">   22</span>            result ^= <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a><span class="keyword">&gt;</span>(first[next]);</div>
-<div class="line"><span class="lineno">   23</span>            result *= fnv_prime;</div>
-<div class="line"><span class="lineno">   24</span>        }</div>
-<div class="line"><span class="lineno">   25</span> </div>
-<div class="line"><span class="lineno">   26</span>        <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">   27</span>    }</div>
-<div class="ttc" id="aStdInt_8h_html_ab551ebe9463ca1d57f79f7accd491ed5"><div class="ttname"><a href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a></div><div class="ttdeci">unsigned long uint32_t</div><div class="ttdef"><b>Definition:</b> <a href="StdInt_8h_source.html#l00030">StdInt.h:30</a></div></div>
+<p>Calculates the FNV-1a hash of binary data. </p>
+<p>Processes exactly <code>count</code> bytes, including any null bytes.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">first</td><td>Pointer to the first byte of the input data. </td></tr>
+    <tr><td class="paramname">count</td><td>Number of bytes to process.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Calculated 32-bit FNV-1a hash.</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>If <code>count</code> is greater than zero, <code>first</code> must point to at least <code>count</code> readable bytes. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00110">110</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  113</span>      {</div>
+<div class="line"><span class="lineno">  114</span>        <a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> result = <a class="code hl_variable" href="classStacky_1_1Fnv1a.html#a34d251560a554e7b744496080569aed9">kFnvOffsetBasis</a>;</div>
+<div class="line"><span class="lineno">  115</span> </div>
+<div class="line"><span class="lineno">  116</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> next = 0; next &lt; count; ++next) {</div>
+<div class="line"><span class="lineno">  117</span>            result ^= <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a><span class="keyword">&gt;</span>(first[next]);</div>
+<div class="line"><span class="lineno">  118</span>            result *= <a class="code hl_variable" href="classStacky_1_1Fnv1a.html#acdb362f64a880b058e090c124d220006">kFnvPrime</a>;</div>
+<div class="line"><span class="lineno">  119</span>        }</div>
+<div class="line"><span class="lineno">  120</span> </div>
+<div class="line"><span class="lineno">  121</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  122</span>    }</div>
 </div><!-- fragment -->
+<p class="reference">References <a class="el" href="Hash_8h_source.html#l00038">kFnvOffsetBasis</a>, and <a class="el" href="Hash_8h_source.html#l00045">kFnvPrime</a>.</p>
+
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Function Documentation</h2>
+<a id="aaf14057c50bbfc3c7fcd5d26cd590314" name="aaf14057c50bbfc3c7fcd5d26cd590314"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf14057c50bbfc3c7fcd5d26cd590314">&#9670;&#160;</a></span>Fnv1a_Fixtures</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class Fnv1a_Fixtures</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00030">30</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+
+</div>
+</div>
 <a id="a0f3cf97d726ff9cf2278601abe090e67" name="a0f3cf97d726ff9cf2278601abe090e67"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0f3cf97d726ff9cf2278601abe090e67">&#9670;&#160;</a></span>Hash</h2>
 
@@ -182,7 +430,66 @@ template&lt;typename T &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00010">10</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00029">29</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a34d251560a554e7b744496080569aed9" name="a34d251560a554e7b744496080569aed9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34d251560a554e7b744496080569aed9">&#9670;&#160;</a></span>kFnvOffsetBasis</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> Stacky::Fnv1a::kFnvOffsetBasis = 2166136261U</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>FNV-1a 32-bit offset basis. </p>
+<p>Initial hash value defined by the FNV-1a algorithm. </p>
+
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00038">38</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="Hash_8h_source.html#l00110">HashBytes()</a>.</p>
+
+</div>
+</div>
+<a id="acdb362f64a880b058e090c124d220006" name="acdb362f64a880b058e090c124d220006"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdb362f64a880b058e090c124d220006">&#9670;&#160;</a></span>kFnvPrime</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr <a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> Stacky::Fnv1a::kFnvPrime = 16777619U</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>FNV-1a 32-bit prime. </p>
+<p>Multiplication constant applied after incorporating each byte. </p>
+
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00045">45</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="Hash_8h_source.html#l00110">HashBytes()</a>.</p>
 
 </div>
 </div>
