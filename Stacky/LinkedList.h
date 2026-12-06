@@ -27,7 +27,7 @@
 class LinkedList_Fixtures;
 
 namespace Stacky {
-    template <class Item> class LinkedList;
+    template <class Item> class BasicLinkedList;
 
     /**
      * @brief Provides type definitions associated with a linked list.
@@ -65,7 +65,7 @@ namespace Stacky {
          *       is deleted or when the list is cleared.
          */
         class Iterator {
-            friend class LinkedList<Item>;
+            friend class BasicLinkedList<Item>;
             friend class LinkedList_Fixtures;
 
         public:
@@ -140,7 +140,14 @@ namespace Stacky {
     template <class Item>
     struct ILinkedList {
     public:
+        /**
+         * @brief Iterator type used to traverse the linked list.
+         */
         using Iterator = typename LinkedListTraits<Item>::Iterator;
+
+        /**
+         * @brief Node type used to store linked-list elements.
+         */
         using ListItem = typename LinkedListTraits<Item>::ListItem;
 
         /**
@@ -337,20 +344,10 @@ namespace Stacky {
      *       cannot provide another node.
      */
     template <class Item>
-    class LinkedList : public ILinkedList<Item> {
+    class BasicLinkedList : public ILinkedList<Item> {
         friend class LinkedList_Fixtures;
 
     public:
-        /**
-         * @brief Constructs an empty linked list.
-         *
-         * @param alloc Reference to the allocator used for managing list nodes.
-         *
-         * @note The list does not take ownership of the allocator.
-         *       The allocator must outlive the list.
-         */
-        explicit LinkedList(IStackAlloc<ListItem>& alloc)
-            : m_alloc(alloc) {}
 
         /**
          * @brief Gets the number of elements currently stored in the list.
@@ -398,24 +395,13 @@ namespace Stacky {
             while (nullptr != item) {
                 next = item->next;
 
-                m_alloc.Free(item);
+                Free(item);
                 item = next;
             }
 
             m_size = 0;
             m_head = nullptr;
             m_tail = nullptr;
-        }
-
-        /**
-         * @brief Destroys the linked list.
-         *
-         * Releases all remaining nodes by calling Clear().
-         *
-         * @note The allocator must remain valid until the list is destroyed.
-         */
-        ~LinkedList() {
-            Clear();
         }
 
         /**
@@ -570,7 +556,7 @@ namespace Stacky {
         Iterator DeleteHead() override {
             auto* head_next = m_head->next;
 
-            m_alloc.Free(m_head);
+            Free(m_head);
             m_size--;
 
             if (nullptr == (m_head = head_next)) {
@@ -599,7 +585,7 @@ namespace Stacky {
         Iterator DeleteTail() override {
             auto* tail_prev = m_tail->prev;
 
-            m_alloc.Free(m_tail);
+            Free(m_tail);
             m_size--;
 
             if (nullptr == (m_tail = tail_prev)) {
@@ -676,9 +662,28 @@ namespace Stacky {
             return Iterator(item_prev);
         }
 
+    protected:
+        /**
+         * @brief Obtains storage for a new list node.
+         *
+         * Implementations provide the node storage used by insertion
+         * operations.
+         *
+         * @return Pointer to an available node, or nullptr if no node can be
+         *         allocated.
+         */
+        virtual ListItem* Alloc() = 0;
+
+        /**
+         * @brief Releases a list node back to its allocator.
+         *
+         * @pre The pointer must refer to a node previously returned by
+         *      Alloc() and not yet released.
+         */
+        virtual void Free(ListItem*) = 0;
+
     private:
 
-        IStackAlloc<ListItem>& m_alloc; ///< Allocator used for node management.
         ListItem* m_head = nullptr;     ///< Pointer to the first node.
         ListItem* m_tail = nullptr;     ///< Pointer to the last node.
         uint16_t m_size = 0;            ///< Number of elements in the list.
@@ -697,7 +702,7 @@ namespace Stacky {
          * @note This method does not link the node into the list.
          */
         inline Iterator Create(const Item& value) {
-            auto* item = m_alloc.Alloc();
+            auto* item = Alloc();
 
             if (nullptr != item) {
                 m_size++;
@@ -752,9 +757,71 @@ namespace Stacky {
                 item->next->prev = item->prev;
             }
 
-            m_alloc.Free(item);
+            Free(item);
             m_size--;
         }
+    };
+
+    /**
+     * @brief Doubly linked list backed by an external stack allocator.
+     *
+     * Provides the allocator implementation required by BasicLinkedList by
+     * forwarding node allocation and release operations to an
+     * IStackAlloc instance. The allocator is supplied by reference and is
+     * not owned by the list.
+     *
+     * @tparam Item Type of elements stored in the list.
+     *
+     * @note The allocator must outlive the LinkedList instance.
+     */
+    template <class Item>
+    class LinkedList : public BasicLinkedList<Item> {
+    public:
+
+        /**
+         * @brief Constructs an empty linked list.
+         *
+         * @param alloc Reference to the allocator used for managing list nodes.
+         *
+         * @note The list does not take ownership of the allocator.
+         *       The allocator must outlive the list.
+         */
+        explicit LinkedList(IStackAlloc<ListItem>& alloc)
+            : m_alloc(alloc) {}
+
+        /**
+         * @brief Destroys the linked list.
+         *
+         * Releases all remaining nodes by calling Clear().
+         *
+         * @note The allocator must remain valid until the list is destroyed.
+         */
+        ~LinkedList() {
+            Clear();
+        }
+
+    protected:
+        /**
+         * @brief Obtains a node from the supplied stack allocator.
+         *
+         * @return Pointer to an available node, or nullptr if the allocator
+         *         has no available storage.
+         */
+        ListItem* Alloc() override {
+            return m_alloc.Alloc();
+        }
+
+        /**
+         * @brief Returns a node to the supplied stack allocator.
+         *
+         * @param item Pointer to the node to release.
+         */
+        void Free(ListItem* item) override {
+            m_alloc.Free(item);
+        }
+
+    private:
+        IStackAlloc<ListItem>& m_alloc; ///< Allocator used for node management.
     };
 }
 
