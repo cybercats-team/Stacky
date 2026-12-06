@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['global_0',['Global',['../classStacky_1_1Global.html',1,'Stacky']]]
+  ['basiclinkedlist_0',['BasicLinkedList',['../classStacky_1_1BasicLinkedList.html',1,'Stacky']]]
 ];

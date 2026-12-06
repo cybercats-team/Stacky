@@ -92,7 +92,8 @@ Inheritance diagram for Stacky::ILinkedList&lt; Item &gt;:</div>
 <div class="center"><img src="structStacky_1_1ILinkedList__inherit__graph.png" border="0" usemap="#aStacky_1_1ILinkedList_3_01Item_01_4_inherit__map" alt="Inheritance graph"/></div>
 <map name="aStacky_1_1ILinkedList_3_01Item_01_4_inherit__map" id="aStacky_1_1ILinkedList_3_01Item_01_4_inherit__map">
 <area shape="rect" title="Interface for a doubly linked list." alt="" coords="5,5,246,464"/>
-<area shape="rect" href="classStacky_1_1LinkedList.html" title="A statically allocated doubly linked list." alt="" coords="26,512,225,1157"/>
+<area shape="rect" href="classStacky_1_1BasicLinkedList.html" title="A statically allocated doubly linked list." alt="" coords="8,512,243,1123"/>
+<area shape="rect" href="classStacky_1_1LinkedList.html" title="Doubly linked list backed by an external stack allocator." alt="" coords="36,1171,215,1391"/>
 </map>
 </div>
 <div class="dynheader">
@@ -107,8 +108,10 @@ Collaboration diagram for Stacky::ILinkedList&lt; Item &gt;:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
 <tr class="memitem:a4c28d443f4f694d9624f4a4d38cce5e7"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1ILinkedList.html#a4c28d443f4f694d9624f4a4d38cce5e7">Iterator</a> = typename <a class="el" href="structStacky_1_1LinkedListTraits.html">LinkedListTraits</a>&lt; Item &gt;::Iterator</td></tr>
+<tr class="memdesc:a4c28d443f4f694d9624f4a4d38cce5e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Iterator type used to traverse the linked list.  <br /></td></tr>
 <tr class="separator:a4c28d443f4f694d9624f4a4d38cce5e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9504df064104627a41ab20a436fdf357"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1ILinkedList.html#a9504df064104627a41ab20a436fdf357">ListItem</a> = typename <a class="el" href="structStacky_1_1LinkedListTraits.html">LinkedListTraits</a>&lt; Item &gt;::ListItem</td></tr>
+<tr class="memdesc:a9504df064104627a41ab20a436fdf357"><td class="mdescLeft">&#160;</td><td class="mdescRight">Node type used to store linked-list elements.  <br /></td></tr>
 <tr class="separator:a9504df064104627a41ab20a436fdf357"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -180,7 +183,9 @@ template&lt;class Item &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00143">143</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p>Iterator type used to traverse the linked list. </p>
+
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00146">146</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
 </div>
 </div>
@@ -198,7 +203,9 @@ template&lt;class Item &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00144">144</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p>Node type used to store linked-list elements. </p>
+
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00151">151</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
 </div>
 </div>
@@ -270,7 +277,7 @@ template&lt;class Item &gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>Iterator pointing to the newly inserted element. Returns an invalid iterator if allocation fails.</dd></dl>
 <p>@complexity O(1). </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a32c7efc3cf403c65dc1f1799e3c11922">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#aea95e42457b1e7f04e8147c68834f531">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -304,7 +311,7 @@ template&lt;class Item &gt; </div>
 <dl class="section note"><dt>Note</dt><dd>All iterators referencing elements in the list become invalid.</dd></dl>
 <p>@complexity O(n), where n is the number of elements in the list. </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#afc973f699a9cb965a82ad276dacfa109">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#abb90bbe6c943ed6f2c520078f6b91842">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -346,7 +353,7 @@ template&lt;class Item &gt; </div>
 <dl class="section note"><dt>Note</dt><dd>If the first element is removed, <a class="el" href="structStacky_1_1ILinkedList.html#a69ce1a650bb5060fc9bab5622eabe2b3" title="Removes the first element from the list.">DeleteHead()</a> is used. If the last element is removed, the returned iterator is invalid.</dd></dl>
 <p>@complexity O(1). </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a55ba47a1e4ab095d171da5bfba6afcf6">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#a6659d4b02362e7603ebc6712a3fb7ba2">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -388,7 +395,7 @@ template&lt;class Item &gt; </div>
 <dl class="section note"><dt>Note</dt><dd>If the last element is removed, <a class="el" href="structStacky_1_1ILinkedList.html#a114a532c4e25661d9a4390664e1531ef" title="Removes the last element from the list.">DeleteTail()</a> is used. If the first element is removed, the returned iterator is invalid.</dd></dl>
 <p>@complexity O(1). </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#ac3411ce957ee7879ab5f2c6e8282876f">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#a8f54f429f9afaa9d5c699fce8efa84bf">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -423,7 +430,7 @@ template&lt;class Item &gt; </div>
 <dl class="section pre"><dt>Precondition</dt><dd>The list must not be empty.</dd></dl>
 <p>@complexity O(1). </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#aa5a6664165ac616229c6df05c88cc1d0">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -458,7 +465,7 @@ template&lt;class Item &gt; </div>
 <dl class="section pre"><dt>Precondition</dt><dd>The list must not be empty.</dd></dl>
 <p>@complexity O(1). </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a05cbf13461993d25affeaa2ba55096f7">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -490,7 +497,7 @@ template&lt;class Item &gt; </div>
 <p>Gets an iterator to the first element. </p>
 <dl class="section return"><dt>Returns</dt><dd>Iterator pointing to the first element, or an invalid iterator if the list is empty. </dd></dl>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a58f67c55b2af0d72c4fad0034e0796f8">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -543,7 +550,7 @@ template&lt;class Item &gt; </div>
 <dl class="section note"><dt>Note</dt><dd>If the specified element is the last element, <a class="el" href="structStacky_1_1ILinkedList.html#ac0a41fcbf4fffa710ca5cb00f1e096df" title="Inserts an element at the end of the list.">Append()</a> is used.</dd></dl>
 <p>@complexity O(1). </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a5ec3e343917bfed4644e67894984a7fd">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#af6517c99e5c5a692b343709ac890c544">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -596,7 +603,7 @@ template&lt;class Item &gt; </div>
 <dl class="section note"><dt>Note</dt><dd>If the specified element is the first element, <a class="el" href="structStacky_1_1ILinkedList.html#aa93db921cec4f8c926bdfa9e5d19cc15" title="Inserts an element at the beginning of the list.">Prepend()</a> is used.</dd></dl>
 <p>@complexity O(1). </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a7b54a7962df2a6fbb4151e3d5c50921e">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#a8c9a101ba9f96267e9cf47e6ea80f24b">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -636,7 +643,7 @@ template&lt;class Item &gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>Iterator pointing to the newly inserted element. Returns an invalid iterator if allocation fails.</dd></dl>
 <p>@complexity O(1). </p>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a0c76c8e1c7246f87b436682e44b31f21">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#afe7fea202d4279d37e470e449841dce9">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -668,7 +675,7 @@ template&lt;class Item &gt; </div>
 <p>Gets the number of elements currently stored in the list. </p>
 <dl class="section return"><dt>Returns</dt><dd>Current number of elements. </dd></dl>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a62cb4c2e78160c4c0aca379e8f23c904">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#a7515e4568364c739b573516c3756710a">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>
@@ -700,7 +707,7 @@ template&lt;class Item &gt; </div>
 <p>Gets an iterator to the last element. </p>
 <dl class="section return"><dt>Returns</dt><dd>Iterator pointing to the last element, or an invalid iterator if the list is empty. </dd></dl>
 
-<p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a5a6a0c658ce82f1ece7cdbb867c9bb81">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#a1712dba2eae59422db3fa0f1a6c9097a">Stacky::BasicLinkedList&lt; Item &gt;</a>.</p>
 
 </div>
 </div>

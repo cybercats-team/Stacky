@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['stackalloc_0',['StackAlloc',['../classStacky_1_1StackAlloc.html',1,'Stacky']]]
+  ['hash_0',['Hash',['../classStacky_1_1Hash.html',1,'Stacky']]]
 ];

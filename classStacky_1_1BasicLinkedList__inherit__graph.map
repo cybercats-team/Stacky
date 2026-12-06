@@ -1,0 +1,5 @@
+<map id="Stacky::BasicLinkedList&lt; Item &gt;" name="Stacky::BasicLinkedList&lt; Item &gt;">
+<area shape="rect" id="node1" title="A statically allocated doubly linked list." alt="" coords="8,512,243,1123"/>
+<area shape="rect" id="node3" href="$classStacky_1_1LinkedList.html" title="Doubly linked list backed by an external stack allocator." alt="" coords="36,1171,215,1391"/>
+<area shape="rect" id="node2" href="$structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="5,5,246,464"/>
+</map>
