@@ -109,7 +109,7 @@ Public Member Functions</h2></td></tr>
 <p>Normalizes negative zero to positive zero before hashing. This ensures that equal positive and negative zero values produce identical hashes.</p>
 <p>Floating-point arrays are processed element by element. </p>
 
-<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00370">370</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00376">376</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a7e6f613b7d01ff178bc7d263f7812a6c" name="a7e6f613b7d01ff178bc7d263f7812a6c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7e6f613b7d01ff178bc7d263f7812a6c">&#9670;&#160;</a></span>operator()() <span class="overload">[1/2]</span></h2>
@@ -144,13 +144,13 @@ Public Member Functions</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Calculated 32-bit FNV-1a hash. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00378">378</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  378</span>                                                                  {</div>
-<div class="line"><span class="lineno">  379</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Fnv1a::HashBytes</a>(&amp;value, 1);</div>
-<div class="line"><span class="lineno">  380</span>        }</div>
-<div class="ttc" id="aclassStacky_1_1Fnv1a_html_ae096c935f598d4ae252dfce9e59b5f78"><div class="ttname"><a href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Stacky::Fnv1a::HashBytes</a></div><div class="ttdeci">static uint32_t HashBytes(const uint8_t *first, uint32_t count)</div><div class="ttdoc">Calculates the FNV-1a hash of binary data.</div><div class="ttdef"><b>Definition:</b> <a href="Hash_8h_source.html#l00396">Hash.h:396</a></div></div>
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00384">384</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  384</span>                                                                  {</div>
+<div class="line"><span class="lineno">  385</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Fnv1a::HashBytes</a>(&amp;value, 1);</div>
+<div class="line"><span class="lineno">  386</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1Fnv1a_html_ae096c935f598d4ae252dfce9e59b5f78"><div class="ttname"><a href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Stacky::Fnv1a::HashBytes</a></div><div class="ttdeci">static uint32_t HashBytes(const uint8_t *first, uint32_t count)</div><div class="ttdoc">Calculates the FNV-1a hash of binary data.</div><div class="ttdef"><b>Definition:</b> <a href="Hash_8h_source.html#l00402">Hash.h:402</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Hash_8h_source.html#l00396">Stacky::Fnv1a::HashBytes()</a>.</p>
+<p class="reference">References <a class="el" href="Hash_8h_source.html#l00402">Stacky::Fnv1a::HashBytes()</a>.</p>
 
 </div>
 </div>
@@ -195,12 +195,12 @@ template&lt;<a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Calculated 32-bit FNV-1a hash. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00391">391</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  391</span>                                                                      {</div>
-<div class="line"><span class="lineno">  392</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Fnv1a::HashBytes</a>(value, N);</div>
-<div class="line"><span class="lineno">  393</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00397">397</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  397</span>                                                                      {</div>
+<div class="line"><span class="lineno">  398</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Fnv1a::HashBytes</a>(value, N);</div>
+<div class="line"><span class="lineno">  399</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="Hash_8h_source.html#l00396">Stacky::Fnv1a::HashBytes()</a>.</p>
+<p class="reference">References <a class="el" href="Hash_8h_source.html#l00402">Stacky::Fnv1a::HashBytes()</a>.</p>
 
 </div>
 </div>
