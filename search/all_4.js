@@ -1,7 +1,12 @@
 var searchData=
 [
-  ['fnv1a_0',['Fnv1a',['../classStacky_1_1Fnv1a.html',1,'Stacky']]],
-  ['fnv1a_5ffixtures_1',['Fnv1a_Fixtures',['../classStacky_1_1Fnv1a.html#aaf14057c50bbfc3c7fcd5d26cd590314',1,'Stacky::Fnv1a']]],
-  ['free_2',['Free',['../classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2',1,'Stacky::BasicLinkedList::Free()'],['../classStacky_1_1LinkedList.html#a961ef963dff54ea979a427c0aee70f23',1,'Stacky::LinkedList::Free()'],['../structStacky_1_1IStackAlloc.html#a2298026508ae1534bff9e34be28c4065',1,'Stacky::IStackAlloc::Free()'],['../classStacky_1_1StackAlloc.html#a09bf81384abe89228265bd64f7bc84e0',1,'Stacky::StackAlloc::Free()']]],
-  ['front_3',['Front',['../structStacky_1_1IArrayView.html#ae346ae22cf4782a35d0ef4664cf33e05',1,'Stacky::IArrayView::Front()=0'],['../structStacky_1_1IArrayView.html#a10da4b474a7060d7f9f58d61ee6b495d',1,'Stacky::IArrayView::Front() const =0'],['../classStacky_1_1ArrayView.html#a3ae47d9436bae4d41c08b582837c5f81',1,'Stacky::ArrayView::Front() override'],['../classStacky_1_1ArrayView.html#a3f4a10a07c65d06c7fc344f8caf6d2ac',1,'Stacky::ArrayView::Front() const override']]]
+  ['data_0',['Data',['../structStacky_1_1IArray.html#a35b4c1e1f205b79a8a6d2de6ac164098',1,'Stacky::IArray::Data()'],['../classStacky_1_1Array.html#ab18c8a3e5bce51978903c3afba258a64',1,'Stacky::Array::Data()']]],
+  ['defaulthashimpl_1',['DefaultHashImpl',['../classStacky_1_1Fnv1a.html#a92e4f16c7450238f6a066fc55752f9b3',1,'Stacky::Fnv1a::DefaultHashImpl()'],['../structStacky_1_1DefaultHashImpl.html',1,'Stacky::DefaultHashImpl&lt; T &gt;']]],
+  ['defaultimpl_2',['DefaultImpl',['../classStacky_1_1Fnv1a.html#aead7be538d7f07e7e063a0bda2319afa',1,'Stacky::Fnv1a']]],
+  ['delete_3',['Delete',['../classStacky_1_1BasicLinkedList.html#aff38de737ae21799624e3b8363f9701b',1,'Stacky::BasicLinkedList']]],
+  ['deleteandnext_4',['DeleteAndNext',['../structStacky_1_1ILinkedList.html#aa205feca5152ee855e019033f9d3709f',1,'Stacky::ILinkedList::DeleteAndNext()'],['../classStacky_1_1BasicLinkedList.html#a6659d4b02362e7603ebc6712a3fb7ba2',1,'Stacky::BasicLinkedList::DeleteAndNext()']]],
+  ['deleteandprev_5',['DeleteAndPrev',['../structStacky_1_1ILinkedList.html#a9a09c89ba98338c9811710f6caa37de2',1,'Stacky::ILinkedList::DeleteAndPrev()'],['../classStacky_1_1BasicLinkedList.html#a8f54f429f9afaa9d5c699fce8efa84bf',1,'Stacky::BasicLinkedList::DeleteAndPrev()']]],
+  ['deletehead_6',['DeleteHead',['../structStacky_1_1ILinkedList.html#a69ce1a650bb5060fc9bab5622eabe2b3',1,'Stacky::ILinkedList::DeleteHead()'],['../classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6',1,'Stacky::BasicLinkedList::DeleteHead()']]],
+  ['deletetail_7',['DeleteTail',['../structStacky_1_1ILinkedList.html#a114a532c4e25661d9a4390664e1531ef',1,'Stacky::ILinkedList::DeleteTail()'],['../classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e',1,'Stacky::BasicLinkedList::DeleteTail()']]],
+  ['double_5ft_8',['double_t',['../StdInt_8h.html#a8b0daa9c087aab901d5a05c155b62581',1,'StdInt.h']]]
 ];

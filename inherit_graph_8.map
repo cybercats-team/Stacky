@@ -1,3 +1,4 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$structStacky_1_1LinkedListTraits.html" title="Provides type definitions associated with a linked list." alt="" coords="5,5,177,50"/>
+<area shape="rect" id="node1" href="$structStacky_1_1IArray.html" title=" " alt="" coords="5,14,176,42"/>
+<area shape="rect" id="node2" href="$classStacky_1_1Array.html" title="Fixed&#45;capacity static array container without dynamic memory allocation." alt="" coords="224,5,379,50"/>
 </map>

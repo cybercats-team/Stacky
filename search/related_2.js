@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['fnv1a_5ffixtures_0',['Fnv1a_Fixtures',['../classStacky_1_1Fnv1a.html#aaf14057c50bbfc3c7fcd5d26cd590314',1,'Stacky::Fnv1a']]]
+  ['basiclinkedlist_3c_20item_20_3e_0',['BasicLinkedList&lt; Item &gt;',['../classStacky_1_1LinkedListTraits_1_1Iterator.html#afc282018fc0fefee480b8d8e406b0a68',1,'Stacky::LinkedListTraits::Iterator']]]
 ];

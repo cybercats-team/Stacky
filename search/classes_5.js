@@ -1,9 +1,8 @@
 var searchData=
 [
-  ['iarray_0',['IArray',['../structStacky_1_1IArray.html',1,'Stacky']]],
-  ['iarrayview_1',['IArrayView',['../structStacky_1_1IArrayView.html',1,'Stacky']]],
-  ['ilinkedlist_2',['ILinkedList',['../structStacky_1_1ILinkedList.html',1,'Stacky']]],
-  ['istackalloc_3',['IStackAlloc',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
-  ['istackalloc_3c_20listitem_20_3e_4',['IStackAlloc&lt; ListItem &gt;',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
-  ['iterator_5',['Iterator',['../classStacky_1_1LinkedListTraits_1_1Iterator.html',1,'Stacky::LinkedListTraits']]]
+  ['hash_0',['Hash',['../structStacky_1_1Hash.html',1,'Stacky']]],
+  ['hash_3c_20char_20_3e_1',['Hash&lt; char &gt;',['../structStacky_1_1Hash_3_01char_01_4.html',1,'Stacky']]],
+  ['hash_3c_20const_20char_20_2a_20_3e_2',['Hash&lt; const char * &gt;',['../structStacky_1_1Hash_3_01const_01char_01_5_01_4.html',1,'Stacky']]],
+  ['hash_3c_20double_5ft_20_3e_3',['Hash&lt; double_t &gt;',['../structStacky_1_1Hash_3_01double__t_01_4.html',1,'Stacky']]],
+  ['hash_3c_20float_5ft_20_3e_4',['Hash&lt; float_t &gt;',['../structStacky_1_1Hash_3_01float__t_01_4.html',1,'Stacky']]]
 ];

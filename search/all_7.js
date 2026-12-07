@@ -1,15 +1,12 @@
 var searchData=
 [
-  ['iarray_0',['IArray',['../structStacky_1_1IArray.html',1,'Stacky']]],
-  ['iarrayview_1',['IArrayView',['../structStacky_1_1IArrayView.html',1,'Stacky']]],
-  ['ilinkedlist_2',['ILinkedList',['../structStacky_1_1ILinkedList.html',1,'Stacky']]],
-  ['initialize_3',['Initialize',['../classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5',1,'Stacky::BasicLinkedList']]],
-  ['insertafter_4',['InsertAfter',['../structStacky_1_1ILinkedList.html#a34106db77d647acae933c25863f8f279',1,'Stacky::ILinkedList::InsertAfter()'],['../classStacky_1_1BasicLinkedList.html#af6517c99e5c5a692b343709ac890c544',1,'Stacky::BasicLinkedList::InsertAfter()']]],
-  ['insertbefore_5',['InsertBefore',['../structStacky_1_1ILinkedList.html#ae536c37ed29b96f7884a5c4da429ab94',1,'Stacky::ILinkedList::InsertBefore()'],['../classStacky_1_1BasicLinkedList.html#a8c9a101ba9f96267e9cf47e6ea80f24b',1,'Stacky::BasicLinkedList::InsertBefore()']]],
-  ['int16_5ft_6',['int16_t',['../StdInt_8h.html#a8b23aa936eec66c1c69ecd7b399ddf19',1,'StdInt.h']]],
-  ['int32_5ft_7',['int32_t',['../StdInt_8h.html#a9a0446ff241a07e51ac07550c55c2870',1,'StdInt.h']]],
-  ['int8_5ft_8',['int8_t',['../StdInt_8h.html#aef0a181fd471ee04962c9ce581a83ca0',1,'StdInt.h']]],
-  ['istackalloc_9',['IStackAlloc',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
-  ['istackalloc_3c_20listitem_20_3e_10',['IStackAlloc&lt; ListItem &gt;',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
-  ['iterator_11',['Iterator',['../structStacky_1_1ILinkedList.html#a4c28d443f4f694d9624f4a4d38cce5e7',1,'Stacky::ILinkedList::Iterator()'],['../classStacky_1_1LinkedListTraits_1_1Iterator.html#a4ae630c232bd889bf468ca752bf72810',1,'Stacky::LinkedListTraits::Iterator::Iterator()'],['../classStacky_1_1LinkedListTraits_1_1Iterator.html',1,'Stacky::LinkedListTraits&lt; Item &gt;::Iterator']]]
+  ['has_0',['Has',['../classStacky_1_1ArrayView.html#a45808ac0a0da4420866673364f1abca0',1,'Stacky::ArrayView::Has()'],['../structStacky_1_1IArrayView.html#ab4818e83b0212f6bd5d377ae6691c367',1,'Stacky::IArrayView::Has()'],['../structStacky_1_1IArray.html#aa2eb51b47f79998964ae605a417c799c',1,'Stacky::IArray::Has()'],['../classStacky_1_1Array.html#a15db244d32e8d8ba7704f2c891b6d309',1,'Stacky::Array::Has()']]],
+  ['hash_1',['Hash',['../classStacky_1_1Fnv1a.html#a2cc2fa8e0d9af6d69f23c1c4aace276a',1,'Stacky::Fnv1a::Hash()'],['../structStacky_1_1Hash.html',1,'Stacky::Hash&lt; T &gt;']]],
+  ['hash_2eh_2',['Hash.h',['../Hash_8h.html',1,'']]],
+  ['hash_3c_20char_20_3e_3',['Hash&lt; char &gt;',['../structStacky_1_1Hash_3_01char_01_4.html',1,'Stacky']]],
+  ['hash_3c_20const_20char_20_2a_20_3e_4',['Hash&lt; const char * &gt;',['../structStacky_1_1Hash_3_01const_01char_01_5_01_4.html',1,'Stacky']]],
+  ['hash_3c_20double_5ft_20_3e_5',['Hash&lt; double_t &gt;',['../structStacky_1_1Hash_3_01double__t_01_4.html',1,'Stacky']]],
+  ['hash_3c_20float_5ft_20_3e_6',['Hash&lt; float_t &gt;',['../structStacky_1_1Hash_3_01float__t_01_4.html',1,'Stacky']]],
+  ['hashbytes_7',['HashBytes',['../classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78',1,'Stacky::Fnv1a::HashBytes(const uint8_t *first, uint32_t count)'],['../classStacky_1_1Fnv1a.html#a7fd3e501308c722298ccc71427cc80f2',1,'Stacky::Fnv1a::HashBytes(const signed char *first, uint32_t count)'],['../classStacky_1_1Fnv1a.html#a2d1ca76782ef2442d10301d8613046a0',1,'Stacky::Fnv1a::HashBytes(const char *first, uint32_t count)'],['../classStacky_1_1Fnv1a.html#abd2125b3d5b01463380387dfaf8f7141',1,'Stacky::Fnv1a::HashBytes(const char *first)'],['../classStacky_1_1Fnv1a.html#aa7525cbe930562df59dcbe995909b9c6',1,'Stacky::Fnv1a::HashBytes(const float_t *first, uint32_t count)'],['../classStacky_1_1Fnv1a.html#ac8d4f6c77be9db8fe90dc64cc69dca84',1,'Stacky::Fnv1a::HashBytes(const double_t *first, uint32_t count)']]],
+  ['head_8',['Head',['../structStacky_1_1ILinkedList.html#acba4040b92c4bf1219c9e90de99fb7b4',1,'Stacky::ILinkedList::Head()'],['../classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7',1,'Stacky::BasicLinkedList::Head()']]]
 ];

@@ -1,9 +1,5 @@
 var searchData=
 [
-  ['data_0',['Data',['../structStacky_1_1IArray.html#a35b4c1e1f205b79a8a6d2de6ac164098',1,'Stacky::IArray::Data()'],['../classStacky_1_1Array.html#ab18c8a3e5bce51978903c3afba258a64',1,'Stacky::Array::Data()']]],
-  ['delete_1',['Delete',['../classStacky_1_1BasicLinkedList.html#aff38de737ae21799624e3b8363f9701b',1,'Stacky::BasicLinkedList']]],
-  ['deleteandnext_2',['DeleteAndNext',['../structStacky_1_1ILinkedList.html#aa205feca5152ee855e019033f9d3709f',1,'Stacky::ILinkedList::DeleteAndNext()'],['../classStacky_1_1BasicLinkedList.html#a6659d4b02362e7603ebc6712a3fb7ba2',1,'Stacky::BasicLinkedList::DeleteAndNext()']]],
-  ['deleteandprev_3',['DeleteAndPrev',['../structStacky_1_1ILinkedList.html#a9a09c89ba98338c9811710f6caa37de2',1,'Stacky::ILinkedList::DeleteAndPrev()'],['../classStacky_1_1BasicLinkedList.html#a8f54f429f9afaa9d5c699fce8efa84bf',1,'Stacky::BasicLinkedList::DeleteAndPrev()']]],
-  ['deletehead_4',['DeleteHead',['../structStacky_1_1ILinkedList.html#a69ce1a650bb5060fc9bab5622eabe2b3',1,'Stacky::ILinkedList::DeleteHead()'],['../classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6',1,'Stacky::BasicLinkedList::DeleteHead()']]],
-  ['deletetail_5',['DeleteTail',['../structStacky_1_1ILinkedList.html#a114a532c4e25661d9a4390664e1531ef',1,'Stacky::ILinkedList::DeleteTail()'],['../classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e',1,'Stacky::BasicLinkedList::DeleteTail()']]]
+  ['clear_0',['Clear',['../structStacky_1_1IArray.html#af82f3c90df9d66429e550c8dfdb43c3c',1,'Stacky::IArray::Clear()'],['../classStacky_1_1Array.html#ae079086b176468801020922ad158294c',1,'Stacky::Array::Clear()'],['../structStacky_1_1IArrayView.html#acdcbd69d43761a87d2a21e1506ac3ec0',1,'Stacky::IArrayView::Clear()'],['../classStacky_1_1ArrayView.html#a6aeff6a08e1ecbff960b65b8368106c5',1,'Stacky::ArrayView::Clear()'],['../structStacky_1_1ILinkedList.html#a3ac298a7a9ba6dbf064100f35541fcb6',1,'Stacky::ILinkedList::Clear()'],['../classStacky_1_1BasicLinkedList.html#abb90bbe6c943ed6f2c520078f6b91842',1,'Stacky::BasicLinkedList::Clear() override']]],
+  ['create_1',['Create',['../classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24',1,'Stacky::BasicLinkedList']]]
 ];

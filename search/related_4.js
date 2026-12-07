@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['hash_0',['Hash',['../classStacky_1_1Fnv1a.html#a0f3cf97d726ff9cf2278601abe090e67',1,'Stacky::Fnv1a']]]
+  ['global_5ffixtures_0',['Global_Fixtures',['../classStacky_1_1Global.html#ae107914597b3cd3b36eff3b60f99a2f7',1,'Stacky::Global']]]
 ];

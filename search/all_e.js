@@ -1,10 +1,10 @@
 var searchData=
 [
-  ['s_5finstance_0',['s_instance',['../classStacky_1_1Global.html#a9b1ed8a2d10215f70f33d4897106d603',1,'Stacky::Global']]],
-  ['size_1',['Size',['../structStacky_1_1IArray.html#abd262ea779d8ca63eeb946268dfb3ec2',1,'Stacky::IArray::Size()'],['../classStacky_1_1Array.html#a6cf0d56cddbe2efe50ed7e07dda4b253',1,'Stacky::Array::Size()'],['../structStacky_1_1IArrayView.html#a875c279e1ca41360536736bad2e0887e',1,'Stacky::IArrayView::Size()'],['../classStacky_1_1ArrayView.html#aa8c83d6c5c6751d7b732e5e8be03b61e',1,'Stacky::ArrayView::Size()'],['../structStacky_1_1ILinkedList.html#aefc36ed24ba0b5993fc719b521506e53',1,'Stacky::ILinkedList::Size()'],['../classStacky_1_1BasicLinkedList.html#a7515e4568364c739b573516c3756710a',1,'Stacky::BasicLinkedList::Size()']]],
-  ['stackalloc_2',['StackAlloc',['../classStacky_1_1StackAlloc.html#ab1c54400b162c9fa2e37db70ff787d59',1,'Stacky::StackAlloc::StackAlloc()'],['../classStacky_1_1StackAlloc.html',1,'Stacky::StackAlloc&lt; Item, Capacity &gt;']]],
-  ['stackalloc_2eh_3',['StackAlloc.h',['../StackAlloc_8h.html',1,'']]],
-  ['stackalloc_5ffixtures_4',['StackAlloc_Fixtures',['../classStacky_1_1StackAlloc.html#a29c129f685c8c957fb617a4c31e594b5',1,'Stacky::StackAlloc']]],
-  ['stacky_5',['Stacky',['../namespaceStacky.html',1,'']]],
-  ['stdint_2eh_6',['StdInt.h',['../StdInt_8h.html',1,'']]]
+  ['popback_0',['PopBack',['../structStacky_1_1IArray.html#aab2c94634774a0a4ffe9ca6775c69e1c',1,'Stacky::IArray::PopBack()'],['../classStacky_1_1Array.html#ae31504b0683ba645954f085b6a57829c',1,'Stacky::Array::PopBack()'],['../structStacky_1_1IArrayView.html#a64d0dca1dc2a8802d5aaee7b2724445c',1,'Stacky::IArrayView::PopBack()'],['../classStacky_1_1ArrayView.html#a6480510d3e4b31c91c8581ef309529b4',1,'Stacky::ArrayView::PopBack()']]],
+  ['popfront_1',['PopFront',['../structStacky_1_1IArrayView.html#ab6733d451d46e723528e7e8dd7cb6139',1,'Stacky::IArrayView::PopFront()'],['../classStacky_1_1ArrayView.html#a96bfd24262ac4f336e5bbbb27a719c7a',1,'Stacky::ArrayView::PopFront()']]],
+  ['prepend_2',['Prepend',['../structStacky_1_1ILinkedList.html#aa93db921cec4f8c926bdfa9e5d19cc15',1,'Stacky::ILinkedList::Prepend()'],['../classStacky_1_1BasicLinkedList.html#afe7fea202d4279d37e470e449841dce9',1,'Stacky::BasicLinkedList::Prepend()']]],
+  ['prev_3',['prev',['../structStacky_1_1LinkedListTraits_1_1ListItem.html#a5d282dec852a59203fa48e3bc4765f7b',1,'Stacky::LinkedListTraits::ListItem']]],
+  ['prev_4',['Prev',['../classStacky_1_1LinkedListTraits_1_1Iterator.html#ab8aeef59493d4dcfee5d4e03a7f6973a',1,'Stacky::LinkedListTraits::Iterator']]],
+  ['pushback_5',['PushBack',['../structStacky_1_1IArray.html#a4db5ff83151ca6b9039f1266fc3d7fa3',1,'Stacky::IArray::PushBack()'],['../classStacky_1_1Array.html#a81d30603dce08992f21458b52624f528',1,'Stacky::Array::PushBack()'],['../structStacky_1_1IArrayView.html#a8a280b1f4343a0dbc162054bdc1707a9',1,'Stacky::IArrayView::PushBack()'],['../classStacky_1_1ArrayView.html#af773cd9772d5b17bfa9d847a43c28f3e',1,'Stacky::ArrayView::PushBack()']]],
+  ['pushfront_6',['PushFront',['../structStacky_1_1IArrayView.html#aedd3702683fea3405c0c324b731b814d',1,'Stacky::IArrayView::PushFront()'],['../classStacky_1_1ArrayView.html#a4cda41ba515b7e64e00b234a0553eee8',1,'Stacky::ArrayView::PushFront()']]]
 ];

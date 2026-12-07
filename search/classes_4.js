@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['hash_0',['Hash',['../classStacky_1_1Hash.html',1,'Stacky']]]
+  ['global_0',['Global',['../classStacky_1_1Global.html',1,'Stacky']]]
 ];

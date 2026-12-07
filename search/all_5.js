@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['get_0',['Get',['../classStacky_1_1Global.html#a773b72469e11b936a4378306d8672374',1,'Stacky::Global']]],
-  ['getindex_1',['GetIndex',['../classStacky_1_1ArrayView.html#a19b19ead5ae91421af1626876788d933',1,'Stacky::ArrayView']]],
-  ['global_2',['Global',['../classStacky_1_1Global.html#ab9035f853bc1341a435aaa00440d0984',1,'Stacky::Global::Global()'],['../classStacky_1_1Global.html',1,'Stacky::Global&lt; ImplType, IntfType &gt;']]],
-  ['global_2eh_3',['Global.h',['../Global_8h.html',1,'']]],
-  ['global_5ffixtures_4',['Global_Fixtures',['../classStacky_1_1Global.html#ae107914597b3cd3b36eff3b60f99a2f7',1,'Stacky::Global']]]
+  ['float_5ft_0',['float_t',['../StdInt_8h.html#aef34e23d4cca9aba8d78eeb0ae8fcd2e',1,'StdInt.h']]],
+  ['fnv1a_1',['Fnv1a',['../classStacky_1_1Fnv1a.html',1,'Stacky']]],
+  ['free_2',['Free',['../classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2',1,'Stacky::BasicLinkedList::Free()'],['../classStacky_1_1LinkedList.html#a961ef963dff54ea979a427c0aee70f23',1,'Stacky::LinkedList::Free()'],['../structStacky_1_1IStackAlloc.html#a2298026508ae1534bff9e34be28c4065',1,'Stacky::IStackAlloc::Free()'],['../classStacky_1_1StackAlloc.html#a09bf81384abe89228265bd64f7bc84e0',1,'Stacky::StackAlloc::Free()']]],
+  ['front_3',['Front',['../structStacky_1_1IArrayView.html#ae346ae22cf4782a35d0ef4664cf33e05',1,'Stacky::IArrayView::Front()=0'],['../structStacky_1_1IArrayView.html#a10da4b474a7060d7f9f58d61ee6b495d',1,'Stacky::IArrayView::Front() const =0'],['../classStacky_1_1ArrayView.html#a3ae47d9436bae4d41c08b582837c5f81',1,'Stacky::ArrayView::Front() override'],['../classStacky_1_1ArrayView.html#a3f4a10a07c65d06c7fc344f8caf6d2ac',1,'Stacky::ArrayView::Front() const override']]]
 ];

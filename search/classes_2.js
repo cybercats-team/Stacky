@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['fnv1a_0',['Fnv1a',['../classStacky_1_1Fnv1a.html',1,'Stacky']]]
+  ['defaulthashimpl_0',['DefaultHashImpl',['../structStacky_1_1DefaultHashImpl.html',1,'Stacky']]]
 ];

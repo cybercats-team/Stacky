@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['stackalloc_5ffixtures_0',['StackAlloc_Fixtures',['../classStacky_1_1StackAlloc.html#a29c129f685c8c957fb617a4c31e594b5',1,'Stacky::StackAlloc']]]
+  ['linkedlist_5ffixtures_0',['LinkedList_Fixtures',['../classStacky_1_1LinkedListTraits_1_1Iterator.html#aea3b7887f33dcb7a7b7c7e038f64db86',1,'Stacky::LinkedListTraits::Iterator::LinkedList_Fixtures()'],['../classStacky_1_1BasicLinkedList.html#aea3b7887f33dcb7a7b7c7e038f64db86',1,'Stacky::BasicLinkedList::LinkedList_Fixtures()']]]
 ];
