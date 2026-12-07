@@ -23,6 +23,9 @@
     <ClCompile Include="Fnv1a.test.cpp">
       <Filter>Test Files</Filter>
     </ClCompile>
+    <ClCompile Include="Hash.test.cpp">
+      <Filter>Test Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />

@@ -28,6 +28,8 @@ using int16_t  = short;
 using uint16_t = unsigned short;
 using int32_t  = long;
 using uint32_t = unsigned long;
+using float_t  = float;
+using double_t = double;
 #endif
 
 #endif
