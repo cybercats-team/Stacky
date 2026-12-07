@@ -6,7 +6,13 @@
  * @file Hash.h
  * @brief FNV-1a 32-bit hash implementation.
  *
- * Stacky - A lightweight container library for embedded projects.
+ * Stacky - A lightweight container library for embedded projects
+ * Copyright (C) 2026 cybercats-team <alexcyberneticist@gmail.com>.
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
  */
 
 #include "StdInt.h"
