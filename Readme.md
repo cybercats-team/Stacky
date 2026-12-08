@@ -1,3 +1,5 @@
+[![C/C++ CI](https://github.com/cybercats-team/Stacky/actions/workflows/ci.yml/badge.svg)](https://github.com/cybercats-team/Stacky/actions/workflows/ci.yml)
+
 ![Stacky](./Banner.svg?v=2)
 
 A lightweight container library for embedded projects
