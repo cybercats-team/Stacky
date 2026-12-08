@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['basiclinkedlist_3c_20item_20_3e_0',['BasicLinkedList&lt; Item &gt;',['../classStacky_1_1LinkedListTraits_1_1Iterator.html#afc282018fc0fefee480b8d8e406b0a68',1,'Stacky::LinkedListTraits::Iterator']]]
+  ['defaulthashimpl_0',['DefaultHashImpl',['../classStacky_1_1Fnv1a.html#a92e4f16c7450238f6a066fc55752f9b3',1,'Stacky::Fnv1a']]]
 ];

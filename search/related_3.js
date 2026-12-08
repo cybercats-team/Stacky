@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['defaulthashimpl_0',['DefaultHashImpl',['../classStacky_1_1Fnv1a.html#a92e4f16c7450238f6a066fc55752f9b3',1,'Stacky::Fnv1a']]]
+  ['hash_0',['Hash',['../classStacky_1_1Fnv1a.html#a2cc2fa8e0d9af6d69f23c1c4aace276a',1,'Stacky::Fnv1a']]]
 ];
