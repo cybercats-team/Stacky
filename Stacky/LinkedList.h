@@ -66,7 +66,7 @@ namespace Stacky {
          */
         class Iterator {
             friend class BasicLinkedList<Item>;
-            friend class LinkedList_Fixtures;
+            friend class ::LinkedList_Fixtures;
 
         public:
 
@@ -235,7 +235,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        virtual Iterator InsertAfter(Iterator& at, const Item& value) = 0;
+        virtual Iterator InsertAfter(const Iterator& at, const Item& value) = 0;
 
         /**
          * @brief Inserts an element immediately before the specified element.
@@ -255,7 +255,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        virtual Iterator InsertBefore(Iterator& at, const Item& value) = 0;
+        virtual Iterator InsertBefore(const Iterator& at, const Item& value) = 0;
 
         /**
          * @brief Removes the first element from the list.
@@ -304,7 +304,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        virtual Iterator DeleteAndNext(Iterator& at) = 0;
+        virtual Iterator DeleteAndNext(const Iterator& at) = 0;
 
         /**
          * @brief Removes the element referenced by an iterator and returns
@@ -323,7 +323,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        virtual Iterator DeleteAndPrev(Iterator& at) = 0;
+        virtual Iterator DeleteAndPrev(const Iterator& at) = 0;
     };
 
     /**
@@ -345,9 +345,11 @@ namespace Stacky {
      */
     template <class Item>
     class BasicLinkedList : public ILinkedList<Item> {
-        friend class LinkedList_Fixtures;
+        friend class ::LinkedList_Fixtures;
 
     public:
+        using Iterator = typename ILinkedList<Item>::Iterator;
+        using ListItem = typename ILinkedList<Item>::ListItem;
 
         /**
          * @brief Gets the number of elements currently stored in the list.
@@ -474,7 +476,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator InsertAfter(Iterator& at, const Item& value) override {
+        Iterator InsertAfter(const Iterator& at, const Item& value) override {
             auto* after_item = at.m_item;
 
             if (m_tail == after_item) {
@@ -516,7 +518,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator InsertBefore(Iterator& at, const Item& value) override {
+        Iterator InsertBefore(const Iterator& at, const Item& value) override {
             auto* before_item = at.m_item;
 
             if (m_head == before_item) {
@@ -615,7 +617,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator DeleteAndNext(Iterator& at) override {
+        Iterator DeleteAndNext(const Iterator& at) override {
             if (m_head == at.m_item) {
                 return DeleteHead();
             }
@@ -647,7 +649,7 @@ namespace Stacky {
          *
          * @complexity O(1).
          */
-        Iterator DeleteAndPrev(Iterator& at) override {
+        Iterator DeleteAndPrev(const Iterator& at) override {
             if (m_tail == at.m_item) {
                 return DeleteTail();
             }
@@ -746,7 +748,7 @@ namespace Stacky {
          *
          * @note This method does not update the iterator itself.
          */
-        inline void Delete(Iterator& it) {
+        inline void Delete(const Iterator& it) {
             auto* item = it.m_item;
 
             if (item->prev) {
@@ -777,6 +779,8 @@ namespace Stacky {
     template <class Item>
     class LinkedList : public BasicLinkedList<Item> {
     public:
+        using Iterator = typename BasicLinkedList<Item>::Iterator;
+        using ListItem = typename BasicLinkedList<Item>::ListItem;
 
         /**
          * @brief Constructs an empty linked list.
@@ -797,7 +801,7 @@ namespace Stacky {
          * @note The allocator must remain valid until the list is destroyed.
          */
         ~LinkedList() {
-            Clear();
+            this->Clear();
         }
 
     protected:

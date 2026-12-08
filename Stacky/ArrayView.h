@@ -216,7 +216,7 @@ namespace Stacky {
       */
     template <class Item, uint16_t Capacity>
     class ArrayView : public IArrayView<Item> {
-        friend class ArrayView_Fixtures;
+        friend class ::ArrayView_Fixtures;
     public:
 
         /** @name Capacity and Size

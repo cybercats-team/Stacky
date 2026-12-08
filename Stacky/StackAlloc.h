@@ -70,7 +70,7 @@ namespace Stacky {
      */
     template <class Item, uint16_t Capacity>
     class StackAlloc : public IStackAlloc<Item> {
-        friend class StackAlloc_Fixtures;
+        friend class ::StackAlloc_Fixtures;
     public:
         /**
          * @brief Constructs the allocator and initializes the internal free-block index table.

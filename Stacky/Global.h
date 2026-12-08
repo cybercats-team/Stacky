@@ -57,7 +57,7 @@ namespace Stacky {
      */
     template <class ImplType, class IntfType = ImplType>
     class Global {
-        friend class Global_Fixtures;
+        friend class ::Global_Fixtures;
     public:
 
         /**

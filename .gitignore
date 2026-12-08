@@ -39,3 +39,6 @@ Release/
 packages/
 vcpkg_installed/
 *.vcxproj.user
+
+# gcc
+build/

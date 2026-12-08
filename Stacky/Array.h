@@ -141,7 +141,7 @@ namespace Stacky {
      */
     template <class Item, uint16_t Capacity>
     class Array : public IArray<Item> {
-        friend class Array_Fixtures;
+        friend class ::Array_Fixtures;
     public:
         // Element access
 

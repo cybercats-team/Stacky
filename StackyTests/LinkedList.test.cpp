@@ -9,17 +9,20 @@ protected:
     using LinkedList = Stacky::LinkedList<Item>;
 
     template <class Item>
+    using BasicLinkedList = Stacky::BasicLinkedList<Item>;
+
+    template <class Item>
     typename LinkedList<Item>::ListItem* GetIteratorItem(typename LinkedList<Item>::Iterator& it) {
         return it.m_item;
     }
 
     template <class Item>
-    typename LinkedList<Item>::ListItem* GetListHead(LinkedList<Item>& list) {
+    typename LinkedList<Item>::ListItem* GetListHead(BasicLinkedList<Item>& list) {
         return list.m_head;
     }
 
     template <class Item>
-    typename LinkedList<Item>::ListItem* GetListTail(LinkedList<Item>& list) {
+    typename LinkedList<Item>::ListItem* GetListTail(BasicLinkedList<Item>& list) {
         return list.m_tail;
     }
 
