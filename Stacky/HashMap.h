@@ -259,25 +259,15 @@ namespace Stacky {
                     );
                 }
 
-                for (uint16_t index =
-                    static_cast<uint16_t>(m_bucket_index + 1);
-                    index < m_buckets_count;
-                    ++index
-                    ) {
+                auto next_bucket = NextBucket(
+                    m_buckets, 
+                    m_buckets_count,
+                    static_cast<uint16_t>(m_bucket_index + 1)
+                );
 
-                    auto head = m_buckets[index].Head();
-
-                    if (head) {
-                        return Iterator(
-                            m_buckets,
-                            m_buckets_count,
-                            index,
-                            head
-                        );
-                    }
-                }
-
-                return {};
+                return next_bucket < m_buckets_count
+                    ? Iterator(m_buckets, m_buckets_count, next_bucket) 
+                    : Iterator{};
             }
 
         private:
@@ -295,16 +285,73 @@ namespace Stacky {
                 uint16_t buckets_count,
                 uint16_t index,
                 typename BucketList::Iterator item
-            )
-                : m_buckets(buckets),
+            ) : m_buckets(buckets),
                 m_buckets_count(buckets_count),
                 m_bucket_index(index),
                 m_bucket_item(item) {}
+
+            /**
+             * @brief Constructs an iterator pointing to the first entry of a bucket.
+             *
+             * Initializes the iterator using the head entry of the specified bucket.
+             *
+             * @param buckets Pointer to the hash map bucket array.
+             * @param buckets_count Number of buckets in the array.
+             * @param index Index of the bucket containing the entry.
+             *
+             * @pre buckets must not be nullptr.
+             * @pre index must be less than buckets_count.
+             * @pre The specified bucket must not be empty.
+             */
+            explicit Iterator(
+                BucketList* buckets,
+                uint16_t buckets_count,
+                uint16_t index
+            ) : Iterator(
+                buckets, 
+                buckets_count, 
+                index, 
+                buckets[index].Head()
+            ) {}
 
             BucketList* m_buckets = nullptr;          ///< Pointer to the bucket array.
             uint16_t m_buckets_count = 0;             ///< Number of buckets.
             uint16_t m_bucket_index = 0;              ///< Index of the current bucket.
             typename BucketList::Iterator m_bucket_item{};    ///< Iterator to the current bucket entry.
+
+            /**
+             * @brief Finds the next nonempty bucket starting from the specified index.
+             *
+             * Searches the bucket array in ascending index order and returns
+             * the index of the first bucket containing at least one entry.
+             *
+             * @param buckets Pointer to the hash map bucket array.
+             * @param count Number of buckets in the array.
+             * @param from Index from which the search begins, inclusive.
+             *
+             * @return Index of the first nonempty bucket, or count if no
+             *         nonempty bucket exists in the searched range.
+             *
+             * @pre buckets must point to an array containing at least count buckets.
+             * @pre from must not exceed count.
+             *
+             * @complexity O(count - from) in the worst case.
+             */
+            inline static uint16_t NextBucket(BucketList* buckets, uint16_t count, uint16_t from) {
+                for (uint16_t index =
+                    static_cast<uint16_t>(from);
+                    index < count;
+                    ++index
+                ) {
+                    auto head = buckets[index].Head();
+
+                    if (head) {
+                        return index;
+                    }
+                }
+
+                return count;
+            }
         };
     };
 
@@ -642,15 +689,9 @@ namespace Stacky {
          * @complexity O(Capacity).
          */
         Iterator Entries() override {
-            for (uint16_t index = 0; index < Capacity; ++index) {
-                auto head = m_buckets[index].Head();
+            auto next_bucket = Iterator::NextBucket(m_buckets, Capacity, 0);
 
-                if (head) {
-                    return Iterator(m_buckets, Capacity, index, head);
-                }
-            }
-
-            return Iterator{};
+            return (next_bucket < Capacity) ? Iterator(m_buckets, Capacity, next_bucket) : Iterator{};
         }
 
         /**
