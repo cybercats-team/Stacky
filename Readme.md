@@ -27,6 +27,99 @@ Stacky provides several complementary building blocks:
 
 The container capacities are template parameters. Stacky does not resize containers or allocate their backing storage with `new`/`malloc` in the implementations described here.
 
+## Default-Constructibility Requirement
+
+Due to Stacky's fixed-capacity design and its use of static or stack-allocated storage, some containers require stored elements to be default-constructible.
+
+Simple structures are therefore preferred when working with these containers.
+
+When you need to store more complex classes that depend on other objects, you can use several approaches.
+
+### 1. Wrapper Class
+
+A wrapper structure is a convenient way to manage dependencies when using `Stacky::Global`.
+
+For example, consider a global state containing a linked list and its associated node allocator:
+
+```cpp
+#include "Stacky/LinkedList.h"
+#include "Stacky/StackAlloc.h"
+#include "Stacky/Global.h"
+
+template <uint16_t Capacity>
+struct GlobalData {
+    using List = Stacky::LinkedList<int>;
+    using Node = List::ListItem;
+
+    Stacky::StackAlloc<Node, Capacity> node_pool{};
+    List values{node_pool};
+};
+
+using AppState = GlobalData<8>;
+using GlobalState = Stacky::Global<AppState, AppState>;
+
+void Init() {
+    auto& state = GlobalState::Get();
+
+    state.values.Append(1);
+    state.values.Append(2);
+    // ...
+    state.values.Append(8);
+}
+```
+
+The wrapper owns both the allocator and the linked list. Since members are initialized in declaration order, the allocator is constructed before the list and remains alive for the entire lifetime of the list.
+
+This approach is particularly useful when several objects depend on one another and need to share the same lifetime.
+
+### 2. Passing Dependencies via Pointers
+
+Another approach is to default-construct objects and inject their dependencies afterward.
+
+This works particularly well with containers that require their elements to be default-constructible.
+
+```cpp
+#include "Stacky/Array.h"
+
+struct SomeDep {
+    void SomeHelper() {}
+};
+
+class MyClass {
+public:
+    void DoSome() {
+        if (m_dep != nullptr) {
+            m_dep->SomeHelper();
+        }
+    }
+
+    void SetDep(SomeDep* dep) {
+        m_dep = dep;
+    }
+
+private:
+    SomeDep* m_dep = nullptr;
+};
+
+SomeDep util{};
+Stacky::Array<MyClass, 8> array{};
+
+for (uint16_t index = 0; index < 8; ++index) {
+    array.PushBack(MyClass{});
+    array.Back().SetDep(&util);
+}
+```
+
+Here, `MyClass` is default-constructed when inserted into the array. Its dependency is assigned afterward through `SetDep()`.
+
+The pointer is initialized to `nullptr` to avoid using an uninitialized pointer. `DoSome()` checks whether the dependency has been assigned before accessing it.
+
+**Important:** The dependency must outlive every object that holds a pointer to it. Therefore, `util` is declared before `array`, ensuring that the array is destroyed before its dependency.
+
+If exposing a public `SetDep()` method is undesirable, you can use friendship to grant another class access to the dependency internally.
+
+A good example of this approach can be found in Stacky's own `HashMap` implementation.
+
 ## Headers and interfaces
 
 | Header | Main public types | Purpose |
