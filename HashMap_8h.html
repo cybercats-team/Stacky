@@ -80,15 +80,18 @@ $(function() {
   <div class="headertitle"><div class="title">HashMap.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="Array_8h_source.html">Array.h</a>&quot;</code><br />
+
+<p>Statically bucketed hash map implementation.  
+<a href="#details">More...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="Hash_8h_source.html">Hash.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for HashMap.h:</div>
 <div class="dyncontent">
 <div class="center"><img src="HashMap_8h__incl.png" border="0" usemap="#aStacky_2HashMap_8h" alt=""/></div>
 <map name="aStacky_2HashMap_8h" id="aStacky_2HashMap_8h">
-<area shape="rect" title=" " alt="" coords="21,5,162,33"/>
-<area shape="rect" href="Array_8h.html" title="Fixed&#45;capacity statically allocated array container." alt="" coords="5,157,72,184"/>
+<area shape="rect" title="Statically bucketed hash map implementation." alt="" coords="21,5,162,33"/>
+<area shape="rect" href="Hash_8h.html" title="FNV&#45;1a 32&#45;bit hash implementation." alt="" coords="5,157,72,184"/>
 <area shape="rect" href="LinkedList_8h.html" title="Statically allocated doubly linked list implementation." alt="" coords="92,81,190,109"/>
 <area shape="rect" href="StdInt_8h.html" title=" " alt="" coords="56,232,128,260"/>
 <area shape="rect" href="StackAlloc_8h.html" title="Abstract interface for fixed&#45;capacity static memory allocators." alt="" coords="96,157,197,184"/>
@@ -100,16 +103,22 @@ Include dependency graph for HashMap.h:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits&lt; Key, Value &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides type definitions associated with a hash map.  <a href="structStacky_1_1HashMapTraits.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketItem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a key-value pair stored in a bucket.  <a href="structStacky_1_1HashMapTraits_1_1BucketItem.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Linked list used to store elements within a bucket.  <a href="classStacky_1_1HashMapTraits_1_1BucketList.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> for traversing hash map entries.  <a href="classStacky_1_1HashMapTraits_1_1Iterator.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html">Stacky::IHashMap&lt; Key, Value &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interface for a hash map.  <a href="structStacky_1_1IHashMap.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap&lt; Key, Value, Capacity &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fixed-bucket hash map implementation.  <a href="classStacky_1_1HashMap.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
@@ -117,7 +126,15 @@ Namespaces</h2></td></tr>
 <tr class="memitem:namespaceStacky"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceStacky.html">Stacky</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-</div><!-- contents -->
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Statically bucketed hash map implementation. </p>
+<p><a class="el" href="namespaceStacky.html">Stacky</a> - A lightweight container library for embedded projects.</p>
+<p>Provides a fixed-capacity hash map using separate chaining for collision resolution. Bucket elements are stored in linked lists backed by an externally supplied stack allocator.</p>
+<p>The number of buckets is specified at compile time. The number of stored elements is limited by the available allocator storage and the representable size of the container.</p>
+<dl class="section note"><dt>Note</dt><dd>The implementation does not perform dynamic resizing or rehashing. </dd></dl>
+
+<p class="definition">Definition in file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
 Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.6

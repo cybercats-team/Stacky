@@ -2,6 +2,6 @@
 <area shape="rect" id="node1" title="Interface for a doubly linked list." alt="" coords="132,5,372,464"/>
 <area shape="rect" id="node2" href="$classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="5,512,241,1157"/>
 <area shape="rect" id="node4" href="$classStacky_1_1BasicLinkedList.html" title="A statically allocated doubly linked list." alt="" coords="265,529,501,1140"/>
-<area shape="rect" id="node3" href="$classStacky_1_1HashMapTraits_1_1BucketList.html" title=" " alt="" coords="26,1230,220,1400"/>
-<area shape="rect" id="node5" href="$classStacky_1_1LinkedList.html" title="Doubly linked list backed by an external stack allocator." alt="" coords="294,1205,472,1425"/>
+<area shape="rect" id="node3" href="$classStacky_1_1HashMapTraits_1_1BucketList.html" title="Linked list used to store elements within a bucket." alt="" coords="26,1205,220,1561"/>
+<area shape="rect" id="node5" href="$classStacky_1_1LinkedList.html" title="Doubly linked list backed by an external stack allocator." alt="" coords="294,1273,472,1493"/>
 </map>

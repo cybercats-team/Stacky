@@ -1,7 +1,7 @@
 var searchData=
 [
   ['advance_0',['Advance',['../classStacky_1_1StackAlloc.html#a516ced1f4f2be013b2bc745feb69cc57',1,'Stacky::StackAlloc']]],
-  ['alloc_1',['Alloc',['../classStacky_1_1HashMapTraits_1_1BucketList.html#aa0326a762e947e01cc604c9bce0fae4e',1,'Stacky::HashMapTraits::BucketList::Alloc()'],['../classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523',1,'Stacky::BasicLinkedList::Alloc()'],['../classStacky_1_1LinkedList.html#aa68d19ee28640a55692a4b0cb96ff988',1,'Stacky::LinkedList::Alloc()'],['../structStacky_1_1IStackAlloc.html#a76fc5dfdb149274ee2f19c063b828818',1,'Stacky::IStackAlloc::Alloc()'],['../classStacky_1_1StackAlloc.html#a730c6d262968f360d874e0907edccbf2',1,'Stacky::StackAlloc::Alloc()']]],
+  ['alloc_1',['Alloc',['../classStacky_1_1HashMapTraits_1_1BucketList.html#a105483f45656f6a5c0e6fd0115ada4ce',1,'Stacky::HashMapTraits::BucketList::Alloc()'],['../classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523',1,'Stacky::BasicLinkedList::Alloc()'],['../classStacky_1_1LinkedList.html#aa68d19ee28640a55692a4b0cb96ff988',1,'Stacky::LinkedList::Alloc()'],['../structStacky_1_1IStackAlloc.html#a76fc5dfdb149274ee2f19c063b828818',1,'Stacky::IStackAlloc::Alloc()'],['../classStacky_1_1StackAlloc.html#a730c6d262968f360d874e0907edccbf2',1,'Stacky::StackAlloc::Alloc()']]],
   ['append_2',['Append',['../structStacky_1_1ILinkedList.html#ac0a41fcbf4fffa710ca5cb00f1e096df',1,'Stacky::ILinkedList::Append()'],['../classStacky_1_1BasicLinkedList.html#aea95e42457b1e7f04e8147c68834f531',1,'Stacky::BasicLinkedList::Append()']]],
   ['array_3',['Array',['../classStacky_1_1Array.html',1,'Stacky']]],
   ['array_2eh_4',['Array.h',['../Array_8h.html',1,'']]],

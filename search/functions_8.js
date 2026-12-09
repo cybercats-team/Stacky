@@ -1,4 +1,7 @@
 var searchData=
 [
-  ['linkedlist_0',['LinkedList',['../classStacky_1_1LinkedList.html#ae2c65eec7e2ad527a49d0e020ffc50fa',1,'Stacky::LinkedList']]]
+  ['initialize_0',['Initialize',['../classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5',1,'Stacky::BasicLinkedList']]],
+  ['insertafter_1',['InsertAfter',['../structStacky_1_1ILinkedList.html#a901ba055f407b9bbcab5313a3eae0ee5',1,'Stacky::ILinkedList::InsertAfter()'],['../classStacky_1_1BasicLinkedList.html#a97fa5326cd17cfffa6578ff3af7f022e',1,'Stacky::BasicLinkedList::InsertAfter()']]],
+  ['insertbefore_2',['InsertBefore',['../structStacky_1_1ILinkedList.html#a31f91fcd8fdde2ac99c75b160a86b603',1,'Stacky::ILinkedList::InsertBefore()'],['../classStacky_1_1BasicLinkedList.html#a52ee12f3e96bfc0d2e1769868261e556',1,'Stacky::BasicLinkedList::InsertBefore()']]],
+  ['iterator_3',['Iterator',['../classStacky_1_1HashMapTraits_1_1Iterator.html#ab450fdaf611a82259dccb7192161f788',1,'Stacky::HashMapTraits::Iterator::Iterator()=default'],['../classStacky_1_1HashMapTraits_1_1Iterator.html#aba84a23a1dc209e2ac2a75755eeff5ed',1,'Stacky::HashMapTraits::Iterator::Iterator(BucketList *buckets, uint16_t buckets_count, uint16_t index, typename BucketList::Iterator item)'],['../classStacky_1_1LinkedListTraits_1_1Iterator.html#a9baf12f547defca032ac4e586ca8abc6',1,'Stacky::LinkedListTraits::Iterator::Iterator()=default'],['../classStacky_1_1LinkedListTraits_1_1Iterator.html#a3bdd098ea7eaff3f0951ef61a96a8ddd',1,'Stacky::LinkedListTraits::Iterator::Iterator(ListItem *item)']]]
 ];

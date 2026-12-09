@@ -75,10 +75,18 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
+<a href="#pub-types">Public Types</a> &#124;
+<a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
+<a href="#pri-attribs">Private Attributes</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="classStacky_1_1HashMap-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Stacky::HashMap&lt; Key, Value, Capacity &gt; Class Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Fixed-bucket hash map implementation.  
+ <a href="classStacky_1_1HashMap.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="HashMap_8h_source.html">HashMap.h</a>&gt;</code></p>
 <div class="dynheader">
@@ -86,8 +94,8 @@ Inheritance diagram for Stacky::HashMap&lt; Key, Value, Capacity &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="classStacky_1_1HashMap__inherit__graph.png" border="0" usemap="#aStacky_1_1HashMap_3_01Key_00_01Value_00_01Capacity_01_4_inherit__map" alt="Inheritance graph"/></div>
 <map name="aStacky_1_1HashMap_3_01Key_00_01Value_00_01Capacity_01_4_inherit__map" id="aStacky_1_1HashMap_3_01Key_00_01Value_00_01Capacity_01_4_inherit__map">
-<area shape="rect" title=" " alt="" coords="7,155,183,256"/>
-<area shape="rect" href="structStacky_1_1IHashMap.html" title=" " alt="" coords="5,5,185,107"/>
+<area shape="rect" title="Fixed&#45;bucket hash map implementation." alt="" coords="5,376,214,953"/>
+<area shape="rect" href="structStacky_1_1IHashMap.html" title="Interface for a hash map." alt="" coords="5,5,214,328"/>
 </map>
 </div>
 <div class="dynheader">
@@ -95,29 +103,1039 @@ Collaboration diagram for Stacky::HashMap&lt; Key, Value, Capacity &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="classStacky_1_1HashMap__coll__graph.png" border="0" usemap="#aStacky_1_1HashMap_3_01Key_00_01Value_00_01Capacity_01_4_coll__map" alt="Collaboration graph"/></div>
 <map name="aStacky_1_1HashMap_3_01Key_00_01Value_00_01Capacity_01_4_coll__map" id="aStacky_1_1HashMap_3_01Key_00_01Value_00_01Capacity_01_4_coll__map">
-<area shape="rect" title=" " alt="" coords="7,155,183,256"/>
-<area shape="rect" href="structStacky_1_1IHashMap.html" title=" " alt="" coords="5,5,185,107"/>
+<area shape="rect" title="Fixed&#45;bucket hash map implementation." alt="" coords="5,376,214,953"/>
+<area shape="rect" href="structStacky_1_1IHashMap.html" title="Interface for a hash map." alt="" coords="5,5,214,328"/>
 </map>
 </div>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
-Additional Inherited Members</h2></td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a10496ef808e873cd25dccf14e56c1404"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a10496ef808e873cd25dccf14e56c1404">BucketItem</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::BucketItem</td></tr>
+<tr class="memdesc:a10496ef808e873cd25dccf14e56c1404"><td class="mdescLeft">&#160;</td><td class="mdescRight">Key-value pair stored in a bucket.  <br /></td></tr>
+<tr class="separator:a10496ef808e873cd25dccf14e56c1404"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f88bb4c59df4df4ed0db06979518067"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a1f88bb4c59df4df4ed0db06979518067">BucketList</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::BucketList</td></tr>
+<tr class="memdesc:a1f88bb4c59df4df4ed0db06979518067"><td class="mdescLeft">&#160;</td><td class="mdescRight">Linked list used to store bucket entries.  <br /></td></tr>
+<tr class="separator:a1f88bb4c59df4df4ed0db06979518067"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5be38ad02fee56dbae535d9c3234a9e"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#af5be38ad02fee56dbae535d9c3234a9e">BucketListItem</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::BucketListItem</td></tr>
+<tr class="memdesc:af5be38ad02fee56dbae535d9c3234a9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Node type used by bucket lists.  <br /></td></tr>
+<tr class="separator:af5be38ad02fee56dbae535d9c3234a9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9acebaafe9c7a1cb7be17bd522257233"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Iterator</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::Iterator</td></tr>
+<tr class="memdesc:a9acebaafe9c7a1cb7be17bd522257233"><td class="mdescLeft">&#160;</td><td class="mdescRight">Iterator for traversing hash map entries.  <br /></td></tr>
+<tr class="separator:a9acebaafe9c7a1cb7be17bd522257233"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32f0ff4cbcccfdf0e0a0ae1e19241a85"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a32f0ff4cbcccfdf0e0a0ae1e19241a85">KeyType</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::KeyType</td></tr>
+<tr class="memdesc:a32f0ff4cbcccfdf0e0a0ae1e19241a85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Key type stored in the hash map.  <br /></td></tr>
+<tr class="separator:a32f0ff4cbcccfdf0e0a0ae1e19241a85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac60775d1922f66fc7ae632666bce2a2f"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#ac60775d1922f66fc7ae632666bce2a2f">ValueType</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::ValueType</td></tr>
+<tr class="memdesc:ac60775d1922f66fc7ae632666bce2a2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Value type associated with keys.  <br /></td></tr>
+<tr class="separator:ac60775d1922f66fc7ae632666bce2a2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_types_structStacky_1_1IHashMap"><td colspan="2" onclick="javascript:toggleInherit('pub_types_structStacky_1_1IHashMap')"><img src="closed.png" alt="-"/>&#160;Public Types inherited from <a class="el" href="structStacky_1_1IHashMap.html">Stacky::IHashMap&lt; Key, Value &gt;</a></td></tr>
 <tr class="memitem:a338b1d6bce2037f03c9630a92b2e2df0 inherit pub_types_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#a338b1d6bce2037f03c9630a92b2e2df0">BucketItem</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::BucketItem</td></tr>
+<tr class="memdesc:a338b1d6bce2037f03c9630a92b2e2df0 inherit pub_types_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Key-value pair stored in a bucket.  <br /></td></tr>
 <tr class="separator:a338b1d6bce2037f03c9630a92b2e2df0 inherit pub_types_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a97a84be0697e9bdbe30bc3c86b66c6ae inherit pub_types_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#a97a84be0697e9bdbe30bc3c86b66c6ae">BucketList</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::BucketList</td></tr>
+<tr class="memdesc:a97a84be0697e9bdbe30bc3c86b66c6ae inherit pub_types_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Linked list used to store bucket entries.  <br /></td></tr>
 <tr class="separator:a97a84be0697e9bdbe30bc3c86b66c6ae inherit pub_types_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1eb312056fce75b2532305d2c49adda inherit pub_types_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#aa1eb312056fce75b2532305d2c49adda">BucketListItem</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::BucketListItem</td></tr>
+<tr class="memdesc:aa1eb312056fce75b2532305d2c49adda inherit pub_types_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Node type used by bucket lists.  <br /></td></tr>
+<tr class="separator:aa1eb312056fce75b2532305d2c49adda inherit pub_types_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a852e9cde749febad50f82429f2041d59 inherit pub_types_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#a852e9cde749febad50f82429f2041d59">Iterator</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::Iterator</td></tr>
+<tr class="memdesc:a852e9cde749febad50f82429f2041d59 inherit pub_types_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Iterator for traversing hash map entries.  <br /></td></tr>
 <tr class="separator:a852e9cde749febad50f82429f2041d59 inherit pub_types_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac79258d9cbc4aa857a7a800e4e7712f6 inherit pub_types_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#ac79258d9cbc4aa857a7a800e4e7712f6">KeyType</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::KeyType</td></tr>
+<tr class="memdesc:ac79258d9cbc4aa857a7a800e4e7712f6 inherit pub_types_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Key type stored in the hash map.  <br /></td></tr>
+<tr class="separator:ac79258d9cbc4aa857a7a800e4e7712f6 inherit pub_types_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af05aa6b878cb03e3b91a2a3bfe8d3a14 inherit pub_types_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#af05aa6b878cb03e3b91a2a3bfe8d3a14">ValueType</a> = typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt; Key, Value &gt;::ValueType</td></tr>
+<tr class="memdesc:af05aa6b878cb03e3b91a2a3bfe8d3a14 inherit pub_types_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Value type associated with keys.  <br /></td></tr>
+<tr class="separator:af05aa6b878cb03e3b91a2a3bfe8d3a14 inherit pub_types_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:ab2bafe4d28d603ede26b79a50f18b128"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#ab2bafe4d28d603ede26b79a50f18b128">HashMap</a> (<a class="el" href="structStacky_1_1IStackAlloc.html">IStackAlloc</a>&lt; <a class="el" href="classStacky_1_1HashMap.html#af5be38ad02fee56dbae535d9c3234a9e">BucketListItem</a> &gt; &amp;alloc)</td></tr>
+<tr class="memdesc:ab2bafe4d28d603ede26b79a50f18b128"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an empty hash map.  <br /></td></tr>
+<tr class="separator:ab2bafe4d28d603ede26b79a50f18b128"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6235a69c6d6ba0b2eb6bfebdea187008"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a6235a69c6d6ba0b2eb6bfebdea187008">HashMap</a> (const <a class="el" href="classStacky_1_1HashMap.html">HashMap</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a6235a69c6d6ba0b2eb6bfebdea187008"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy construction is disabled.  <br /></td></tr>
+<tr class="separator:a6235a69c6d6ba0b2eb6bfebdea187008"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa240d885e7d9d50cdceda989f3326f93"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMap.html">HashMap</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#aa240d885e7d9d50cdceda989f3326f93">operator=</a> (const <a class="el" href="classStacky_1_1HashMap.html">HashMap</a> &amp;)=delete</td></tr>
+<tr class="memdesc:aa240d885e7d9d50cdceda989f3326f93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy assignment is disabled.  <br /></td></tr>
+<tr class="separator:aa240d885e7d9d50cdceda989f3326f93"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ff6155c650fd4606ba674cc364ab846"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a3ff6155c650fd4606ba674cc364ab846">HashMap</a> (<a class="el" href="classStacky_1_1HashMap.html">HashMap</a> &amp;&amp;)=delete</td></tr>
+<tr class="memdesc:a3ff6155c650fd4606ba674cc364ab846"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move construction is disabled.  <br /></td></tr>
+<tr class="separator:a3ff6155c650fd4606ba674cc364ab846"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac26cdc6bc38e4ea5ed101ad949bf07be"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMap.html">HashMap</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#ac26cdc6bc38e4ea5ed101ad949bf07be">operator=</a> (<a class="el" href="classStacky_1_1HashMap.html">HashMap</a> &amp;&amp;)=delete</td></tr>
+<tr class="memdesc:ac26cdc6bc38e4ea5ed101ad949bf07be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move assignment is disabled.  <br /></td></tr>
+<tr class="separator:ac26cdc6bc38e4ea5ed101ad949bf07be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae712f086172b819307023ceda60e61f9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Iterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#ae712f086172b819307023ceda60e61f9">Find</a> (const Key &amp;key) override</td></tr>
+<tr class="memdesc:ae712f086172b819307023ceda60e61f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches for an entry with the specified key.  <br /></td></tr>
+<tr class="separator:ae712f086172b819307023ceda60e61f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f3d9cbe905ddb4919828037e0316cb0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a7f3d9cbe905ddb4919828037e0316cb0">Emplace</a> (const Key &amp;key, const Value &amp;value) override</td></tr>
+<tr class="memdesc:a7f3d9cbe905ddb4919828037e0316cb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts a new key-value pair.  <br /></td></tr>
+<tr class="separator:a7f3d9cbe905ddb4919828037e0316cb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45808b2f0fa3cdcbdbd710b9a40b860b"><td class="memItemLeft" align="right" valign="top">Value &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a45808b2f0fa3cdcbdbd710b9a40b860b">operator[]</a> (const Key &amp;key) override</td></tr>
+<tr class="memdesc:a45808b2f0fa3cdcbdbd710b9a40b860b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accesses the value associated with an existing key.  <br /></td></tr>
+<tr class="separator:a45808b2f0fa3cdcbdbd710b9a40b860b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1eff38eefca1e7ea56ec8877f2ed42b4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a1eff38eefca1e7ea56ec8877f2ed42b4">Erase</a> (const Key &amp;key) override</td></tr>
+<tr class="memdesc:a1eff38eefca1e7ea56ec8877f2ed42b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the entry associated with the specified key.  <br /></td></tr>
+<tr class="separator:a1eff38eefca1e7ea56ec8877f2ed42b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e7ab5968d24ee4d0ba410601540dc25"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Iterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a0e7ab5968d24ee4d0ba410601540dc25">Entries</a> () override</td></tr>
+<tr class="memdesc:a0e7ab5968d24ee4d0ba410601540dc25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an iterator to the first hash map entry.  <br /></td></tr>
+<tr class="separator:a0e7ab5968d24ee4d0ba410601540dc25"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb8c2106346a6821a2456b52120c75e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#afb8c2106346a6821a2456b52120c75e7">Size</a> () override</td></tr>
+<tr class="memdesc:afb8c2106346a6821a2456b52120c75e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of stored entries.  <br /></td></tr>
+<tr class="separator:afb8c2106346a6821a2456b52120c75e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e0429e41bf5ee07dadebd6a5049ba5a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a0e0429e41bf5ee07dadebd6a5049ba5a">Clear</a> () override</td></tr>
+<tr class="memdesc:a0e0429e41bf5ee07dadebd6a5049ba5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all entries from the hash map.  <br /></td></tr>
+<tr class="separator:a0e0429e41bf5ee07dadebd6a5049ba5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_structStacky_1_1IHashMap"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_structStacky_1_1IHashMap')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="structStacky_1_1IHashMap.html">Stacky::IHashMap&lt; Key, Value &gt;</a></td></tr>
-<tr class="memitem:a6d9508294fd1ce664be017ae07e7daad inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#a6d9508294fd1ce664be017ae07e7daad">~IHashMap</a> ()=default</td></tr>
-<tr class="separator:a6d9508294fd1ce664be017ae07e7daad inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a942fdefb81167c5ddf62d77c681641ec inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#a942fdefb81167c5ddf62d77c681641ec">~IHashMap</a> ()=default</td></tr>
+<tr class="memdesc:a942fdefb81167c5ddf62d77c681641ec inherit pub_methods_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys the hash map interface.  <br /></td></tr>
+<tr class="separator:a942fdefb81167c5ddf62d77c681641ec inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aba032397efd54383b7486b07e9c05489 inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structStacky_1_1IHashMap.html#a852e9cde749febad50f82429f2041d59">Iterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#aba032397efd54383b7486b07e9c05489">Find</a> (const Key &amp;key)=0</td></tr>
+<tr class="memdesc:aba032397efd54383b7486b07e9c05489 inherit pub_methods_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches for an entry with the specified key.  <br /></td></tr>
+<tr class="separator:aba032397efd54383b7486b07e9c05489 inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a209b9ddf92e26cccc040a4d6aea91cfb inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#a209b9ddf92e26cccc040a4d6aea91cfb">Emplace</a> (const Key &amp;key, const Value &amp;value)=0</td></tr>
+<tr class="memdesc:a209b9ddf92e26cccc040a4d6aea91cfb inherit pub_methods_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts a new key-value pair.  <br /></td></tr>
+<tr class="separator:a209b9ddf92e26cccc040a4d6aea91cfb inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada1ac91c4048fa68649489970d96408a inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">virtual Value &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#ada1ac91c4048fa68649489970d96408a">operator[]</a> (const Key &amp;key)=0</td></tr>
+<tr class="memdesc:ada1ac91c4048fa68649489970d96408a inherit pub_methods_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accesses the value associated with an existing key.  <br /></td></tr>
+<tr class="separator:ada1ac91c4048fa68649489970d96408a inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1704a6927f98b30f14ac869f7b409198 inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#a1704a6927f98b30f14ac869f7b409198">Erase</a> (const Key &amp;key)=0</td></tr>
+<tr class="memdesc:a1704a6927f98b30f14ac869f7b409198 inherit pub_methods_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the entry associated with the specified key.  <br /></td></tr>
+<tr class="separator:a1704a6927f98b30f14ac869f7b409198 inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf7710d838cbe5251c0e036df5430815 inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structStacky_1_1IHashMap.html#a852e9cde749febad50f82429f2041d59">Iterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#adf7710d838cbe5251c0e036df5430815">Entries</a> ()=0</td></tr>
+<tr class="memdesc:adf7710d838cbe5251c0e036df5430815 inherit pub_methods_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an iterator to the first hash map entry.  <br /></td></tr>
+<tr class="separator:adf7710d838cbe5251c0e036df5430815 inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af32c1998cd4dfec098cd13b64b1c4d36 inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#af32c1998cd4dfec098cd13b64b1c4d36">Size</a> ()=0</td></tr>
+<tr class="memdesc:af32c1998cd4dfec098cd13b64b1c4d36 inherit pub_methods_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of stored entries.  <br /></td></tr>
+<tr class="separator:af32c1998cd4dfec098cd13b64b1c4d36 inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20d0f7ec59d7803cb8533e12b5148b48 inherit pub_methods_structStacky_1_1IHashMap"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1IHashMap.html#a20d0f7ec59d7803cb8533e12b5148b48">Clear</a> ()=0</td></tr>
+<tr class="memdesc:a20d0f7ec59d7803cb8533e12b5148b48 inherit pub_methods_structStacky_1_1IHashMap"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all entries from the hash map.  <br /></td></tr>
+<tr class="separator:a20d0f7ec59d7803cb8533e12b5148b48 inherit pub_methods_structStacky_1_1IHashMap"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a1ceebe016c31e7de61526c605340852a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a1ceebe016c31e7de61526c605340852a">FindBucket</a> (const Key &amp;key)</td></tr>
+<tr class="memdesc:a1ceebe016c31e7de61526c605340852a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the bucket index for the specified key.  <br /></td></tr>
+<tr class="separator:a1ceebe016c31e7de61526c605340852a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae753a1542fba2383c0c60a78b8ebede6"><td class="memItemLeft" align="right" valign="top">BucketList::Iterator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#ae753a1542fba2383c0c60a78b8ebede6">FindBucketItem</a> (<a class="el" href="classStacky_1_1HashMap.html#a1f88bb4c59df4df4ed0db06979518067">BucketList</a> &amp;bucket, const Key &amp;key)</td></tr>
+<tr class="memdesc:ae753a1542fba2383c0c60a78b8ebede6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Searches a bucket for an entry with the specified key.  <br /></td></tr>
+<tr class="separator:ae753a1542fba2383c0c60a78b8ebede6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:a9bb8831c4a3b24c36c55f0301ff136f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMap.html#a1f88bb4c59df4df4ed0db06979518067">BucketList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a> [Capacity] {}</td></tr>
+<tr class="memdesc:a9bb8831c4a3b24c36c55f0301ff136f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fixed array of hash map buckets.  <br /></td></tr>
+<tr class="separator:a9bb8831c4a3b24c36c55f0301ff136f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d393410451c62cacfd4e86bd33431aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a0d393410451c62cacfd4e86bd33431aa">m_size</a> = 0</td></tr>
+<tr class="memdesc:a0d393410451c62cacfd4e86bd33431aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of stored key-value pairs.  <br /></td></tr>
+<tr class="separator:a0d393410451c62cacfd4e86bd33431aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a48453f9d7c28502e63fd76328e8e190c"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMap.html#a48453f9d7c28502e63fd76328e8e190c">::HashMap_Fixtures</a></td></tr>
+<tr class="separator:a48453f9d7c28502e63fd76328e8e190c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;class Key, class Value, <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt;<br />
-class Stacky::HashMap&lt; Key, Value, Capacity &gt;</div>
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00071">71</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
-</div><hr/>The documentation for this class was generated from the following file:<ul>
+class Stacky::HashMap&lt; Key, Value, Capacity &gt;</div><p>Fixed-bucket hash map implementation. </p>
+<p>Implements a hash map using a compile-time fixed number of buckets and separate chaining for collision resolution.</p>
+<p>Each bucket contains a linked list of key-value pairs. Entries are allocated and released through an external stack allocator.</p>
+<p>The implementation does not perform dynamic resizing, rehashing, or dynamic memory allocation.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Key</td><td>Type of keys stored in the hash map. </td></tr>
+    <tr><td class="paramname">Value</td><td>Type of values associated with keys. </td></tr>
+    <tr><td class="paramname">Capacity</td><td>Number of buckets allocated at compile time.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>Capacity represents the number of buckets, not the maximum number of entries.</dd>
+<dd>
+The total number of entries and the number of entries in an individual bucket must remain within the representable limits of uint16_t.</dd>
+<dd>
+The allocator supplied during construction is not owned by the hash map and must outlive it. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00452">452</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+</div><h2 class="groupheader">Member Typedef Documentation</h2>
+<a id="a10496ef808e873cd25dccf14e56c1404" name="a10496ef808e873cd25dccf14e56c1404"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10496ef808e873cd25dccf14e56c1404">&#9670;&#160;</a></span>BucketItem</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::BucketItem =  typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt;Key, Value&gt;::BucketItem</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Key-value pair stored in a bucket. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00457">457</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="a1f88bb4c59df4df4ed0db06979518067" name="a1f88bb4c59df4df4ed0db06979518067"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f88bb4c59df4df4ed0db06979518067">&#9670;&#160;</a></span>BucketList</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::BucketList =  typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt;Key, Value&gt;::BucketList</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Linked list used to store bucket entries. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00458">458</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="af5be38ad02fee56dbae535d9c3234a9e" name="af5be38ad02fee56dbae535d9c3234a9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5be38ad02fee56dbae535d9c3234a9e">&#9670;&#160;</a></span>BucketListItem</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::BucketListItem =  typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt;Key, Value&gt;::BucketListItem</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Node type used by bucket lists. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00459">459</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="a9acebaafe9c7a1cb7be17bd522257233" name="a9acebaafe9c7a1cb7be17bd522257233"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9acebaafe9c7a1cb7be17bd522257233">&#9670;&#160;</a></span>Iterator</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::Iterator =  typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt;Key, Value&gt;::Iterator</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Iterator for traversing hash map entries. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00460">460</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="a32f0ff4cbcccfdf0e0a0ae1e19241a85" name="a32f0ff4cbcccfdf0e0a0ae1e19241a85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32f0ff4cbcccfdf0e0a0ae1e19241a85">&#9670;&#160;</a></span>KeyType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::KeyType =  typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt;Key, Value&gt;::KeyType</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Key type stored in the hash map. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00461">461</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="ac60775d1922f66fc7ae632666bce2a2f" name="ac60775d1922f66fc7ae632666bce2a2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac60775d1922f66fc7ae632666bce2a2f">&#9670;&#160;</a></span>ValueType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::ValueType =  typename <a class="el" href="structStacky_1_1HashMapTraits.html">HashMapTraits</a>&lt;Key, Value&gt;::ValueType</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Value type associated with keys. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00462">462</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="ab2bafe4d28d603ede26b79a50f18b128" name="ab2bafe4d28d603ede26b79a50f18b128"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2bafe4d28d603ede26b79a50f18b128">&#9670;&#160;</a></span>HashMap() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::HashMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structStacky_1_1IStackAlloc.html">IStackAlloc</a>&lt; <a class="el" href="classStacky_1_1HashMap.html#af5be38ad02fee56dbae535d9c3234a9e">BucketListItem</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>alloc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs an empty hash map. </p>
+<p>Associates every bucket with the supplied allocator.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">alloc</td><td>External allocator used for allocating and releasing bucket list nodes.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>The allocator is not owned by the hash map and must outlive the hash map.</dd></dl>
+<p>@complexity O(Capacity). </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00477">477</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  477</span>                                                             {</div>
+<div class="line"><span class="lineno">  478</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> index = 0; index &lt; Capacity; ++index) {</div>
+<div class="line"><span class="lineno">  479</span>                <a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>[index].m_alloc = &amp;alloc;</div>
+<div class="line"><span class="lineno">  480</span>            }</div>
+<div class="line"><span class="lineno">  481</span>        }</div>
+<div class="ttc" id="aStdInt_8h_html_a64be82add362de7c99ce6671d7f4f0a6"><div class="ttname"><a href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a></div><div class="ttdeci">unsigned short uint16_t</div><div class="ttdef"><b>Definition:</b> <a href="StdInt_8h_source.html#l00028">StdInt.h:28</a></div></div>
+<div class="ttc" id="aclassStacky_1_1HashMap_html_a9bb8831c4a3b24c36c55f0301ff136f8"><div class="ttname"><a href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">Stacky::HashMap::m_buckets</a></div><div class="ttdeci">BucketList m_buckets[Capacity]</div><div class="ttdoc">Fixed array of hash map buckets.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00743">HashMap.h:743</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00743">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_buckets</a>.</p>
+
+</div>
+</div>
+<a id="a6235a69c6d6ba0b2eb6bfebdea187008" name="a6235a69c6d6ba0b2eb6bfebdea187008"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6235a69c6d6ba0b2eb6bfebdea187008">&#9670;&#160;</a></span>HashMap() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::HashMap </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classStacky_1_1HashMap.html">HashMap</a>&lt; Key, Value, Capacity &gt; &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copy construction is disabled. </p>
+<p>Bucket lists reference an external allocator and manage allocated nodes. Copying the hash map is not supported. </p>
+
+</div>
+</div>
+<a id="a3ff6155c650fd4606ba674cc364ab846" name="a3ff6155c650fd4606ba674cc364ab846"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ff6155c650fd4606ba674cc364ab846">&#9670;&#160;</a></span>HashMap() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::HashMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classStacky_1_1HashMap.html">HashMap</a>&lt; Key, Value, Capacity &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move construction is disabled. </p>
+<p>Bucket lists retain pointers to the externally supplied allocator and are not movable. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a0e0429e41bf5ee07dadebd6a5049ba5a" name="a0e0429e41bf5ee07dadebd6a5049ba5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e0429e41bf5ee07dadebd6a5049ba5a">&#9670;&#160;</a></span>Clear()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::Clear </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes all entries from the hash map. </p>
+<p>Clears every bucket and releases all allocated nodes through the configured allocator.</p>
+<p>Resets the number of stored entries to zero.</p>
+<dl class="section note"><dt>Note</dt><dd>All iterators referencing existing entries become invalid.</dd></dl>
+<p>@complexity O(Capacity + n), where n is the number of stored entries. </p>
+
+<p>Implements <a class="el" href="structStacky_1_1IHashMap.html#a20d0f7ec59d7803cb8533e12b5148b48">Stacky::IHashMap&lt; Key, Value &gt;</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00680">680</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  680</span>                              {</div>
+<div class="line"><span class="lineno">  681</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> index = 0; index &lt; Capacity; ++index) {</div>
+<div class="line"><span class="lineno">  682</span>                <a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>[index].Clear();</div>
+<div class="line"><span class="lineno">  683</span>            }</div>
+<div class="line"><span class="lineno">  684</span> </div>
+<div class="line"><span class="lineno">  685</span>            <a class="code hl_variable" href="classStacky_1_1HashMap.html#a0d393410451c62cacfd4e86bd33431aa">m_size</a> = 0;</div>
+<div class="line"><span class="lineno">  686</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1HashMap_html_a0d393410451c62cacfd4e86bd33431aa"><div class="ttname"><a href="classStacky_1_1HashMap.html#a0d393410451c62cacfd4e86bd33431aa">Stacky::HashMap::m_size</a></div><div class="ttdeci">uint16_t m_size</div><div class="ttdoc">Number of stored key-value pairs.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00744">HashMap.h:744</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00743">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_buckets</a>, and <a class="el" href="HashMap_8h_source.html#l00744">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_size</a>.</p>
+
+</div>
+</div>
+<a id="a7f3d9cbe905ddb4919828037e0316cb0" name="a7f3d9cbe905ddb4919828037e0316cb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f3d9cbe905ddb4919828037e0316cb0">&#9670;&#160;</a></span>Emplace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::Emplace </td>
+          <td>(</td>
+          <td class="paramtype">const Key &amp;&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Value &amp;&#160;</td>
+          <td class="paramname"><em>value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Inserts a new key-value pair. </p>
+<p>Calculates the corresponding bucket index and checks whether the key already exists.</p>
+<p>If the key is not present, a new entry is appended to the corresponding bucket.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Key identifying the new entry. </td></tr>
+    <tr><td class="paramname">value</td><td>Value associated with the key.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>If the key already exists, its associated value remains unchanged.</dd>
+<dd>
+If allocation fails, the entry is not inserted and the map size remains unchanged.</dd>
+<dd>
+This operation does not provide an insertion status.</dd></dl>
+<p>@complexity O(k), where k is the number of entries in the selected bucket. </p>
+
+<p>Implements <a class="el" href="structStacky_1_1IHashMap.html#a209b9ddf92e26cccc040a4d6aea91cfb">Stacky::IHashMap&lt; Key, Value &gt;</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00564">564</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  564</span>                                                                  {</div>
+<div class="line"><span class="lineno">  565</span>            <span class="keyword">auto</span>&amp; bucket = <a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>[<a class="code hl_function" href="classStacky_1_1HashMap.html#a1ceebe016c31e7de61526c605340852a">FindBucket</a>(key)];</div>
+<div class="line"><span class="lineno">  566</span> </div>
+<div class="line"><span class="lineno">  567</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="classStacky_1_1HashMap.html#ae753a1542fba2383c0c60a78b8ebede6">FindBucketItem</a>(bucket, key)) {</div>
+<div class="line"><span class="lineno">  568</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  569</span>            }</div>
+<div class="line"><span class="lineno">  570</span> </div>
+<div class="line"><span class="lineno">  571</span>            <span class="keyword">auto</span> inserted = bucket.Append(<a class="code hl_typedef" href="classStacky_1_1HashMap.html#a10496ef808e873cd25dccf14e56c1404">BucketItem</a>{ key, value });</div>
+<div class="line"><span class="lineno">  572</span> </div>
+<div class="line"><span class="lineno">  573</span>            <span class="keywordflow">if</span> (inserted) {</div>
+<div class="line"><span class="lineno">  574</span>                <a class="code hl_variable" href="classStacky_1_1HashMap.html#a0d393410451c62cacfd4e86bd33431aa">m_size</a>++;</div>
+<div class="line"><span class="lineno">  575</span>            }</div>
+<div class="line"><span class="lineno">  576</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1HashMap_html_a10496ef808e873cd25dccf14e56c1404"><div class="ttname"><a href="classStacky_1_1HashMap.html#a10496ef808e873cd25dccf14e56c1404">Stacky::HashMap::BucketItem</a></div><div class="ttdeci">typename HashMapTraits&lt; Key, Value &gt;::BucketItem BucketItem</div><div class="ttdoc">Key-value pair stored in a bucket.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00457">HashMap.h:457</a></div></div>
+<div class="ttc" id="aclassStacky_1_1HashMap_html_a1ceebe016c31e7de61526c605340852a"><div class="ttname"><a href="classStacky_1_1HashMap.html#a1ceebe016c31e7de61526c605340852a">Stacky::HashMap::FindBucket</a></div><div class="ttdeci">uint16_t FindBucket(const Key &amp;key)</div><div class="ttdoc">Calculates the bucket index for the specified key.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00705">HashMap.h:705</a></div></div>
+<div class="ttc" id="aclassStacky_1_1HashMap_html_ae753a1542fba2383c0c60a78b8ebede6"><div class="ttname"><a href="classStacky_1_1HashMap.html#ae753a1542fba2383c0c60a78b8ebede6">Stacky::HashMap::FindBucketItem</a></div><div class="ttdeci">BucketList::Iterator FindBucketItem(BucketList &amp;bucket, const Key &amp;key)</div><div class="ttdoc">Searches a bucket for an entry with the specified key.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00725">HashMap.h:725</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00705">Stacky::HashMap&lt; Key, Value, Capacity &gt;::FindBucket()</a>, <a class="el" href="HashMap_8h_source.html#l00725">Stacky::HashMap&lt; Key, Value, Capacity &gt;::FindBucketItem()</a>, <a class="el" href="HashMap_8h_source.html#l00743">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_buckets</a>, and <a class="el" href="HashMap_8h_source.html#l00744">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_size</a>.</p>
+
+</div>
+</div>
+<a id="a0e7ab5968d24ee4d0ba410601540dc25" name="a0e7ab5968d24ee4d0ba410601540dc25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e7ab5968d24ee4d0ba410601540dc25">&#9670;&#160;</a></span>Entries()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Iterator</a> <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::Entries </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets an iterator to the first hash map entry. </p>
+<p>Searches the bucket array in ascending index order and returns the first entry found.</p>
+<dl class="section return"><dt>Returns</dt><dd>Iterator referencing the first entry, or an invalid iterator if the hash map is empty.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Subsequent entries can be accessed using Iterator::Next().</dd></dl>
+<p>@complexity O(Capacity). </p>
+
+<p>Implements <a class="el" href="structStacky_1_1IHashMap.html#adf7710d838cbe5251c0e036df5430815">Stacky::IHashMap&lt; Key, Value &gt;</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00644">644</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  644</span>                                    {</div>
+<div class="line"><span class="lineno">  645</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> index = 0; index &lt; Capacity; ++index) {</div>
+<div class="line"><span class="lineno">  646</span>                <span class="keyword">auto</span> head = <a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>[index].Head();</div>
+<div class="line"><span class="lineno">  647</span> </div>
+<div class="line"><span class="lineno">  648</span>                <span class="keywordflow">if</span> (head) {</div>
+<div class="line"><span class="lineno">  649</span>                    <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Iterator</a>(<a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>, Capacity, index, head);</div>
+<div class="line"><span class="lineno">  650</span>                }</div>
+<div class="line"><span class="lineno">  651</span>            }</div>
+<div class="line"><span class="lineno">  652</span> </div>
+<div class="line"><span class="lineno">  653</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Iterator</a>{};</div>
+<div class="line"><span class="lineno">  654</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1HashMap_html_a9acebaafe9c7a1cb7be17bd522257233"><div class="ttname"><a href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Stacky::HashMap::Iterator</a></div><div class="ttdeci">typename HashMapTraits&lt; Key, Value &gt;::Iterator Iterator</div><div class="ttdoc">Iterator for traversing hash map entries.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00460">HashMap.h:460</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00743">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_buckets</a>.</p>
+
+</div>
+</div>
+<a id="a1eff38eefca1e7ea56ec8877f2ed42b4" name="a1eff38eefca1e7ea56ec8877f2ed42b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eff38eefca1e7ea56ec8877f2ed42b4">&#9670;&#160;</a></span>Erase()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::Erase </td>
+          <td>(</td>
+          <td class="paramtype">const Key &amp;&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes the entry associated with the specified key. </p>
+<p>Searches for the specified key and removes the matching entry if it exists.</p>
+<p>Releases the associated node through the configured allocator and decrements the map size.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Key identifying the entry to remove.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>If the key does not exist, no changes are made.</dd>
+<dd>
+Iterators referencing the removed entry become invalid.</dd></dl>
+<p>@complexity O(k), where k is the number of entries in the selected bucket. </p>
+
+<p>Implements <a class="el" href="structStacky_1_1IHashMap.html#a1704a6927f98b30f14ac869f7b409198">Stacky::IHashMap&lt; Key, Value &gt;</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00621">621</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  621</span>                                            {</div>
+<div class="line"><span class="lineno">  622</span>            <span class="keyword">auto</span>&amp; bucket = <a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>[<a class="code hl_function" href="classStacky_1_1HashMap.html#a1ceebe016c31e7de61526c605340852a">FindBucket</a>(key)];</div>
+<div class="line"><span class="lineno">  623</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1HashMap.html#ae753a1542fba2383c0c60a78b8ebede6">FindBucketItem</a>(bucket, key);</div>
+<div class="line"><span class="lineno">  624</span> </div>
+<div class="line"><span class="lineno">  625</span>            <span class="keywordflow">if</span> (it) {</div>
+<div class="line"><span class="lineno">  626</span>                bucket.DeleteAndNext(it);</div>
+<div class="line"><span class="lineno">  627</span>                <a class="code hl_variable" href="classStacky_1_1HashMap.html#a0d393410451c62cacfd4e86bd33431aa">m_size</a>--;</div>
+<div class="line"><span class="lineno">  628</span>            }</div>
+<div class="line"><span class="lineno">  629</span>        }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00705">Stacky::HashMap&lt; Key, Value, Capacity &gt;::FindBucket()</a>, <a class="el" href="HashMap_8h_source.html#l00725">Stacky::HashMap&lt; Key, Value, Capacity &gt;::FindBucketItem()</a>, <a class="el" href="HashMap_8h_source.html#l00743">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_buckets</a>, and <a class="el" href="HashMap_8h_source.html#l00744">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_size</a>.</p>
+
+</div>
+</div>
+<a id="ae712f086172b819307023ceda60e61f9" name="ae712f086172b819307023ceda60e61f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae712f086172b819307023ceda60e61f9">&#9670;&#160;</a></span>Find()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Iterator</a> <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::Find </td>
+          <td>(</td>
+          <td class="paramtype">const Key &amp;&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Searches for an entry with the specified key. </p>
+<p>Calculates the corresponding bucket index and searches its linked list for a matching key.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Key to search for.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Iterator referencing the matching entry, or an invalid iterator if the key does not exist.</dd></dl>
+<p>@complexity O(k), where k is the number of entries in the selected bucket. </p>
+
+<p>Implements <a class="el" href="structStacky_1_1IHashMap.html#aba032397efd54383b7486b07e9c05489">Stacky::IHashMap&lt; Key, Value &gt;</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00533">533</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  533</span>                                               {</div>
+<div class="line"><span class="lineno">  534</span>            <span class="keyword">auto</span> index = <a class="code hl_function" href="classStacky_1_1HashMap.html#a1ceebe016c31e7de61526c605340852a">FindBucket</a>(key);</div>
+<div class="line"><span class="lineno">  535</span>            <span class="keyword">auto</span>&amp; bucket = <a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>[index];</div>
+<div class="line"><span class="lineno">  536</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1HashMap.html#ae753a1542fba2383c0c60a78b8ebede6">FindBucketItem</a>(bucket, key);</div>
+<div class="line"><span class="lineno">  537</span> </div>
+<div class="line"><span class="lineno">  538</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1HashMap.html#a9acebaafe9c7a1cb7be17bd522257233">Iterator</a>(<a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>, Capacity, index, it);</div>
+<div class="line"><span class="lineno">  539</span>        }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00705">Stacky::HashMap&lt; Key, Value, Capacity &gt;::FindBucket()</a>, <a class="el" href="HashMap_8h_source.html#l00725">Stacky::HashMap&lt; Key, Value, Capacity &gt;::FindBucketItem()</a>, and <a class="el" href="HashMap_8h_source.html#l00743">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_buckets</a>.</p>
+
+</div>
+</div>
+<a id="a1ceebe016c31e7de61526c605340852a" name="a1ceebe016c31e7de61526c605340852a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ceebe016c31e7de61526c605340852a">&#9670;&#160;</a></span>FindBucket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::FindBucket </td>
+          <td>(</td>
+          <td class="paramtype">const Key &amp;&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calculates the bucket index for the specified key. </p>
+<p>Applies the configured <a class="el" href="structStacky_1_1Hash.html" title="Calculates the hash of a value.">Hash</a> implementation and maps the resulting hash value to the available bucket range.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Key used to calculate the bucket index.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Bucket index in the range [0, Capacity).</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Keys considered equal must produce the same hash value to ensure correct lookup and collision handling.</dd></dl>
+<p>@complexity Depends on the <a class="el" href="structStacky_1_1Hash.html" title="Calculates the hash of a value.">Hash</a> implementation. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00705">705</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  705</span>                                                   {</div>
+<div class="line"><span class="lineno">  706</span>            <span class="keywordflow">return</span> Hash&lt;Key&gt;{}(key) % Capacity;</div>
+<div class="line"><span class="lineno">  707</span>        }</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00564">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Emplace()</a>, <a class="el" href="HashMap_8h_source.html#l00621">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Erase()</a>, <a class="el" href="HashMap_8h_source.html#l00533">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Find()</a>, and <a class="el" href="HashMap_8h_source.html#l00596">Stacky::HashMap&lt; Key, Value, Capacity &gt;::operator[]()</a>.</p>
+
+</div>
+</div>
+<a id="ae753a1542fba2383c0c60a78b8ebede6" name="ae753a1542fba2383c0c60a78b8ebede6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae753a1542fba2383c0c60a78b8ebede6">&#9670;&#160;</a></span>FindBucketItem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">BucketList::Iterator <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::FindBucketItem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classStacky_1_1HashMap.html#a1f88bb4c59df4df4ed0db06979518067">BucketList</a> &amp;&#160;</td>
+          <td class="paramname"><em>bucket</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Key &amp;&#160;</td>
+          <td class="paramname"><em>key</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Searches a bucket for an entry with the specified key. </p>
+<p>Iterates through the bucket linked list and compares each stored key with the requested key.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">bucket</td><td>Bucket to search. </td></tr>
+    <tr><td class="paramname">key</td><td>Key to locate.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Iterator referencing the matching entry, or an invalid iterator if no matching entry exists.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Key comparison uses operator!=.</dd></dl>
+<p>@complexity O(k), where k is the number of entries in the bucket. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00725">725</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  728</span>          {</div>
+<div class="line"><span class="lineno">  729</span>            <span class="keyword">auto</span> it = bucket.Head();</div>
+<div class="line"><span class="lineno">  730</span> </div>
+<div class="line"><span class="lineno">  731</span>            <span class="keywordflow">for</span> (; it; it = it.Next()) {</div>
+<div class="line"><span class="lineno">  732</span>                <span class="keywordflow">if</span> (key != (*it).key) {</div>
+<div class="line"><span class="lineno">  733</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  734</span>                }</div>
+<div class="line"><span class="lineno">  735</span> </div>
+<div class="line"><span class="lineno">  736</span>                <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  737</span>            }</div>
+<div class="line"><span class="lineno">  738</span> </div>
+<div class="line"><span class="lineno">  739</span>            <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  740</span>        }</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00564">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Emplace()</a>, <a class="el" href="HashMap_8h_source.html#l00621">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Erase()</a>, <a class="el" href="HashMap_8h_source.html#l00533">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Find()</a>, and <a class="el" href="HashMap_8h_source.html#l00596">Stacky::HashMap&lt; Key, Value, Capacity &gt;::operator[]()</a>.</p>
+
+</div>
+</div>
+<a id="aa240d885e7d9d50cdceda989f3326f93" name="aa240d885e7d9d50cdceda989f3326f93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa240d885e7d9d50cdceda989f3326f93">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMap.html">HashMap</a> &amp; <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classStacky_1_1HashMap.html">HashMap</a>&lt; Key, Value, Capacity &gt; &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copy assignment is disabled. </p>
+<p>Copy assignment is not supported because the hash map manages bucket nodes allocated through an external allocator.</p>
+<dl class="section return"><dt>Returns</dt><dd>Reference to this hash map. </dd></dl>
+
+</div>
+</div>
+<a id="ac26cdc6bc38e4ea5ed101ad949bf07be" name="ac26cdc6bc38e4ea5ed101ad949bf07be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac26cdc6bc38e4ea5ed101ad949bf07be">&#9670;&#160;</a></span>operator=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMap.html">HashMap</a> &amp; <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classStacky_1_1HashMap.html">HashMap</a>&lt; Key, Value, Capacity &gt; &amp;&amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move assignment is disabled. </p>
+<p>Move assignment is not supported because the hash map manages bucket nodes allocated through an external allocator.</p>
+<dl class="section return"><dt>Returns</dt><dd>Reference to this hash map. </dd></dl>
+
+</div>
+</div>
+<a id="a45808b2f0fa3cdcbdbd710b9a40b860b" name="a45808b2f0fa3cdcbdbd710b9a40b860b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45808b2f0fa3cdcbdbd710b9a40b860b">&#9670;&#160;</a></span>operator[]()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Value &amp; <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::operator[] </td>
+          <td>(</td>
+          <td class="paramtype">const Key &amp;&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Accesses the value associated with an existing key. </p>
+<p>Searches for the specified key and returns a mutable reference to its associated value.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">key</td><td>Key identifying the existing entry.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Reference to the associated value.</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>The specified key must already exist in the hash map.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>This operation does not insert new entries. Accessing a nonexistent key results in undefined behavior.</dd></dl>
+<p>@complexity O(k), where k is the number of entries in the selected bucket. </p>
+
+<p>Implements <a class="el" href="structStacky_1_1IHashMap.html#ada1ac91c4048fa68649489970d96408a">Stacky::IHashMap&lt; Key, Value &gt;</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00596">596</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  596</span>                                                   {</div>
+<div class="line"><span class="lineno">  597</span>            <span class="keyword">auto</span>&amp; bucket = <a class="code hl_variable" href="classStacky_1_1HashMap.html#a9bb8831c4a3b24c36c55f0301ff136f8">m_buckets</a>[<a class="code hl_function" href="classStacky_1_1HashMap.html#a1ceebe016c31e7de61526c605340852a">FindBucket</a>(key)];</div>
+<div class="line"><span class="lineno">  598</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1HashMap.html#ae753a1542fba2383c0c60a78b8ebede6">FindBucketItem</a>(bucket, key);</div>
+<div class="line"><span class="lineno">  599</span> </div>
+<div class="line"><span class="lineno">  600</span>            <span class="keywordflow">return</span> (*it).value;</div>
+<div class="line"><span class="lineno">  601</span>        }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00705">Stacky::HashMap&lt; Key, Value, Capacity &gt;::FindBucket()</a>, <a class="el" href="HashMap_8h_source.html#l00725">Stacky::HashMap&lt; Key, Value, Capacity &gt;::FindBucketItem()</a>, and <a class="el" href="HashMap_8h_source.html#l00743">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_buckets</a>.</p>
+
+</div>
+</div>
+<a id="afb8c2106346a6821a2456b52120c75e7" name="afb8c2106346a6821a2456b52120c75e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb8c2106346a6821a2456b52120c75e7">&#9670;&#160;</a></span>Size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::Size </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Gets the number of stored entries. </p>
+<dl class="section return"><dt>Returns</dt><dd>Number of key-value pairs currently stored.</dd></dl>
+<p>@complexity O(1). </p>
+
+<p>Implements <a class="el" href="structStacky_1_1IHashMap.html#af32c1998cd4dfec098cd13b64b1c4d36">Stacky::IHashMap&lt; Key, Value &gt;</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00663">663</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  663</span>                                 {</div>
+<div class="line"><span class="lineno">  664</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classStacky_1_1HashMap.html#a0d393410451c62cacfd4e86bd33431aa">m_size</a>;</div>
+<div class="line"><span class="lineno">  665</span>        }</div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00744">Stacky::HashMap&lt; Key, Value, Capacity &gt;::m_size</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Friends And Related Function Documentation</h2>
+<a id="a48453f9d7c28502e63fd76328e8e190c" name="a48453f9d7c28502e63fd76328e8e190c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48453f9d7c28502e63fd76328e8e190c">&#9670;&#160;</a></span>::HashMap_Fixtures</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class ::HashMap_Fixtures</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00453">453</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a9bb8831c4a3b24c36c55f0301ff136f8" name="a9bb8831c4a3b24c36c55f0301ff136f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bb8831c4a3b24c36c55f0301ff136f8">&#9670;&#160;</a></span>m_buckets</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMap.html#a1f88bb4c59df4df4ed0db06979518067">BucketList</a> <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::m_buckets[Capacity] {}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fixed array of hash map buckets. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00743">743</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00680">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Clear()</a>, <a class="el" href="HashMap_8h_source.html#l00564">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Emplace()</a>, <a class="el" href="HashMap_8h_source.html#l00644">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Entries()</a>, <a class="el" href="HashMap_8h_source.html#l00621">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Erase()</a>, <a class="el" href="HashMap_8h_source.html#l00533">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Find()</a>, <a class="el" href="HashMap_8h_source.html#l00477">Stacky::HashMap&lt; Key, Value, Capacity &gt;::HashMap()</a>, and <a class="el" href="HashMap_8h_source.html#l00596">Stacky::HashMap&lt; Key, Value, Capacity &gt;::operator[]()</a>.</p>
+
+</div>
+</div>
+<a id="a0d393410451c62cacfd4e86bd33431aa" name="a0d393410451c62cacfd4e86bd33431aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d393410451c62cacfd4e86bd33431aa">&#9670;&#160;</a></span>m_size</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> <a class="el" href="classStacky_1_1HashMap.html">Stacky::HashMap</a>&lt; Key, Value, Capacity &gt;::m_size = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Number of stored key-value pairs. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00744">744</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00680">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Clear()</a>, <a class="el" href="HashMap_8h_source.html#l00564">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Emplace()</a>, <a class="el" href="HashMap_8h_source.html#l00621">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Erase()</a>, and <a class="el" href="HashMap_8h_source.html#l00663">Stacky::HashMap&lt; Key, Value, Capacity &gt;::Size()</a>.</p>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following file:<ul>
 <li>Stacky/<a class="el" href="HashMap_8h_source.html">HashMap.h</a></li>
 </ul>
 </div><!-- contents -->

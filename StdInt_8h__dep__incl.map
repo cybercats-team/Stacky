@@ -1,9 +1,9 @@
 <map id="Stacky/StdInt.h" name="Stacky/StdInt.h">
-<area shape="rect" id="node1" title=" " alt="" coords="113,5,232,33"/>
-<area shape="rect" id="node2" href="$Array_8h.html" title="Fixed&#45;capacity statically allocated array container." alt="" coords="61,157,175,184"/>
-<area shape="rect" id="node4" href="$ArrayView_8h.html" title="Fixed&#45;capacity circular array container." alt="" coords="23,81,170,109"/>
-<area shape="rect" id="node5" href="$Hash_8h.html" title="FNV&#45;1a 32&#45;bit hash implementation." alt="" coords="193,81,307,109"/>
-<area shape="rect" id="node6" href="$StackAlloc_8h.html" title="Abstract interface for fixed&#45;capacity static memory allocators." alt="" coords="330,81,479,109"/>
-<area shape="rect" id="node3" href="$HashMap_8h.html" title=" " alt="" coords="123,232,265,260"/>
-<area shape="rect" id="node7" href="$LinkedList_8h.html" title="Statically allocated doubly linked list implementation." alt="" coords="265,157,411,184"/>
+<area shape="rect" id="node1" title=" " alt="" coords="211,5,329,33"/>
+<area shape="rect" id="node2" href="$Array_8h.html" title="Fixed&#45;capacity statically allocated array container." alt="" coords="5,81,119,109"/>
+<area shape="rect" id="node3" href="$ArrayView_8h.html" title="Fixed&#45;capacity circular array container." alt="" coords="142,81,288,109"/>
+<area shape="rect" id="node4" href="$Hash_8h.html" title="FNV&#45;1a 32&#45;bit hash implementation." alt="" coords="259,157,372,184"/>
+<area shape="rect" id="node6" href="$StackAlloc_8h.html" title="Abstract interface for fixed&#45;capacity static memory allocators." alt="" coords="384,81,532,109"/>
+<area shape="rect" id="node5" href="$HashMap_8h.html" title="Statically bucketed hash map implementation." alt="" coords="321,232,462,260"/>
+<area shape="rect" id="node7" href="$LinkedList_8h.html" title="Statically allocated doubly linked list implementation." alt="" coords="396,157,541,184"/>
 </map>

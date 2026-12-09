@@ -1,12 +1,12 @@
 var indexSectionsWithContent =
 {
-  0: ":abcdfghiklmnopstuv~",
+  0: ":abcdefghiklmnopstuv~",
   1: "abdfghils",
   2: "s",
   3: "aghls",
-  4: "abcdfghilnopst~",
+  4: "abcdefghilnopst~",
   5: "kmnpsv",
-  6: "bdfilu",
+  6: "bdfikluv",
   7: ":bdh"
 };
 

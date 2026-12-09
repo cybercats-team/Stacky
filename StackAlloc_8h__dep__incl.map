@@ -1,5 +1,5 @@
 <map id="Stacky/StackAlloc.h" name="Stacky/StackAlloc.h">
 <area shape="rect" id="node1" title="Abstract interface for fixed&#45;capacity static memory allocators." alt="" coords="5,5,154,33"/>
 <area shape="rect" id="node2" href="$LinkedList_8h.html" title="Statically allocated doubly linked list implementation." alt="" coords="7,81,152,109"/>
-<area shape="rect" id="node3" href="$HashMap_8h.html" title=" " alt="" coords="9,157,150,184"/>
+<area shape="rect" id="node3" href="$HashMap_8h.html" title="Statically bucketed hash map implementation." alt="" coords="9,157,150,184"/>
 </map>

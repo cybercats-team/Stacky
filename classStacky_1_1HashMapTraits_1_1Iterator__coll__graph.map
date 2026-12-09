@@ -1,6 +1,7 @@
 <map id="Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator" name="Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator">
-<area shape="rect" id="node1" title=" " alt="" coords="78,1223,271,1359"/>
-<area shape="rect" id="node2" href="$structStacky_1_1IArray.html" title=" " alt="" coords="5,513,234,1158"/>
-<area shape="rect" id="node3" href="$classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="258,513,493,1158"/>
-<area shape="rect" id="node4" href="$structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="255,5,496,464"/>
+<area shape="rect" id="node1" title="Iterator for traversing hash map entries." alt="" coords="27,1628,266,1899"/>
+<area shape="rect" id="node2" href="$classStacky_1_1HashMapTraits_1_1BucketList.html" title="Linked list used to store elements within a bucket." alt="" coords="259,1223,453,1563"/>
+<area shape="rect" id="node3" href="$classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="8,513,243,1158"/>
+<area shape="rect" id="node4" href="$structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="5,5,246,464"/>
+<area shape="rect" id="node5" href="$structStacky_1_1IStackAlloc.html" title=" " alt="" coords="267,734,496,937"/>
 </map>

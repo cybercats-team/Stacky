@@ -75,10 +75,15 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
-<a href="#nested-classes">Classes</a>  </div>
+<a href="#nested-classes">Classes</a> &#124;
+<a href="#pub-types">Public Types</a> &#124;
+<a href="structStacky_1_1HashMapTraits-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Stacky::HashMapTraits&lt; Key, Value &gt; Struct Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Provides type definitions associated with a hash map.  
+ <a href="structStacky_1_1HashMapTraits.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="HashMap_8h_source.html">HashMap.h</a>&gt;</code></p>
 <div class="dynheader">
@@ -86,24 +91,110 @@ Collaboration diagram for Stacky::HashMapTraits&lt; Key, Value &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="structStacky_1_1HashMapTraits__coll__graph.png" border="0" usemap="#aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_coll__map" alt="Collaboration graph"/></div>
 <map name="aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_coll__map" id="aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_coll__map">
-<area shape="rect" title=" " alt="" coords="5,5,173,107"/>
+<area shape="rect" title="Provides type definitions associated with a hash map." alt="" coords="5,5,173,107"/>
 </map>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a key-value pair stored in a bucket.  <a href="structStacky_1_1HashMapTraits_1_1BucketItem.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Linked list used to store elements within a bucket.  <a href="classStacky_1_1HashMapTraits_1_1BucketList.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html">Iterator</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> for traversing hash map entries.  <a href="classStacky_1_1HashMapTraits_1_1Iterator.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a4569cfd0332933dcc214a33b58288ee1"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1HashMapTraits.html#a4569cfd0332933dcc214a33b58288ee1">KeyType</a> = Key</td></tr>
+<tr class="memdesc:a4569cfd0332933dcc214a33b58288ee1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type of keys stored in the hash map.  <br /></td></tr>
+<tr class="separator:a4569cfd0332933dcc214a33b58288ee1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a18fc0507bbf7480ab588dbab53dcd5ae"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1HashMapTraits.html#a18fc0507bbf7480ab588dbab53dcd5ae">ValueType</a> = Value</td></tr>
+<tr class="memdesc:a18fc0507bbf7480ab588dbab53dcd5ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type of values associated with keys.  <br /></td></tr>
+<tr class="separator:a18fc0507bbf7480ab588dbab53dcd5ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35c483f719e1f4f89f9b5bed60a20904"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1HashMapTraits.html#a35c483f719e1f4f89f9b5bed60a20904">BucketListItem</a> = typename <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">BucketList::ListItem</a></td></tr>
+<tr class="memdesc:a35c483f719e1f4f89f9b5bed60a20904"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type of nodes used by bucket lists.  <br /></td></tr>
+<tr class="separator:a35c483f719e1f4f89f9b5bed60a20904"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;class Key, class Value&gt;<br />
-struct Stacky::HashMapTraits&lt; Key, Value &gt;</div>
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00010">10</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
-</div><hr/>The documentation for this struct was generated from the following file:<ul>
+struct Stacky::HashMapTraits&lt; Key, Value &gt;</div><p>Provides type definitions associated with a hash map. </p>
+<p>Defines the element, bucket list, and iterator types used by <a class="el" href="classStacky_1_1HashMap.html" title="Fixed-bucket hash map implementation.">HashMap</a> and its interface.</p>
+<dl class="tparams"><dt>Template Parameters</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Key</td><td>Type of keys stored in the hash map. </td></tr>
+    <tr><td class="paramname">Value</td><td>Type of values associated with keys. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00041">41</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+</div><h2 class="groupheader">Member Typedef Documentation</h2>
+<a id="a35c483f719e1f4f89f9b5bed60a20904" name="a35c483f719e1f4f89f9b5bed60a20904"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35c483f719e1f4f89f9b5bed60a20904">&#9670;&#160;</a></span>BucketListItem</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketListItem =  typename <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">BucketList::ListItem</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Type of nodes used by bucket lists. </p>
+<p>Represents the linked list node containing a <a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html" title="Represents a key-value pair stored in a bucket.">BucketItem</a>. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00166">166</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="a4569cfd0332933dcc214a33b58288ee1" name="a4569cfd0332933dcc214a33b58288ee1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4569cfd0332933dcc214a33b58288ee1">&#9670;&#160;</a></span>KeyType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::KeyType =  Key</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Type of keys stored in the hash map. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00042">42</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="a18fc0507bbf7480ab588dbab53dcd5ae" name="a18fc0507bbf7480ab588dbab53dcd5ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18fc0507bbf7480ab588dbab53dcd5ae">&#9670;&#160;</a></span>ValueType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::ValueType =  Value</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Type of values associated with keys. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00043">43</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<hr/>The documentation for this struct was generated from the following file:<ul>
 <li>Stacky/<a class="el" href="HashMap_8h_source.html">HashMap.h</a></li>
 </ul>
 </div><!-- contents -->

@@ -93,16 +93,18 @@ Collaboration diagram for Stacky::LinkedListTraits&lt; Item &gt;::Iterator:</div
 <div class="dyncontent">
 <div class="center"><img src="classStacky_1_1LinkedListTraits_1_1Iterator__coll__graph.png" border="0" usemap="#aStacky_1_1LinkedListTraits_3_01Item_01_4_1_1Iterator_coll__map" alt="Collaboration graph"/></div>
 <map name="aStacky_1_1LinkedListTraits_3_01Item_01_4_1_1Iterator_coll__map" id="aStacky_1_1LinkedListTraits_3_01Item_01_4_1_1Iterator_coll__map">
-<area shape="rect" title="Iterator for traversing the linked list." alt="" coords="5,172,177,358"/>
-<area shape="rect" href="structStacky_1_1LinkedListTraits_1_1ListItem.html" title="Represents a node in the linked list." alt="" coords="5,5,177,107"/>
+<area shape="rect" title="Iterator for traversing the linked list." alt="" coords="5,172,178,375"/>
+<area shape="rect" href="structStacky_1_1LinkedListTraits_1_1ListItem.html" title="Represents a node in the linked list." alt="" coords="6,5,177,107"/>
 </map>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a4e0288fbf2f696dae31ca404eb09de70"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a4e0288fbf2f696dae31ca404eb09de70">operator bool</a> ()</td></tr>
-<tr class="memdesc:a4e0288fbf2f696dae31ca404eb09de70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the iterator references a valid node.  <br /></td></tr>
-<tr class="separator:a4e0288fbf2f696dae31ca404eb09de70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9baf12f547defca032ac4e586ca8abc6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a9baf12f547defca032ac4e586ca8abc6">Iterator</a> ()=default</td></tr>
+<tr class="separator:a9baf12f547defca032ac4e586ca8abc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac154770a649de482401274e01fdaf74f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac154770a649de482401274e01fdaf74f">operator bool</a> () const</td></tr>
+<tr class="memdesc:ac154770a649de482401274e01fdaf74f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the iterator references a valid node.  <br /></td></tr>
+<tr class="separator:ac154770a649de482401274e01fdaf74f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa22f203e13ab1fe897e7233c64a1e83e"><td class="memItemLeft" align="right" valign="top">Item &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#aa22f203e13ab1fe897e7233c64a1e83e">operator*</a> ()</td></tr>
 <tr class="memdesc:aa22f203e13ab1fe897e7233c64a1e83e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accesses the value referenced by the iterator.  <br /></td></tr>
 <tr class="separator:aa22f203e13ab1fe897e7233c64a1e83e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -115,9 +117,9 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
-<tr class="memitem:a4ae630c232bd889bf468ca752bf72810"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a4ae630c232bd889bf468ca752bf72810">Iterator</a> (<a class="el" href="structStacky_1_1LinkedListTraits_1_1ListItem.html">ListItem</a> *item=nullptr)</td></tr>
-<tr class="memdesc:a4ae630c232bd889bf468ca752bf72810"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an iterator for the specified node.  <br /></td></tr>
-<tr class="separator:a4ae630c232bd889bf468ca752bf72810"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bdd098ea7eaff3f0951ef61a96a8ddd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a3bdd098ea7eaff3f0951ef61a96a8ddd">Iterator</a> (<a class="el" href="structStacky_1_1LinkedListTraits_1_1ListItem.html">ListItem</a> *item)</td></tr>
+<tr class="memdesc:a3bdd098ea7eaff3f0951ef61a96a8ddd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an iterator for the specified node.  <br /></td></tr>
+<tr class="separator:a3bdd098ea7eaff3f0951ef61a96a8ddd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -141,8 +143,37 @@ class Stacky::LinkedListTraits&lt; Item &gt;::Iterator</div><p><a class="el" hre
 
 <p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00067">67</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a4ae630c232bd889bf468ca752bf72810" name="a4ae630c232bd889bf468ca752bf72810"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4ae630c232bd889bf468ca752bf72810">&#9670;&#160;</a></span>Iterator()</h2>
+<a id="a9baf12f547defca032ac4e586ca8abc6" name="a9baf12f547defca032ac4e586ca8abc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9baf12f547defca032ac4e586ca8abc6">&#9670;&#160;</a></span>Iterator() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Item &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStacky_1_1LinkedListTraits.html">Stacky::LinkedListTraits</a>&lt; Item &gt;::Iterator::Iterator </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00102">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::Next()</a>, and <a class="el" href="LinkedList_8h_source.html#l00113">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::Prev()</a>.</p>
+
+</div>
+</div>
+<a id="a3bdd098ea7eaff3f0951ef61a96a8ddd" name="a3bdd098ea7eaff3f0951ef61a96a8ddd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bdd098ea7eaff3f0951ef61a96a8ddd">&#9670;&#160;</a></span>Iterator() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -156,7 +187,7 @@ template&lt;class Item &gt; </div>
           <td class="memname"><a class="el" href="structStacky_1_1LinkedListTraits.html">Stacky::LinkedListTraits</a>&lt; Item &gt;::Iterator::Iterator </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structStacky_1_1LinkedListTraits_1_1ListItem.html">ListItem</a> *&#160;</td>
-          <td class="paramname"><em>item</em> = <code>nullptr</code></td><td>)</td>
+          <td class="paramname"><em>item</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -175,9 +206,9 @@ template&lt;class Item &gt; </div>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00124">124</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  125</span>                : <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>(item) {}</div>
-<div class="ttc" id="aclassStacky_1_1LinkedListTraits_1_1Iterator_html_ac7b1942bf7c7eda4f939e0c2a1d08713"><div class="ttname"><a href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">Stacky::LinkedListTraits::Iterator::m_item</a></div><div class="ttdeci">ListItem * m_item</div><div class="ttdoc">Pointer to the referenced node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00127">LinkedList.h:127</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00125">125</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  126</span>                : <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>(item) {}</div>
+<div class="ttc" id="aclassStacky_1_1LinkedListTraits_1_1Iterator_html_ac7b1942bf7c7eda4f939e0c2a1d08713"><div class="ttname"><a href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">Stacky::LinkedListTraits::Iterator::m_item</a></div><div class="ttdeci">ListItem * m_item</div><div class="ttdoc">Pointer to the referenced node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00128">LinkedList.h:128</a></div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -210,19 +241,19 @@ template&lt;class Item &gt; </div>
 <p>Creates an iterator pointing to the next node. </p>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html" title="Iterator for traversing the linked list.">Iterator</a> pointing to the next node, or an invalid iterator if the current iterator is invalid or references the last node. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00101">101</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  101</span>                            {</div>
-<div class="line"><span class="lineno">  102</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a4ae630c232bd889bf468ca752bf72810">Iterator</a>(*<span class="keyword">this</span> ? <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>-&gt;<a class="code hl_variable" href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a1532fbd0016c743077c544fb8a023bc5">next</a> : <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  103</span>            }</div>
-<div class="ttc" id="aclassStacky_1_1LinkedListTraits_1_1Iterator_html_a4ae630c232bd889bf468ca752bf72810"><div class="ttname"><a href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a4ae630c232bd889bf468ca752bf72810">Stacky::LinkedListTraits::Iterator::Iterator</a></div><div class="ttdeci">Iterator(ListItem *item=nullptr)</div><div class="ttdoc">Constructs an iterator for the specified node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00124">LinkedList.h:124</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00102">102</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  102</span>                            {</div>
+<div class="line"><span class="lineno">  103</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a9baf12f547defca032ac4e586ca8abc6">Iterator</a>(*<span class="keyword">this</span> ? <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>-&gt;<a class="code hl_variable" href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a1532fbd0016c743077c544fb8a023bc5">next</a> : <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  104</span>            }</div>
+<div class="ttc" id="aclassStacky_1_1LinkedListTraits_1_1Iterator_html_a9baf12f547defca032ac4e586ca8abc6"><div class="ttname"><a href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a9baf12f547defca032ac4e586ca8abc6">Stacky::LinkedListTraits::Iterator::Iterator</a></div><div class="ttdeci">Iterator()=default</div></div>
 <div class="ttc" id="astructStacky_1_1LinkedListTraits_1_1ListItem_html_a1532fbd0016c743077c544fb8a023bc5"><div class="ttname"><a href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a1532fbd0016c743077c544fb8a023bc5">Stacky::LinkedListTraits::ListItem::next</a></div><div class="ttdeci">ListItem * next</div><div class="ttdoc">Pointer to the next node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00053">LinkedList.h:53</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00127">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::m_item</a>, and <a class="el" href="LinkedList_8h_source.html#l00053">Stacky::LinkedListTraits&lt; Item &gt;::ListItem::next</a>.</p>
+<p class="reference">References <a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a9baf12f547defca032ac4e586ca8abc6">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::Iterator()</a>, <a class="el" href="LinkedList_8h_source.html#l00128">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::m_item</a>, and <a class="el" href="LinkedList_8h_source.html#l00053">Stacky::LinkedListTraits&lt; Item &gt;::ListItem::next</a>.</p>
 
 </div>
 </div>
-<a id="a4e0288fbf2f696dae31ca404eb09de70" name="a4e0288fbf2f696dae31ca404eb09de70"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4e0288fbf2f696dae31ca404eb09de70">&#9670;&#160;</a></span>operator bool()</h2>
+<a id="ac154770a649de482401274e01fdaf74f" name="ac154770a649de482401274e01fdaf74f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac154770a649de482401274e01fdaf74f">&#9670;&#160;</a></span>operator bool()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236,7 +267,7 @@ template&lt;class Item &gt; </div>
           <td class="memname"><a class="el" href="structStacky_1_1LinkedListTraits.html">Stacky::LinkedListTraits</a>&lt; Item &gt;::Iterator::operator bool </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
-          <td></td>
+          <td> const</td>
         </tr>
       </table>
   </td>
@@ -249,12 +280,12 @@ template&lt;class Item &gt; </div>
 <p>Checks whether the iterator references a valid node. </p>
 <dl class="section return"><dt>Returns</dt><dd>true if the iterator references a node; false otherwise. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00079">79</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   79</span>                            {</div>
-<div class="line"><span class="lineno">   80</span>                <span class="keywordflow">return</span> <span class="keyword">nullptr</span> != <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>;</div>
-<div class="line"><span class="lineno">   81</span>            }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00080">80</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   80</span>                                  {</div>
+<div class="line"><span class="lineno">   81</span>                <span class="keywordflow">return</span> <span class="keyword">nullptr</span> != <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>;</div>
+<div class="line"><span class="lineno">   82</span>            }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00127">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::m_item</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00128">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::m_item</a>.</p>
 
 </div>
 </div>
@@ -287,13 +318,13 @@ template&lt;class Item &gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>Reference to the element stored in the current node.</dd></dl>
 <dl class="section pre"><dt>Precondition</dt><dd>The iterator must be valid. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00090">90</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   90</span>                              {</div>
-<div class="line"><span class="lineno">   91</span>                <span class="keywordflow">return</span> <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>-&gt;<a class="code hl_variable" href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a2a4d16503265c24601eb3dbf881afdc4">value</a>;</div>
-<div class="line"><span class="lineno">   92</span>            }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00091">91</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   91</span>                              {</div>
+<div class="line"><span class="lineno">   92</span>                <span class="keywordflow">return</span> <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>-&gt;<a class="code hl_variable" href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a2a4d16503265c24601eb3dbf881afdc4">value</a>;</div>
+<div class="line"><span class="lineno">   93</span>            }</div>
 <div class="ttc" id="astructStacky_1_1LinkedListTraits_1_1ListItem_html_a2a4d16503265c24601eb3dbf881afdc4"><div class="ttname"><a href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a2a4d16503265c24601eb3dbf881afdc4">Stacky::LinkedListTraits::ListItem::value</a></div><div class="ttdeci">Item value</div><div class="ttdoc">Value stored in the node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00051">LinkedList.h:51</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00127">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::m_item</a>, and <a class="el" href="LinkedList_8h_source.html#l00051">Stacky::LinkedListTraits&lt; Item &gt;::ListItem::value</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00128">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::m_item</a>, and <a class="el" href="LinkedList_8h_source.html#l00051">Stacky::LinkedListTraits&lt; Item &gt;::ListItem::value</a>.</p>
 
 </div>
 </div>
@@ -325,13 +356,13 @@ template&lt;class Item &gt; </div>
 <p>Creates an iterator pointing to the previous node. </p>
 <dl class="section return"><dt>Returns</dt><dd><a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html" title="Iterator for traversing the linked list.">Iterator</a> pointing to the previous node, or an invalid iterator if the current iterator is invalid or references the first node. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00112">112</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  112</span>                            {</div>
-<div class="line"><span class="lineno">  113</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a4ae630c232bd889bf468ca752bf72810">Iterator</a>(*<span class="keyword">this</span> ? <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>-&gt;<a class="code hl_variable" href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a5d282dec852a59203fa48e3bc4765f7b">prev</a> : <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  114</span>            }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00113">113</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  113</span>                            {</div>
+<div class="line"><span class="lineno">  114</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a9baf12f547defca032ac4e586ca8abc6">Iterator</a>(*<span class="keyword">this</span> ? <a class="code hl_variable" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#ac7b1942bf7c7eda4f939e0c2a1d08713">m_item</a>-&gt;<a class="code hl_variable" href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a5d282dec852a59203fa48e3bc4765f7b">prev</a> : <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  115</span>            }</div>
 <div class="ttc" id="astructStacky_1_1LinkedListTraits_1_1ListItem_html_a5d282dec852a59203fa48e3bc4765f7b"><div class="ttname"><a href="structStacky_1_1LinkedListTraits_1_1ListItem.html#a5d282dec852a59203fa48e3bc4765f7b">Stacky::LinkedListTraits::ListItem::prev</a></div><div class="ttdeci">ListItem * prev</div><div class="ttdoc">Pointer to the previous node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00052">LinkedList.h:52</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00127">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::m_item</a>, and <a class="el" href="LinkedList_8h_source.html#l00052">Stacky::LinkedListTraits&lt; Item &gt;::ListItem::prev</a>.</p>
+<p class="reference">References <a class="el" href="classStacky_1_1LinkedListTraits_1_1Iterator.html#a9baf12f547defca032ac4e586ca8abc6">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::Iterator()</a>, <a class="el" href="LinkedList_8h_source.html#l00128">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::m_item</a>, and <a class="el" href="LinkedList_8h_source.html#l00052">Stacky::LinkedListTraits&lt; Item &gt;::ListItem::prev</a>.</p>
 
 </div>
 </div>
@@ -413,9 +444,9 @@ template&lt;class Item &gt; </div>
 
 <p>Pointer to the referenced node. </p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00127">127</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00128">128</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00101">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::Next()</a>, <a class="el" href="LinkedList_8h_source.html#l00079">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::operator bool()</a>, <a class="el" href="LinkedList_8h_source.html#l00090">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::operator*()</a>, and <a class="el" href="LinkedList_8h_source.html#l00112">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::Prev()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00102">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::Next()</a>, <a class="el" href="LinkedList_8h_source.html#l00080">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::operator bool()</a>, <a class="el" href="LinkedList_8h_source.html#l00091">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::operator*()</a>, and <a class="el" href="LinkedList_8h_source.html#l00113">Stacky::LinkedListTraits&lt; Item &gt;::Iterator::Prev()</a>.</p>
 
 </div>
 </div>

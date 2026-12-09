@@ -1,19 +1,15 @@
 var searchData=
 [
-  ['iarray_0',['IArray',['../structStacky_1_1IArray.html',1,'Stacky']]],
-  ['iarray_3c_20stacky_3a_3ahashmaptraits_3a_3abucketlist_20_3e_1',['IArray&lt; Stacky::HashMapTraits::BucketList &gt;',['../structStacky_1_1IArray.html',1,'Stacky']]],
-  ['iarrayview_2',['IArrayView',['../structStacky_1_1IArrayView.html',1,'Stacky']]],
-  ['ihashmap_3',['IHashMap',['../structStacky_1_1IHashMap.html',1,'Stacky']]],
-  ['ilinkedlist_4',['ILinkedList',['../structStacky_1_1ILinkedList.html',1,'Stacky']]],
-  ['ilinkedlist_3c_20bucketitem_20_3e_5',['ILinkedList&lt; BucketItem &gt;',['../structStacky_1_1ILinkedList.html',1,'Stacky']]],
-  ['initialize_6',['Initialize',['../classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5',1,'Stacky::BasicLinkedList']]],
-  ['insertafter_7',['InsertAfter',['../structStacky_1_1ILinkedList.html#a901ba055f407b9bbcab5313a3eae0ee5',1,'Stacky::ILinkedList::InsertAfter()'],['../classStacky_1_1BasicLinkedList.html#a97fa5326cd17cfffa6578ff3af7f022e',1,'Stacky::BasicLinkedList::InsertAfter()']]],
-  ['insertbefore_8',['InsertBefore',['../structStacky_1_1ILinkedList.html#a31f91fcd8fdde2ac99c75b160a86b603',1,'Stacky::ILinkedList::InsertBefore()'],['../classStacky_1_1BasicLinkedList.html#a52ee12f3e96bfc0d2e1769868261e556',1,'Stacky::BasicLinkedList::InsertBefore()']]],
-  ['int16_5ft_9',['int16_t',['../StdInt_8h.html#a8b23aa936eec66c1c69ecd7b399ddf19',1,'StdInt.h']]],
-  ['int32_5ft_10',['int32_t',['../StdInt_8h.html#a9a0446ff241a07e51ac07550c55c2870',1,'StdInt.h']]],
-  ['int8_5ft_11',['int8_t',['../StdInt_8h.html#aef0a181fd471ee04962c9ce581a83ca0',1,'StdInt.h']]],
-  ['istackalloc_12',['IStackAlloc',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
-  ['istackalloc_3c_20listitem_20_3e_13',['IStackAlloc&lt; ListItem &gt;',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
-  ['istackalloc_3c_20stacky_3a_3ahashmaptraits_3a_3abucketitem_20_3e_14',['IStackAlloc&lt; Stacky::HashMapTraits::BucketItem &gt;',['../structStacky_1_1IStackAlloc.html',1,'Stacky']]],
-  ['iterator_15',['Iterator',['../classStacky_1_1HashMapTraits_1_1BucketList.html#a903961704fad36a35adb03d739c26616',1,'Stacky::HashMapTraits::BucketList::Iterator()'],['../structStacky_1_1IHashMap.html#a852e9cde749febad50f82429f2041d59',1,'Stacky::IHashMap::Iterator()'],['../structStacky_1_1ILinkedList.html#a4c28d443f4f694d9624f4a4d38cce5e7',1,'Stacky::ILinkedList::Iterator()'],['../classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a',1,'Stacky::BasicLinkedList::Iterator()'],['../classStacky_1_1LinkedList.html#ac820251dc31c294e5bf534a05898630a',1,'Stacky::LinkedList::Iterator()'],['../classStacky_1_1LinkedListTraits_1_1Iterator.html#a4ae630c232bd889bf468ca752bf72810',1,'Stacky::LinkedListTraits::Iterator::Iterator()'],['../classStacky_1_1HashMapTraits_1_1Iterator.html',1,'Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator'],['../classStacky_1_1LinkedListTraits_1_1Iterator.html',1,'Stacky::LinkedListTraits&lt; Item &gt;::Iterator']]]
+  ['has_0',['Has',['../classStacky_1_1ArrayView.html#a45808ac0a0da4420866673364f1abca0',1,'Stacky::ArrayView::Has()'],['../structStacky_1_1IArrayView.html#ab4818e83b0212f6bd5d377ae6691c367',1,'Stacky::IArrayView::Has()'],['../classStacky_1_1Array.html#a15db244d32e8d8ba7704f2c891b6d309',1,'Stacky::Array::Has()'],['../structStacky_1_1IArray.html#aa2eb51b47f79998964ae605a417c799c',1,'Stacky::IArray::Has()']]],
+  ['hash_1',['Hash',['../classStacky_1_1Fnv1a.html#a2cc2fa8e0d9af6d69f23c1c4aace276a',1,'Stacky::Fnv1a::Hash()'],['../structStacky_1_1Hash.html',1,'Stacky::Hash&lt; T &gt;']]],
+  ['hash_2eh_2',['Hash.h',['../Hash_8h.html',1,'']]],
+  ['hash_3c_20char_20_3e_3',['Hash&lt; char &gt;',['../structStacky_1_1Hash_3_01char_01_4.html',1,'Stacky']]],
+  ['hash_3c_20const_20char_20_2a_20_3e_4',['Hash&lt; const char * &gt;',['../structStacky_1_1Hash_3_01const_01char_01_5_01_4.html',1,'Stacky']]],
+  ['hash_3c_20double_5ft_20_3e_5',['Hash&lt; double_t &gt;',['../structStacky_1_1Hash_3_01double__t_01_4.html',1,'Stacky']]],
+  ['hash_3c_20float_5ft_20_3e_6',['Hash&lt; float_t &gt;',['../structStacky_1_1Hash_3_01float__t_01_4.html',1,'Stacky']]],
+  ['hashbytes_7',['HashBytes',['../classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78',1,'Stacky::Fnv1a::HashBytes(const uint8_t *first, uint32_t count)'],['../classStacky_1_1Fnv1a.html#a7fd3e501308c722298ccc71427cc80f2',1,'Stacky::Fnv1a::HashBytes(const signed char *first, uint32_t count)'],['../classStacky_1_1Fnv1a.html#a2d1ca76782ef2442d10301d8613046a0',1,'Stacky::Fnv1a::HashBytes(const char *first, uint32_t count)'],['../classStacky_1_1Fnv1a.html#abd2125b3d5b01463380387dfaf8f7141',1,'Stacky::Fnv1a::HashBytes(const char *first)'],['../classStacky_1_1Fnv1a.html#aa7525cbe930562df59dcbe995909b9c6',1,'Stacky::Fnv1a::HashBytes(const float_t *first, uint32_t count)'],['../classStacky_1_1Fnv1a.html#ac8d4f6c77be9db8fe90dc64cc69dca84',1,'Stacky::Fnv1a::HashBytes(const double_t *first, uint32_t count)']]],
+  ['hashmap_8',['HashMap',['../classStacky_1_1HashMap.html#a3ff6155c650fd4606ba674cc364ab846',1,'Stacky::HashMap::HashMap(HashMap &amp;&amp;)=delete'],['../classStacky_1_1HashMap.html#a6235a69c6d6ba0b2eb6bfebdea187008',1,'Stacky::HashMap::HashMap(const HashMap &amp;)=delete'],['../classStacky_1_1HashMap.html#ab2bafe4d28d603ede26b79a50f18b128',1,'Stacky::HashMap::HashMap(IStackAlloc&lt; BucketListItem &gt; &amp;alloc)'],['../classStacky_1_1HashMapTraits_1_1Iterator.html#a9a94990e0a2af4a345a060301a2bb410',1,'Stacky::HashMapTraits::Iterator::HashMap()'],['../classStacky_1_1HashMapTraits_1_1BucketList.html#a9a94990e0a2af4a345a060301a2bb410',1,'Stacky::HashMapTraits::BucketList::HashMap()'],['../classStacky_1_1HashMap.html',1,'Stacky::HashMap&lt; Key, Value, Capacity &gt;']]],
+  ['hashmap_2eh_9',['HashMap.h',['../HashMap_8h.html',1,'']]],
+  ['hashmaptraits_10',['HashMapTraits',['../structStacky_1_1HashMapTraits.html',1,'Stacky']]],
+  ['head_11',['Head',['../structStacky_1_1ILinkedList.html#acba4040b92c4bf1219c9e90de99fb7b4',1,'Stacky::ILinkedList::Head()'],['../classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7',1,'Stacky::BasicLinkedList::Head()']]]
 ];

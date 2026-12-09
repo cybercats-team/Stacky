@@ -255,7 +255,7 @@ class Stacky::BasicLinkedList&lt; Item &gt;</div><p>A statically allocated doubl
 </dl>
 <dl class="section note"><dt>Note</dt><dd>Insertion operations return an invalid Iterator if the allocator cannot provide another node. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00347">347</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00348">348</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="ab64afe686a64c59338f0a559f9daae0a" name="ab64afe686a64c59338f0a559f9daae0a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab64afe686a64c59338f0a559f9daae0a">&#9670;&#160;</a></span>Iterator</h2>
@@ -271,7 +271,7 @@ template&lt;class Item &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00351">351</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00352">352</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
 </div>
 </div>
@@ -289,7 +289,7 @@ template&lt;class Item &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00352">352</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00353">353</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
 </div>
 </div>
@@ -323,9 +323,9 @@ template&lt;class Item &gt; </div>
 <p>Implementations provide the node storage used by insertion operations.</p>
 <dl class="section return"><dt>Returns</dt><dd>Pointer to an available node, or nullptr if no node can be allocated. </dd></dl>
 
-<p>Implemented in <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#aa0326a762e947e01cc604c9bce0fae4e">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList</a>, and <a class="el" href="classStacky_1_1LinkedList.html#aa68d19ee28640a55692a4b0cb96ff988">Stacky::LinkedList&lt; Item &gt;</a>.</p>
+<p>Implemented in <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a105483f45656f6a5c0e6fd0115ada4ce">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList</a>, and <a class="el" href="classStacky_1_1LinkedList.html#aa68d19ee28640a55692a4b0cb96ff988">Stacky::LinkedList&lt; Item &gt;</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00706">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00707">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>.</p>
 
 </div>
 </div>
@@ -367,29 +367,29 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#ac0a41fcbf4fffa710ca5cb00f1e096df">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00445">445</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  445</span>                                                    {</div>
-<div class="line"><span class="lineno">  446</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Create</a>(value);</div>
-<div class="line"><span class="lineno">  447</span> </div>
-<div class="line"><span class="lineno">  448</span>            <span class="keywordflow">if</span> (!it || <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5">Initialize</a>(it)) {</div>
-<div class="line"><span class="lineno">  449</span>                <span class="keywordflow">return</span> it;</div>
-<div class="line"><span class="lineno">  450</span>            }</div>
-<div class="line"><span class="lineno">  451</span> </div>
-<div class="line"><span class="lineno">  452</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
-<div class="line"><span class="lineno">  453</span> </div>
-<div class="line"><span class="lineno">  454</span>            item-&gt;prev = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>;</div>
-<div class="line"><span class="lineno">  455</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>-&gt;next = item;</div>
-<div class="line"><span class="lineno">  456</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = item;</div>
-<div class="line"><span class="lineno">  457</span> </div>
-<div class="line"><span class="lineno">  458</span>            <span class="keywordflow">return</span> it;</div>
-<div class="line"><span class="lineno">  459</span>        }</div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a28bc76bb6aa4afc0f406a780d46f8a24"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Stacky::BasicLinkedList::Create</a></div><div class="ttdeci">Iterator Create(const Item &amp;value)</div><div class="ttdoc">Allocates and initializes a new list node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00706">LinkedList.h:706</a></div></div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a57afaa1981d1592b2f5836d96bf340a7"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">Stacky::BasicLinkedList::m_tail</a></div><div class="ttdeci">ListItem * m_tail</div><div class="ttdoc">Pointer to the last node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00690">LinkedList.h:690</a></div></div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a7c78ead1895211d2d801c1067cb009c5"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5">Stacky::BasicLinkedList::Initialize</a></div><div class="ttdeci">bool Initialize(Iterator &amp;it)</div><div class="ttdoc">Initializes the list with its first element.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00728">LinkedList.h:728</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00446">446</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  446</span>                                                    {</div>
+<div class="line"><span class="lineno">  447</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Create</a>(value);</div>
+<div class="line"><span class="lineno">  448</span> </div>
+<div class="line"><span class="lineno">  449</span>            <span class="keywordflow">if</span> (!it || <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5">Initialize</a>(it)) {</div>
+<div class="line"><span class="lineno">  450</span>                <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  451</span>            }</div>
+<div class="line"><span class="lineno">  452</span> </div>
+<div class="line"><span class="lineno">  453</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
+<div class="line"><span class="lineno">  454</span> </div>
+<div class="line"><span class="lineno">  455</span>            item-&gt;prev = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>;</div>
+<div class="line"><span class="lineno">  456</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>-&gt;next = item;</div>
+<div class="line"><span class="lineno">  457</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = item;</div>
+<div class="line"><span class="lineno">  458</span> </div>
+<div class="line"><span class="lineno">  459</span>            <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  460</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a28bc76bb6aa4afc0f406a780d46f8a24"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Stacky::BasicLinkedList::Create</a></div><div class="ttdeci">Iterator Create(const Item &amp;value)</div><div class="ttdoc">Allocates and initializes a new list node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00707">LinkedList.h:707</a></div></div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a57afaa1981d1592b2f5836d96bf340a7"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">Stacky::BasicLinkedList::m_tail</a></div><div class="ttdeci">ListItem * m_tail</div><div class="ttdoc">Pointer to the last node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00691">LinkedList.h:691</a></div></div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a7c78ead1895211d2d801c1067cb009c5"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5">Stacky::BasicLinkedList::Initialize</a></div><div class="ttdeci">bool Initialize(Iterator &amp;it)</div><div class="ttdoc">Initializes the list with its first element.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00729">LinkedList.h:729</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00706">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, <a class="el" href="LinkedList_8h_source.html#l00728">Stacky::BasicLinkedList&lt; Item &gt;::Initialize()</a>, and <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00707">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, <a class="el" href="LinkedList_8h_source.html#l00729">Stacky::BasicLinkedList&lt; Item &gt;::Initialize()</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00479">Stacky::BasicLinkedList&lt; Item &gt;::InsertAfter()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00480">Stacky::BasicLinkedList&lt; Item &gt;::InsertAfter()</a>.</p>
 
 </div>
 </div>
@@ -425,30 +425,30 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#a3ac298a7a9ba6dbf064100f35541fcb6">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00393">393</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  393</span>                              {</div>
-<div class="line"><span class="lineno">  394</span>            <span class="keyword">auto</span>* item = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>;</div>
-<div class="line"><span class="lineno">  395</span>            <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#aac2b00f3ccbd1f33d344f6558954cb21">ListItem</a>* next = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  396</span> </div>
-<div class="line"><span class="lineno">  397</span>            <span class="keywordflow">while</span> (<span class="keyword">nullptr</span> != item) {</div>
-<div class="line"><span class="lineno">  398</span>                next = item-&gt;next;</div>
-<div class="line"><span class="lineno">  399</span> </div>
-<div class="line"><span class="lineno">  400</span>                <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a>(item);</div>
-<div class="line"><span class="lineno">  401</span>                item = next;</div>
-<div class="line"><span class="lineno">  402</span>            }</div>
-<div class="line"><span class="lineno">  403</span> </div>
-<div class="line"><span class="lineno">  404</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a> = 0;</div>
-<div class="line"><span class="lineno">  405</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  406</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  407</span>        }</div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a2d46ece74086fd58dc7988aa60cbbacf"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">Stacky::BasicLinkedList::m_head</a></div><div class="ttdeci">ListItem * m_head</div><div class="ttdoc">Pointer to the first node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00689">LinkedList.h:689</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00394">394</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  394</span>                              {</div>
+<div class="line"><span class="lineno">  395</span>            <span class="keyword">auto</span>* item = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>;</div>
+<div class="line"><span class="lineno">  396</span>            <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#aac2b00f3ccbd1f33d344f6558954cb21">ListItem</a>* next = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  397</span> </div>
+<div class="line"><span class="lineno">  398</span>            <span class="keywordflow">while</span> (<span class="keyword">nullptr</span> != item) {</div>
+<div class="line"><span class="lineno">  399</span>                next = item-&gt;next;</div>
+<div class="line"><span class="lineno">  400</span> </div>
+<div class="line"><span class="lineno">  401</span>                <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a>(item);</div>
+<div class="line"><span class="lineno">  402</span>                item = next;</div>
+<div class="line"><span class="lineno">  403</span>            }</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a> = 0;</div>
+<div class="line"><span class="lineno">  406</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  407</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  408</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a2d46ece74086fd58dc7988aa60cbbacf"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">Stacky::BasicLinkedList::m_head</a></div><div class="ttdeci">ListItem * m_head</div><div class="ttdoc">Pointer to the first node.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00690">LinkedList.h:690</a></div></div>
 <div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_aa43d1185ba62ac4919ec05a1074540a2"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList::Free</a></div><div class="ttdeci">virtual void Free(ListItem *)=0</div><div class="ttdoc">Releases a list node back to its allocator.</div></div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_aac2b00f3ccbd1f33d344f6558954cb21"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#aac2b00f3ccbd1f33d344f6558954cb21">Stacky::BasicLinkedList::ListItem</a></div><div class="ttdeci">typename ILinkedList&lt; Item &gt;::ListItem ListItem</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00352">LinkedList.h:352</a></div></div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_ad7552686be379680d508ee915327533c"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">Stacky::BasicLinkedList::m_size</a></div><div class="ttdeci">uint16_t m_size</div><div class="ttdoc">Number of elements in the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00691">LinkedList.h:691</a></div></div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_aac2b00f3ccbd1f33d344f6558954cb21"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#aac2b00f3ccbd1f33d344f6558954cb21">Stacky::BasicLinkedList::ListItem</a></div><div class="ttdeci">typename ILinkedList&lt; Item &gt;::ListItem ListItem</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00353">LinkedList.h:353</a></div></div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_ad7552686be379680d508ee915327533c"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">Stacky::BasicLinkedList::m_size</a></div><div class="ttdeci">uint16_t m_size</div><div class="ttdoc">Number of elements in the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00692">LinkedList.h:692</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList&lt; Item &gt;::Free()</a>, <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>, and <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
+<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList&lt; Item &gt;::Free()</a>, <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, <a class="el" href="LinkedList_8h_source.html#l00692">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00803">Stacky::LinkedList&lt; Item &gt;::~LinkedList()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00804">Stacky::LinkedList&lt; Item &gt;::~LinkedList()</a>.</p>
 
 </div>
 </div>
@@ -489,23 +489,23 @@ template&lt;class Item &gt; </div>
 <dl class="section return"><dt>Returns</dt><dd>Iterator pointing to the allocated node, or an invalid iterator if allocation fails.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>This method does not link the node into the list. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00706">706</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  706</span>                                                  {</div>
-<div class="line"><span class="lineno">  707</span>            <span class="keyword">auto</span>* item = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523">Alloc</a>();</div>
-<div class="line"><span class="lineno">  708</span> </div>
-<div class="line"><span class="lineno">  709</span>            <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> != item) {</div>
-<div class="line"><span class="lineno">  710</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>++;</div>
-<div class="line"><span class="lineno">  711</span>                item-&gt;value = value;</div>
-<div class="line"><span class="lineno">  712</span>            }</div>
-<div class="line"><span class="lineno">  713</span> </div>
-<div class="line"><span class="lineno">  714</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(item);</div>
-<div class="line"><span class="lineno">  715</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00707">707</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  707</span>                                                  {</div>
+<div class="line"><span class="lineno">  708</span>            <span class="keyword">auto</span>* item = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523">Alloc</a>();</div>
+<div class="line"><span class="lineno">  709</span> </div>
+<div class="line"><span class="lineno">  710</span>            <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> != item) {</div>
+<div class="line"><span class="lineno">  711</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>++;</div>
+<div class="line"><span class="lineno">  712</span>                item-&gt;value = value;</div>
+<div class="line"><span class="lineno">  713</span>            }</div>
+<div class="line"><span class="lineno">  714</span> </div>
+<div class="line"><span class="lineno">  715</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(item);</div>
+<div class="line"><span class="lineno">  716</span>        }</div>
 <div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a9aede7273c131fc4520e677dd87ef523"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523">Stacky::BasicLinkedList::Alloc</a></div><div class="ttdeci">virtual ListItem * Alloc()=0</div><div class="ttdoc">Obtains storage for a new list node.</div></div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_ab64afe686a64c59338f0a559f9daae0a"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Stacky::BasicLinkedList::Iterator</a></div><div class="ttdeci">typename ILinkedList&lt; Item &gt;::Iterator Iterator</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00351">LinkedList.h:351</a></div></div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_ab64afe686a64c59338f0a559f9daae0a"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Stacky::BasicLinkedList::Iterator</a></div><div class="ttdeci">typename ILinkedList&lt; Item &gt;::Iterator Iterator</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00352">LinkedList.h:352</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523">Stacky::BasicLinkedList&lt; Item &gt;::Alloc()</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>.</p>
+<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523">Stacky::BasicLinkedList&lt; Item &gt;::Alloc()</a>, and <a class="el" href="LinkedList_8h_source.html#l00692">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00445">Stacky::BasicLinkedList&lt; Item &gt;::Append()</a>, <a class="el" href="LinkedList_8h_source.html#l00479">Stacky::BasicLinkedList&lt; Item &gt;::InsertAfter()</a>, <a class="el" href="LinkedList_8h_source.html#l00521">Stacky::BasicLinkedList&lt; Item &gt;::InsertBefore()</a>, and <a class="el" href="LinkedList_8h_source.html#l00419">Stacky::BasicLinkedList&lt; Item &gt;::Prepend()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00446">Stacky::BasicLinkedList&lt; Item &gt;::Append()</a>, <a class="el" href="LinkedList_8h_source.html#l00480">Stacky::BasicLinkedList&lt; Item &gt;::InsertAfter()</a>, <a class="el" href="LinkedList_8h_source.html#l00522">Stacky::BasicLinkedList&lt; Item &gt;::InsertBefore()</a>, and <a class="el" href="LinkedList_8h_source.html#l00420">Stacky::BasicLinkedList&lt; Item &gt;::Prepend()</a>.</p>
 
 </div>
 </div>
@@ -546,25 +546,25 @@ template&lt;class Item &gt; </div>
 <dl class="section pre"><dt>Precondition</dt><dd>The iterator must be valid and reference a node belonging to this list.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd>This method does not update the iterator itself. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00751">751</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  751</span>                                               {</div>
-<div class="line"><span class="lineno">  752</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
-<div class="line"><span class="lineno">  753</span> </div>
-<div class="line"><span class="lineno">  754</span>            <span class="keywordflow">if</span> (item-&gt;prev) {</div>
-<div class="line"><span class="lineno">  755</span>                item-&gt;prev-&gt;next = item-&gt;next;</div>
-<div class="line"><span class="lineno">  756</span>            }</div>
-<div class="line"><span class="lineno">  757</span> </div>
-<div class="line"><span class="lineno">  758</span>            <span class="keywordflow">if</span> (item-&gt;next) {</div>
-<div class="line"><span class="lineno">  759</span>                item-&gt;next-&gt;prev = item-&gt;prev;</div>
-<div class="line"><span class="lineno">  760</span>            }</div>
-<div class="line"><span class="lineno">  761</span> </div>
-<div class="line"><span class="lineno">  762</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a>(item);</div>
-<div class="line"><span class="lineno">  763</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>--;</div>
-<div class="line"><span class="lineno">  764</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00752">752</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  752</span>                                               {</div>
+<div class="line"><span class="lineno">  753</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
+<div class="line"><span class="lineno">  754</span> </div>
+<div class="line"><span class="lineno">  755</span>            <span class="keywordflow">if</span> (item-&gt;prev) {</div>
+<div class="line"><span class="lineno">  756</span>                item-&gt;prev-&gt;next = item-&gt;next;</div>
+<div class="line"><span class="lineno">  757</span>            }</div>
+<div class="line"><span class="lineno">  758</span> </div>
+<div class="line"><span class="lineno">  759</span>            <span class="keywordflow">if</span> (item-&gt;next) {</div>
+<div class="line"><span class="lineno">  760</span>                item-&gt;next-&gt;prev = item-&gt;prev;</div>
+<div class="line"><span class="lineno">  761</span>            }</div>
+<div class="line"><span class="lineno">  762</span> </div>
+<div class="line"><span class="lineno">  763</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a>(item);</div>
+<div class="line"><span class="lineno">  764</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>--;</div>
+<div class="line"><span class="lineno">  765</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList&lt; Item &gt;::Free()</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>.</p>
+<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList&lt; Item &gt;::Free()</a>, and <a class="el" href="LinkedList_8h_source.html#l00692">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00620">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, and <a class="el" href="LinkedList_8h_source.html#l00652">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00621">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, and <a class="el" href="LinkedList_8h_source.html#l00653">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>.</p>
 
 </div>
 </div>
@@ -608,26 +608,26 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#aa80693aaf94b023b2612c47399f526cd">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00620">620</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  620</span>                                                            {</div>
-<div class="line"><span class="lineno">  621</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> == at.m_item) {</div>
-<div class="line"><span class="lineno">  622</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6">DeleteHead</a>();</div>
-<div class="line"><span class="lineno">  623</span>            }</div>
-<div class="line"><span class="lineno">  624</span> </div>
-<div class="line"><span class="lineno">  625</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> == at.m_item) {</div>
-<div class="line"><span class="lineno">  626</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e">DeleteTail</a>().Next();</div>
-<div class="line"><span class="lineno">  627</span>            }</div>
-<div class="line"><span class="lineno">  628</span> </div>
-<div class="line"><span class="lineno">  629</span>            <span class="keyword">auto</span>* item_next = at.m_item-&gt;next;</div>
-<div class="line"><span class="lineno">  630</span> </div>
-<div class="line"><span class="lineno">  631</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a2112d313e0926278e1e2262acda8be9a">Delete</a>(at);</div>
-<div class="line"><span class="lineno">  632</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(item_next);</div>
-<div class="line"><span class="lineno">  633</span>        }</div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a2112d313e0926278e1e2262acda8be9a"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a2112d313e0926278e1e2262acda8be9a">Stacky::BasicLinkedList::Delete</a></div><div class="ttdeci">void Delete(const Iterator &amp;it)</div><div class="ttdoc">Removes a node from the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00751">LinkedList.h:751</a></div></div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a7e3934f7d3084f6891bf955ca61576e6"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6">Stacky::BasicLinkedList::DeleteHead</a></div><div class="ttdeci">Iterator DeleteHead() override</div><div class="ttdoc">Removes the first element from the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00558">LinkedList.h:558</a></div></div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_aefe38e6ccd11e35341251a5d6b81576e"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e">Stacky::BasicLinkedList::DeleteTail</a></div><div class="ttdeci">Iterator DeleteTail() override</div><div class="ttdoc">Removes the last element from the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00587">LinkedList.h:587</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00621">621</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  621</span>                                                            {</div>
+<div class="line"><span class="lineno">  622</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> == at.m_item) {</div>
+<div class="line"><span class="lineno">  623</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6">DeleteHead</a>();</div>
+<div class="line"><span class="lineno">  624</span>            }</div>
+<div class="line"><span class="lineno">  625</span> </div>
+<div class="line"><span class="lineno">  626</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> == at.m_item) {</div>
+<div class="line"><span class="lineno">  627</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e">DeleteTail</a>().Next();</div>
+<div class="line"><span class="lineno">  628</span>            }</div>
+<div class="line"><span class="lineno">  629</span> </div>
+<div class="line"><span class="lineno">  630</span>            <span class="keyword">auto</span>* item_next = at.m_item-&gt;next;</div>
+<div class="line"><span class="lineno">  631</span> </div>
+<div class="line"><span class="lineno">  632</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a2112d313e0926278e1e2262acda8be9a">Delete</a>(at);</div>
+<div class="line"><span class="lineno">  633</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(item_next);</div>
+<div class="line"><span class="lineno">  634</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a2112d313e0926278e1e2262acda8be9a"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a2112d313e0926278e1e2262acda8be9a">Stacky::BasicLinkedList::Delete</a></div><div class="ttdeci">void Delete(const Iterator &amp;it)</div><div class="ttdoc">Removes a node from the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00752">LinkedList.h:752</a></div></div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a7e3934f7d3084f6891bf955ca61576e6"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6">Stacky::BasicLinkedList::DeleteHead</a></div><div class="ttdeci">Iterator DeleteHead() override</div><div class="ttdoc">Removes the first element from the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00559">LinkedList.h:559</a></div></div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_aefe38e6ccd11e35341251a5d6b81576e"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e">Stacky::BasicLinkedList::DeleteTail</a></div><div class="ttdeci">Iterator DeleteTail() override</div><div class="ttdoc">Removes the last element from the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00588">LinkedList.h:588</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00751">Stacky::BasicLinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00558">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00587">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, and <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00752">Stacky::BasicLinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00559">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00588">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
 
 </div>
 </div>
@@ -671,23 +671,23 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#a37726e69b49e945e891204264148ea2a">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00652">652</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  652</span>                                                            {</div>
-<div class="line"><span class="lineno">  653</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> == at.m_item) {</div>
-<div class="line"><span class="lineno">  654</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e">DeleteTail</a>();</div>
-<div class="line"><span class="lineno">  655</span>            }</div>
-<div class="line"><span class="lineno">  656</span> </div>
-<div class="line"><span class="lineno">  657</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> == at.m_item) {</div>
-<div class="line"><span class="lineno">  658</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6">DeleteHead</a>().Prev();</div>
-<div class="line"><span class="lineno">  659</span>            }</div>
-<div class="line"><span class="lineno">  660</span> </div>
-<div class="line"><span class="lineno">  661</span>            <span class="keyword">auto</span>* item_prev = at.m_item-&gt;prev;</div>
-<div class="line"><span class="lineno">  662</span> </div>
-<div class="line"><span class="lineno">  663</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a2112d313e0926278e1e2262acda8be9a">Delete</a>(at);</div>
-<div class="line"><span class="lineno">  664</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(item_prev);</div>
-<div class="line"><span class="lineno">  665</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00653">653</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  653</span>                                                            {</div>
+<div class="line"><span class="lineno">  654</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> == at.m_item) {</div>
+<div class="line"><span class="lineno">  655</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e">DeleteTail</a>();</div>
+<div class="line"><span class="lineno">  656</span>            }</div>
+<div class="line"><span class="lineno">  657</span> </div>
+<div class="line"><span class="lineno">  658</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> == at.m_item) {</div>
+<div class="line"><span class="lineno">  659</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6">DeleteHead</a>().Prev();</div>
+<div class="line"><span class="lineno">  660</span>            }</div>
+<div class="line"><span class="lineno">  661</span> </div>
+<div class="line"><span class="lineno">  662</span>            <span class="keyword">auto</span>* item_prev = at.m_item-&gt;prev;</div>
+<div class="line"><span class="lineno">  663</span> </div>
+<div class="line"><span class="lineno">  664</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a2112d313e0926278e1e2262acda8be9a">Delete</a>(at);</div>
+<div class="line"><span class="lineno">  665</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(item_prev);</div>
+<div class="line"><span class="lineno">  666</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00751">Stacky::BasicLinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00558">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00587">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, and <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00752">Stacky::BasicLinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00559">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00588">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
 
 </div>
 </div>
@@ -724,27 +724,27 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#a69ce1a650bb5060fc9bab5622eabe2b3">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00558">558</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  558</span>                                       {</div>
-<div class="line"><span class="lineno">  559</span>            <span class="keyword">auto</span>* head_next = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>-&gt;next;</div>
-<div class="line"><span class="lineno">  560</span> </div>
-<div class="line"><span class="lineno">  561</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a>(<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>);</div>
-<div class="line"><span class="lineno">  562</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>--;</div>
-<div class="line"><span class="lineno">  563</span> </div>
-<div class="line"><span class="lineno">  564</span>            <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> == (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = head_next)) {</div>
-<div class="line"><span class="lineno">  565</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  566</span>            }</div>
-<div class="line"><span class="lineno">  567</span>            <span class="keywordflow">else</span> {</div>
-<div class="line"><span class="lineno">  568</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>-&gt;prev = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  569</span>            }</div>
-<div class="line"><span class="lineno">  570</span> </div>
-<div class="line"><span class="lineno">  571</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7">Head</a>();</div>
-<div class="line"><span class="lineno">  572</span>        }</div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7">Stacky::BasicLinkedList::Head</a></div><div class="ttdeci">Iterator Head() override</div><div class="ttdoc">Gets an iterator to the first element.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00369">LinkedList.h:369</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00559">559</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  559</span>                                       {</div>
+<div class="line"><span class="lineno">  560</span>            <span class="keyword">auto</span>* head_next = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>-&gt;next;</div>
+<div class="line"><span class="lineno">  561</span> </div>
+<div class="line"><span class="lineno">  562</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a>(<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>);</div>
+<div class="line"><span class="lineno">  563</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>--;</div>
+<div class="line"><span class="lineno">  564</span> </div>
+<div class="line"><span class="lineno">  565</span>            <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> == (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = head_next)) {</div>
+<div class="line"><span class="lineno">  566</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  567</span>            }</div>
+<div class="line"><span class="lineno">  568</span>            <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  569</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>-&gt;prev = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  570</span>            }</div>
+<div class="line"><span class="lineno">  571</span> </div>
+<div class="line"><span class="lineno">  572</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7">Head</a>();</div>
+<div class="line"><span class="lineno">  573</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7">Stacky::BasicLinkedList::Head</a></div><div class="ttdeci">Iterator Head() override</div><div class="ttdoc">Gets an iterator to the first element.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00370">LinkedList.h:370</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList&lt; Item &gt;::Free()</a>, <a class="el" href="LinkedList_8h_source.html#l00369">Stacky::BasicLinkedList&lt; Item &gt;::Head()</a>, <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>, and <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
+<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList&lt; Item &gt;::Free()</a>, <a class="el" href="LinkedList_8h_source.html#l00370">Stacky::BasicLinkedList&lt; Item &gt;::Head()</a>, <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, <a class="el" href="LinkedList_8h_source.html#l00692">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00620">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, and <a class="el" href="LinkedList_8h_source.html#l00652">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00621">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, and <a class="el" href="LinkedList_8h_source.html#l00653">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>.</p>
 
 </div>
 </div>
@@ -781,27 +781,27 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#a114a532c4e25661d9a4390664e1531ef">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00587">587</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  587</span>                                       {</div>
-<div class="line"><span class="lineno">  588</span>            <span class="keyword">auto</span>* tail_prev = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>-&gt;prev;</div>
-<div class="line"><span class="lineno">  589</span> </div>
-<div class="line"><span class="lineno">  590</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a>(<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>);</div>
-<div class="line"><span class="lineno">  591</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>--;</div>
-<div class="line"><span class="lineno">  592</span> </div>
-<div class="line"><span class="lineno">  593</span>            <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> == (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = tail_prev)) {</div>
-<div class="line"><span class="lineno">  594</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  595</span>            }</div>
-<div class="line"><span class="lineno">  596</span>            <span class="keywordflow">else</span> {</div>
-<div class="line"><span class="lineno">  597</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>-&gt;next = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  598</span>            }</div>
-<div class="line"><span class="lineno">  599</span> </div>
-<div class="line"><span class="lineno">  600</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a1712dba2eae59422db3fa0f1a6c9097a">Tail</a>();</div>
-<div class="line"><span class="lineno">  601</span>        }</div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a1712dba2eae59422db3fa0f1a6c9097a"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a1712dba2eae59422db3fa0f1a6c9097a">Stacky::BasicLinkedList::Tail</a></div><div class="ttdeci">Iterator Tail() override</div><div class="ttdoc">Gets an iterator to the last element.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00379">LinkedList.h:379</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00588">588</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  588</span>                                       {</div>
+<div class="line"><span class="lineno">  589</span>            <span class="keyword">auto</span>* tail_prev = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>-&gt;prev;</div>
+<div class="line"><span class="lineno">  590</span> </div>
+<div class="line"><span class="lineno">  591</span>            <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a>(<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>);</div>
+<div class="line"><span class="lineno">  592</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>--;</div>
+<div class="line"><span class="lineno">  593</span> </div>
+<div class="line"><span class="lineno">  594</span>            <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> == (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = tail_prev)) {</div>
+<div class="line"><span class="lineno">  595</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  596</span>            }</div>
+<div class="line"><span class="lineno">  597</span>            <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  598</span>                <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>-&gt;next = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  599</span>            }</div>
+<div class="line"><span class="lineno">  600</span> </div>
+<div class="line"><span class="lineno">  601</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a1712dba2eae59422db3fa0f1a6c9097a">Tail</a>();</div>
+<div class="line"><span class="lineno">  602</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a1712dba2eae59422db3fa0f1a6c9097a"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a1712dba2eae59422db3fa0f1a6c9097a">Stacky::BasicLinkedList::Tail</a></div><div class="ttdeci">Iterator Tail() override</div><div class="ttdoc">Gets an iterator to the last element.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00380">LinkedList.h:380</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList&lt; Item &gt;::Free()</a>, <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>, <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>, and <a class="el" href="LinkedList_8h_source.html#l00379">Stacky::BasicLinkedList&lt; Item &gt;::Tail()</a>.</p>
+<p class="reference">References <a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Stacky::BasicLinkedList&lt; Item &gt;::Free()</a>, <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, <a class="el" href="LinkedList_8h_source.html#l00692">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>, <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>, and <a class="el" href="LinkedList_8h_source.html#l00380">Stacky::BasicLinkedList&lt; Item &gt;::Tail()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00620">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, and <a class="el" href="LinkedList_8h_source.html#l00652">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00621">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, and <a class="el" href="LinkedList_8h_source.html#l00653">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>.</p>
 
 </div>
 </div>
@@ -836,7 +836,7 @@ template&lt;class Item &gt; </div>
 
 <p>Implemented in <a class="el" href="classStacky_1_1LinkedList.html#a961ef963dff54ea979a427c0aee70f23">Stacky::LinkedList&lt; Item &gt;</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00393">Stacky::BasicLinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00751">Stacky::BasicLinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00558">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, and <a class="el" href="LinkedList_8h_source.html#l00587">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00394">Stacky::BasicLinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00752">Stacky::BasicLinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00559">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, and <a class="el" href="LinkedList_8h_source.html#l00588">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>.</p>
 
 </div>
 </div>
@@ -870,14 +870,14 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#acba4040b92c4bf1219c9e90de99fb7b4">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00369">369</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  369</span>                                 {</div>
-<div class="line"><span class="lineno">  370</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>);</div>
-<div class="line"><span class="lineno">  371</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00370">370</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  370</span>                                 {</div>
+<div class="line"><span class="lineno">  371</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>);</div>
+<div class="line"><span class="lineno">  372</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00558">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00559">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, and <a class="el" href="HashMap_8h_source.html#l00246">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::Next()</a>.</p>
 
 </div>
 </div>
@@ -917,20 +917,20 @@ template&lt;class Item &gt; </div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true if the list was empty and initialization succeeded; false if the list already contains elements. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00728">728</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  728</span>                                             {</div>
-<div class="line"><span class="lineno">  729</span>            <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> != <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>) {</div>
-<div class="line"><span class="lineno">  730</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  731</span>            }</div>
-<div class="line"><span class="lineno">  732</span> </div>
-<div class="line"><span class="lineno">  733</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = it.m_item;</div>
-<div class="line"><span class="lineno">  734</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>;</div>
-<div class="line"><span class="lineno">  735</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  736</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00729">729</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  729</span>                                             {</div>
+<div class="line"><span class="lineno">  730</span>            <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> != <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>) {</div>
+<div class="line"><span class="lineno">  731</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  732</span>            }</div>
+<div class="line"><span class="lineno">  733</span> </div>
+<div class="line"><span class="lineno">  734</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = it.m_item;</div>
+<div class="line"><span class="lineno">  735</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>;</div>
+<div class="line"><span class="lineno">  736</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  737</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, and <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00445">Stacky::BasicLinkedList&lt; Item &gt;::Append()</a>, and <a class="el" href="LinkedList_8h_source.html#l00419">Stacky::BasicLinkedList&lt; Item &gt;::Prepend()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00446">Stacky::BasicLinkedList&lt; Item &gt;::Append()</a>, and <a class="el" href="LinkedList_8h_source.html#l00420">Stacky::BasicLinkedList&lt; Item &gt;::Prepend()</a>.</p>
 
 </div>
 </div>
@@ -985,33 +985,33 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#a901ba055f407b9bbcab5313a3eae0ee5">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00479">479</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  479</span>                                                                             {</div>
-<div class="line"><span class="lineno">  480</span>            <span class="keyword">auto</span>* after_item = at.m_item;</div>
-<div class="line"><span class="lineno">  481</span> </div>
-<div class="line"><span class="lineno">  482</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> == after_item) {</div>
-<div class="line"><span class="lineno">  483</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aea95e42457b1e7f04e8147c68834f531">Append</a>(value);</div>
-<div class="line"><span class="lineno">  484</span>            }</div>
-<div class="line"><span class="lineno">  485</span> </div>
-<div class="line"><span class="lineno">  486</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Create</a>(value);</div>
-<div class="line"><span class="lineno">  487</span> </div>
-<div class="line"><span class="lineno">  488</span>            <span class="keywordflow">if</span> (!it) {</div>
-<div class="line"><span class="lineno">  489</span>                <span class="keywordflow">return</span> it;</div>
-<div class="line"><span class="lineno">  490</span>            }</div>
-<div class="line"><span class="lineno">  491</span> </div>
-<div class="line"><span class="lineno">  492</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
-<div class="line"><span class="lineno">  493</span> </div>
-<div class="line"><span class="lineno">  494</span>            item-&gt;next = after_item-&gt;next;</div>
-<div class="line"><span class="lineno">  495</span>            item-&gt;prev = after_item;</div>
-<div class="line"><span class="lineno">  496</span> </div>
-<div class="line"><span class="lineno">  497</span>            after_item-&gt;next-&gt;prev = item;</div>
-<div class="line"><span class="lineno">  498</span>            after_item-&gt;next = item;</div>
-<div class="line"><span class="lineno">  499</span> </div>
-<div class="line"><span class="lineno">  500</span>            <span class="keywordflow">return</span> it;</div>
-<div class="line"><span class="lineno">  501</span>        }</div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_aea95e42457b1e7f04e8147c68834f531"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#aea95e42457b1e7f04e8147c68834f531">Stacky::BasicLinkedList::Append</a></div><div class="ttdeci">Iterator Append(const Item &amp;value) override</div><div class="ttdoc">Inserts an element at the end of the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00445">LinkedList.h:445</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00480">480</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  480</span>                                                                             {</div>
+<div class="line"><span class="lineno">  481</span>            <span class="keyword">auto</span>* after_item = at.m_item;</div>
+<div class="line"><span class="lineno">  482</span> </div>
+<div class="line"><span class="lineno">  483</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a> == after_item) {</div>
+<div class="line"><span class="lineno">  484</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#aea95e42457b1e7f04e8147c68834f531">Append</a>(value);</div>
+<div class="line"><span class="lineno">  485</span>            }</div>
+<div class="line"><span class="lineno">  486</span> </div>
+<div class="line"><span class="lineno">  487</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Create</a>(value);</div>
+<div class="line"><span class="lineno">  488</span> </div>
+<div class="line"><span class="lineno">  489</span>            <span class="keywordflow">if</span> (!it) {</div>
+<div class="line"><span class="lineno">  490</span>                <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  491</span>            }</div>
+<div class="line"><span class="lineno">  492</span> </div>
+<div class="line"><span class="lineno">  493</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
+<div class="line"><span class="lineno">  494</span> </div>
+<div class="line"><span class="lineno">  495</span>            item-&gt;next = after_item-&gt;next;</div>
+<div class="line"><span class="lineno">  496</span>            item-&gt;prev = after_item;</div>
+<div class="line"><span class="lineno">  497</span> </div>
+<div class="line"><span class="lineno">  498</span>            after_item-&gt;next-&gt;prev = item;</div>
+<div class="line"><span class="lineno">  499</span>            after_item-&gt;next = item;</div>
+<div class="line"><span class="lineno">  500</span> </div>
+<div class="line"><span class="lineno">  501</span>            <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  502</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_aea95e42457b1e7f04e8147c68834f531"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#aea95e42457b1e7f04e8147c68834f531">Stacky::BasicLinkedList::Append</a></div><div class="ttdeci">Iterator Append(const Item &amp;value) override</div><div class="ttdoc">Inserts an element at the end of the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00446">LinkedList.h:446</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00445">Stacky::BasicLinkedList&lt; Item &gt;::Append()</a>, <a class="el" href="LinkedList_8h_source.html#l00706">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, and <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00446">Stacky::BasicLinkedList&lt; Item &gt;::Append()</a>, <a class="el" href="LinkedList_8h_source.html#l00707">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, and <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
 
 </div>
 </div>
@@ -1066,33 +1066,33 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#a31f91fcd8fdde2ac99c75b160a86b603">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00521">521</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  521</span>                                                                              {</div>
-<div class="line"><span class="lineno">  522</span>            <span class="keyword">auto</span>* before_item = at.m_item;</div>
-<div class="line"><span class="lineno">  523</span> </div>
-<div class="line"><span class="lineno">  524</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> == before_item) {</div>
-<div class="line"><span class="lineno">  525</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#afe7fea202d4279d37e470e449841dce9">Prepend</a>(value);</div>
-<div class="line"><span class="lineno">  526</span>            }</div>
-<div class="line"><span class="lineno">  527</span> </div>
-<div class="line"><span class="lineno">  528</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Create</a>(value);</div>
-<div class="line"><span class="lineno">  529</span> </div>
-<div class="line"><span class="lineno">  530</span>            <span class="keywordflow">if</span> (!it) {</div>
-<div class="line"><span class="lineno">  531</span>                <span class="keywordflow">return</span> it;</div>
-<div class="line"><span class="lineno">  532</span>            }</div>
-<div class="line"><span class="lineno">  533</span> </div>
-<div class="line"><span class="lineno">  534</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
-<div class="line"><span class="lineno">  535</span> </div>
-<div class="line"><span class="lineno">  536</span>            item-&gt;prev = before_item-&gt;prev;</div>
-<div class="line"><span class="lineno">  537</span>            item-&gt;next = before_item;</div>
-<div class="line"><span class="lineno">  538</span> </div>
-<div class="line"><span class="lineno">  539</span>            before_item-&gt;prev-&gt;next = item;</div>
-<div class="line"><span class="lineno">  540</span>            before_item-&gt;prev = item;</div>
-<div class="line"><span class="lineno">  541</span> </div>
-<div class="line"><span class="lineno">  542</span>            <span class="keywordflow">return</span> it;</div>
-<div class="line"><span class="lineno">  543</span>        }</div>
-<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_afe7fea202d4279d37e470e449841dce9"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#afe7fea202d4279d37e470e449841dce9">Stacky::BasicLinkedList::Prepend</a></div><div class="ttdeci">Iterator Prepend(const Item &amp;value) override</div><div class="ttdoc">Inserts an element at the beginning of the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00419">LinkedList.h:419</a></div></div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00522">522</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  522</span>                                                                              {</div>
+<div class="line"><span class="lineno">  523</span>            <span class="keyword">auto</span>* before_item = at.m_item;</div>
+<div class="line"><span class="lineno">  524</span> </div>
+<div class="line"><span class="lineno">  525</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> == before_item) {</div>
+<div class="line"><span class="lineno">  526</span>                <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#afe7fea202d4279d37e470e449841dce9">Prepend</a>(value);</div>
+<div class="line"><span class="lineno">  527</span>            }</div>
+<div class="line"><span class="lineno">  528</span> </div>
+<div class="line"><span class="lineno">  529</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Create</a>(value);</div>
+<div class="line"><span class="lineno">  530</span> </div>
+<div class="line"><span class="lineno">  531</span>            <span class="keywordflow">if</span> (!it) {</div>
+<div class="line"><span class="lineno">  532</span>                <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  533</span>            }</div>
+<div class="line"><span class="lineno">  534</span> </div>
+<div class="line"><span class="lineno">  535</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
+<div class="line"><span class="lineno">  536</span> </div>
+<div class="line"><span class="lineno">  537</span>            item-&gt;prev = before_item-&gt;prev;</div>
+<div class="line"><span class="lineno">  538</span>            item-&gt;next = before_item;</div>
+<div class="line"><span class="lineno">  539</span> </div>
+<div class="line"><span class="lineno">  540</span>            before_item-&gt;prev-&gt;next = item;</div>
+<div class="line"><span class="lineno">  541</span>            before_item-&gt;prev = item;</div>
+<div class="line"><span class="lineno">  542</span> </div>
+<div class="line"><span class="lineno">  543</span>            <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  544</span>        }</div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_afe7fea202d4279d37e470e449841dce9"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#afe7fea202d4279d37e470e449841dce9">Stacky::BasicLinkedList::Prepend</a></div><div class="ttdeci">Iterator Prepend(const Item &amp;value) override</div><div class="ttdoc">Inserts an element at the beginning of the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00420">LinkedList.h:420</a></div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00706">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, and <a class="el" href="LinkedList_8h_source.html#l00419">Stacky::BasicLinkedList&lt; Item &gt;::Prepend()</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00707">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>, and <a class="el" href="LinkedList_8h_source.html#l00420">Stacky::BasicLinkedList&lt; Item &gt;::Prepend()</a>.</p>
 
 </div>
 </div>
@@ -1134,26 +1134,26 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#aa93db921cec4f8c926bdfa9e5d19cc15">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00419">419</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  419</span>                                                     {</div>
-<div class="line"><span class="lineno">  420</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Create</a>(value);</div>
-<div class="line"><span class="lineno">  421</span> </div>
-<div class="line"><span class="lineno">  422</span>            <span class="keywordflow">if</span> (!it || <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5">Initialize</a>(it)) {</div>
-<div class="line"><span class="lineno">  423</span>                <span class="keywordflow">return</span> it;</div>
-<div class="line"><span class="lineno">  424</span>            }</div>
-<div class="line"><span class="lineno">  425</span> </div>
-<div class="line"><span class="lineno">  426</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
-<div class="line"><span class="lineno">  427</span> </div>
-<div class="line"><span class="lineno">  428</span>            item-&gt;next = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>;</div>
-<div class="line"><span class="lineno">  429</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>-&gt;prev = item;</div>
-<div class="line"><span class="lineno">  430</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = item;</div>
-<div class="line"><span class="lineno">  431</span> </div>
-<div class="line"><span class="lineno">  432</span>            <span class="keywordflow">return</span> it;</div>
-<div class="line"><span class="lineno">  433</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00420">420</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  420</span>                                                     {</div>
+<div class="line"><span class="lineno">  421</span>            <span class="keyword">auto</span> it = <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a28bc76bb6aa4afc0f406a780d46f8a24">Create</a>(value);</div>
+<div class="line"><span class="lineno">  422</span> </div>
+<div class="line"><span class="lineno">  423</span>            <span class="keywordflow">if</span> (!it || <a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a7c78ead1895211d2d801c1067cb009c5">Initialize</a>(it)) {</div>
+<div class="line"><span class="lineno">  424</span>                <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  425</span>            }</div>
+<div class="line"><span class="lineno">  426</span> </div>
+<div class="line"><span class="lineno">  427</span>            <span class="keyword">auto</span>* item = it.m_item;</div>
+<div class="line"><span class="lineno">  428</span> </div>
+<div class="line"><span class="lineno">  429</span>            item-&gt;next = <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>;</div>
+<div class="line"><span class="lineno">  430</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a>-&gt;prev = item;</div>
+<div class="line"><span class="lineno">  431</span>            <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a2d46ece74086fd58dc7988aa60cbbacf">m_head</a> = item;</div>
+<div class="line"><span class="lineno">  432</span> </div>
+<div class="line"><span class="lineno">  433</span>            <span class="keywordflow">return</span> it;</div>
+<div class="line"><span class="lineno">  434</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00706">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, <a class="el" href="LinkedList_8h_source.html#l00728">Stacky::BasicLinkedList&lt; Item &gt;::Initialize()</a>, and <a class="el" href="LinkedList_8h_source.html#l00689">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00707">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, <a class="el" href="LinkedList_8h_source.html#l00729">Stacky::BasicLinkedList&lt; Item &gt;::Initialize()</a>, and <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_head</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00521">Stacky::BasicLinkedList&lt; Item &gt;::InsertBefore()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00522">Stacky::BasicLinkedList&lt; Item &gt;::InsertBefore()</a>.</p>
 
 </div>
 </div>
@@ -1187,12 +1187,12 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#aefc36ed24ba0b5993fc719b521506e53">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00359">359</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  359</span>                                 {</div>
-<div class="line"><span class="lineno">  360</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>;</div>
-<div class="line"><span class="lineno">  361</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00360">360</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  360</span>                                 {</div>
+<div class="line"><span class="lineno">  361</span>            <span class="keywordflow">return</span> <a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#ad7552686be379680d508ee915327533c">m_size</a>;</div>
+<div class="line"><span class="lineno">  362</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00692">Stacky::BasicLinkedList&lt; Item &gt;::m_size</a>.</p>
 
 </div>
 </div>
@@ -1226,14 +1226,14 @@ template&lt;class Item &gt; </div>
 
 <p>Implements <a class="el" href="structStacky_1_1ILinkedList.html#ad828555713ce44e56fb8d2d138c91289">Stacky::ILinkedList&lt; Item &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00379">379</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  379</span>                                 {</div>
-<div class="line"><span class="lineno">  380</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>);</div>
-<div class="line"><span class="lineno">  381</span>        }</div>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00380">380</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  380</span>                                 {</div>
+<div class="line"><span class="lineno">  381</span>            <span class="keywordflow">return</span> <a class="code hl_typedef" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a>(<a class="code hl_variable" href="classStacky_1_1BasicLinkedList.html#a57afaa1981d1592b2f5836d96bf340a7">m_tail</a>);</div>
+<div class="line"><span class="lineno">  382</span>        }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00690">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00691">Stacky::BasicLinkedList&lt; Item &gt;::m_tail</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00587">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00588">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>.</p>
 
 </div>
 </div>
@@ -1260,7 +1260,7 @@ template&lt;class Item &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00348">348</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00349">349</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
 </div>
 </div>
@@ -1289,9 +1289,9 @@ template&lt;class Item &gt; </div>
 
 <p>Pointer to the first node. </p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00689">689</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00690">690</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00393">Stacky::BasicLinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00620">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, <a class="el" href="LinkedList_8h_source.html#l00652">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>, <a class="el" href="LinkedList_8h_source.html#l00558">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00587">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, <a class="el" href="LinkedList_8h_source.html#l00369">Stacky::BasicLinkedList&lt; Item &gt;::Head()</a>, <a class="el" href="LinkedList_8h_source.html#l00728">Stacky::BasicLinkedList&lt; Item &gt;::Initialize()</a>, <a class="el" href="LinkedList_8h_source.html#l00521">Stacky::BasicLinkedList&lt; Item &gt;::InsertBefore()</a>, and <a class="el" href="LinkedList_8h_source.html#l00419">Stacky::BasicLinkedList&lt; Item &gt;::Prepend()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00394">Stacky::BasicLinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00621">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, <a class="el" href="LinkedList_8h_source.html#l00653">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>, <a class="el" href="LinkedList_8h_source.html#l00559">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00588">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, <a class="el" href="LinkedList_8h_source.html#l00370">Stacky::BasicLinkedList&lt; Item &gt;::Head()</a>, <a class="el" href="LinkedList_8h_source.html#l00729">Stacky::BasicLinkedList&lt; Item &gt;::Initialize()</a>, <a class="el" href="LinkedList_8h_source.html#l00522">Stacky::BasicLinkedList&lt; Item &gt;::InsertBefore()</a>, and <a class="el" href="LinkedList_8h_source.html#l00420">Stacky::BasicLinkedList&lt; Item &gt;::Prepend()</a>.</p>
 
 </div>
 </div>
@@ -1319,9 +1319,9 @@ template&lt;class Item &gt; </div>
 
 <p>Number of elements in the list. </p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00691">691</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00692">692</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00393">Stacky::BasicLinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00706">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, <a class="el" href="LinkedList_8h_source.html#l00751">Stacky::BasicLinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00558">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00587">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, and <a class="el" href="LinkedList_8h_source.html#l00359">Stacky::BasicLinkedList&lt; Item &gt;::Size()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00394">Stacky::BasicLinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00707">Stacky::BasicLinkedList&lt; Item &gt;::Create()</a>, <a class="el" href="LinkedList_8h_source.html#l00752">Stacky::BasicLinkedList&lt; Item &gt;::Delete()</a>, <a class="el" href="LinkedList_8h_source.html#l00559">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00588">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, and <a class="el" href="LinkedList_8h_source.html#l00360">Stacky::BasicLinkedList&lt; Item &gt;::Size()</a>.</p>
 
 </div>
 </div>
@@ -1349,9 +1349,9 @@ template&lt;class Item &gt; </div>
 
 <p>Pointer to the last node. </p>
 
-<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00690">690</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00691">691</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00445">Stacky::BasicLinkedList&lt; Item &gt;::Append()</a>, <a class="el" href="LinkedList_8h_source.html#l00393">Stacky::BasicLinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00620">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, <a class="el" href="LinkedList_8h_source.html#l00652">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>, <a class="el" href="LinkedList_8h_source.html#l00558">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00587">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, <a class="el" href="LinkedList_8h_source.html#l00728">Stacky::BasicLinkedList&lt; Item &gt;::Initialize()</a>, <a class="el" href="LinkedList_8h_source.html#l00479">Stacky::BasicLinkedList&lt; Item &gt;::InsertAfter()</a>, and <a class="el" href="LinkedList_8h_source.html#l00379">Stacky::BasicLinkedList&lt; Item &gt;::Tail()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="LinkedList_8h_source.html#l00446">Stacky::BasicLinkedList&lt; Item &gt;::Append()</a>, <a class="el" href="LinkedList_8h_source.html#l00394">Stacky::BasicLinkedList&lt; Item &gt;::Clear()</a>, <a class="el" href="LinkedList_8h_source.html#l00621">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndNext()</a>, <a class="el" href="LinkedList_8h_source.html#l00653">Stacky::BasicLinkedList&lt; Item &gt;::DeleteAndPrev()</a>, <a class="el" href="LinkedList_8h_source.html#l00559">Stacky::BasicLinkedList&lt; Item &gt;::DeleteHead()</a>, <a class="el" href="LinkedList_8h_source.html#l00588">Stacky::BasicLinkedList&lt; Item &gt;::DeleteTail()</a>, <a class="el" href="LinkedList_8h_source.html#l00729">Stacky::BasicLinkedList&lt; Item &gt;::Initialize()</a>, <a class="el" href="LinkedList_8h_source.html#l00480">Stacky::BasicLinkedList&lt; Item &gt;::InsertAfter()</a>, and <a class="el" href="LinkedList_8h_source.html#l00380">Stacky::BasicLinkedList&lt; Item &gt;::Tail()</a>.</p>
 
 </div>
 </div>

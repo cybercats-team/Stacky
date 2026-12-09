@@ -1,4 +1,4 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$structStacky_1_1IArrayView.html" title="Fixed&#45;capacity static array container." alt="" coords="5,5,148,50"/>
-<area shape="rect" id="node2" href="$classStacky_1_1ArrayView.html" title="Fixed&#45;capacity circular array container." alt="" coords="196,5,345,50"/>
+<area shape="rect" id="node1" href="$structStacky_1_1IHashMap.html" title="Interface for a hash map." alt="" coords="5,5,185,50"/>
+<area shape="rect" id="node2" href="$classStacky_1_1HashMap.html" title="Fixed&#45;bucket hash map implementation." alt="" coords="233,5,408,50"/>
 </map>

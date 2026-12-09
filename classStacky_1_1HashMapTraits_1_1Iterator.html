@@ -76,6 +76,7 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="#friends">Friends</a> &#124;
 <a href="classStacky_1_1HashMapTraits_1_1Iterator-members.html">List of all members</a>  </div>
@@ -83,48 +84,183 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
+<p><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> for traversing hash map entries.  
+ <a href="classStacky_1_1HashMapTraits_1_1Iterator.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="HashMap_8h_source.html">HashMap.h</a>&gt;</code></p>
 <div class="dynheader">
 Collaboration diagram for Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator:</div>
 <div class="dyncontent">
 <div class="center"><img src="classStacky_1_1HashMapTraits_1_1Iterator__coll__graph.png" border="0" usemap="#aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1Iterator_coll__map" alt="Collaboration graph"/></div>
 <map name="aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1Iterator_coll__map" id="aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1Iterator_coll__map">
-<area shape="rect" title=" " alt="" coords="78,1223,271,1359"/>
-<area shape="rect" href="structStacky_1_1IArray.html" title=" " alt="" coords="5,513,234,1158"/>
-<area shape="rect" href="classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="258,513,493,1158"/>
-<area shape="rect" href="structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="255,5,496,464"/>
+<area shape="rect" title="Iterator for traversing hash map entries." alt="" coords="27,1628,266,1899"/>
+<area shape="rect" href="classStacky_1_1HashMapTraits_1_1BucketList.html" title="Linked list used to store elements within a bucket." alt="" coords="259,1223,453,1563"/>
+<area shape="rect" href="classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="8,513,243,1158"/>
+<area shape="rect" href="structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="5,5,246,464"/>
+<area shape="rect" href="structStacky_1_1IStackAlloc.html" title=" " alt="" coords="267,734,496,937"/>
 </map>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:abc9d6e68ef898251164aa5da52c8337f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#abc9d6e68ef898251164aa5da52c8337f">operator bool</a> ()</td></tr>
-<tr class="separator:abc9d6e68ef898251164aa5da52c8337f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab450fdaf611a82259dccb7192161f788"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ab450fdaf611a82259dccb7192161f788">Iterator</a> ()=default</td></tr>
+<tr class="memdesc:ab450fdaf611a82259dccb7192161f788"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an invalid iterator.  <br /></td></tr>
+<tr class="separator:ab450fdaf611a82259dccb7192161f788"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3a174a5ffc6dbe48b52f1fc230b7885"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ae3a174a5ffc6dbe48b52f1fc230b7885">operator bool</a> () const</td></tr>
+<tr class="memdesc:ae3a174a5ffc6dbe48b52f1fc230b7885"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the iterator references a valid entry.  <br /></td></tr>
+<tr class="separator:ae3a174a5ffc6dbe48b52f1fc230b7885"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a61e472584a9877d459e998599447f511"><td class="memItemLeft" align="right" valign="top">const Key &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a61e472584a9877d459e998599447f511">GetKey</a> ()</td></tr>
+<tr class="memdesc:a61e472584a9877d459e998599447f511"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the key of the current entry.  <br /></td></tr>
 <tr class="separator:a61e472584a9877d459e998599447f511"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab2936d632424f58a6042e65349dacf68"><td class="memItemLeft" align="right" valign="top">Value &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ab2936d632424f58a6042e65349dacf68">GetValue</a> ()</td></tr>
+<tr class="memdesc:ab2936d632424f58a6042e65349dacf68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the value of the current entry.  <br /></td></tr>
 <tr class="separator:ab2936d632424f58a6042e65349dacf68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2591cee530a5d7bfdb18514ec444eec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html">Iterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ae2591cee530a5d7bfdb18514ec444eec">Next</a> ()</td></tr>
+<tr class="memdesc:ae2591cee530a5d7bfdb18514ec444eec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advances the iterator to the next hash map entry.  <br /></td></tr>
+<tr class="separator:ae2591cee530a5d7bfdb18514ec444eec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:aba84a23a1dc209e2ac2a75755eeff5ed"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#aba84a23a1dc209e2ac2a75755eeff5ed">Iterator</a> (<a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> *buckets, <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> buckets_count, <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> index, typename <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a903961704fad36a35adb03d739c26616">BucketList::Iterator</a> item)</td></tr>
+<tr class="memdesc:aba84a23a1dc209e2ac2a75755eeff5ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an iterator for a specific bucket entry.  <br /></td></tr>
+<tr class="separator:aba84a23a1dc209e2ac2a75755eeff5ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a5d48a6a1fa75497d8bf5623840f4982a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structStacky_1_1IArray.html">IArray</a>&lt; <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a5d48a6a1fa75497d8bf5623840f4982a">m_buckets</a> = nullptr</td></tr>
-<tr class="separator:a5d48a6a1fa75497d8bf5623840f4982a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73a82c99d58689b9a041c6500969bd29"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a73a82c99d58689b9a041c6500969bd29">m_buckets</a> = nullptr</td></tr>
+<tr class="memdesc:a73a82c99d58689b9a041c6500969bd29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer to the bucket array.  <br /></td></tr>
+<tr class="separator:a73a82c99d58689b9a041c6500969bd29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9111a25fcc17e08870ed9b1ab23429f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a9111a25fcc17e08870ed9b1ab23429f8">m_buckets_count</a> = 0</td></tr>
+<tr class="memdesc:a9111a25fcc17e08870ed9b1ab23429f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number of buckets.  <br /></td></tr>
+<tr class="separator:a9111a25fcc17e08870ed9b1ab23429f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad679b8149ab8acca75653089143a29af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ad679b8149ab8acca75653089143a29af">m_bucket_index</a> = 0</td></tr>
+<tr class="memdesc:ad679b8149ab8acca75653089143a29af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index of the current bucket.  <br /></td></tr>
 <tr class="separator:ad679b8149ab8acca75653089143a29af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a266e600498d5421a4e0883e88882e2a9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a903961704fad36a35adb03d739c26616">BucketList::Iterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a266e600498d5421a4e0883e88882e2a9">m_bucket_item</a> {}</td></tr>
+<tr class="memdesc:a266e600498d5421a4e0883e88882e2a9"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> to the current bucket entry.  <br /></td></tr>
 <tr class="separator:a266e600498d5421a4e0883e88882e2a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
-<tr class="memitem:abc6c32b5efc6d14fe90f0388ccd9fcb6"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </td></tr>
-<tr class="memitem:abc6c32b5efc6d14fe90f0388ccd9fcb6"><td class="memTemplItemLeft" align="right" valign="top">class&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#abc6c32b5efc6d14fe90f0388ccd9fcb6">HashMap&lt; Key, Value, Capacity &gt;</a></td></tr>
-<tr class="separator:abc6c32b5efc6d14fe90f0388ccd9fcb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a94990e0a2af4a345a060301a2bb410"><td class="memTemplParams" colspan="2">template&lt;class K , class V , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> N&gt; </td></tr>
+<tr class="memitem:a9a94990e0a2af4a345a060301a2bb410"><td class="memTemplItemLeft" align="right" valign="top">class&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a9a94990e0a2af4a345a060301a2bb410">HashMap</a></td></tr>
+<tr class="separator:a9a94990e0a2af4a345a060301a2bb410"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48453f9d7c28502e63fd76328e8e190c"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a48453f9d7c28502e63fd76328e8e190c">::HashMap_Fixtures</a></td></tr>
+<tr class="separator:a48453f9d7c28502e63fd76328e8e190c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;class Key, class Value&gt;<br />
-class Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator</div>
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00038">38</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
-</div><h2 class="groupheader">Member Function Documentation</h2>
+class Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator</div><p><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> for traversing hash map entries. </p>
+<p>Maintains the current bucket and linked-list iterator, allowing traversal across bucket boundaries.</p>
+<p>Empty buckets are skipped automatically.</p>
+<p>An invalid iterator is represented by a null bucket pointer or an invalid bucket list iterator.</p>
+<dl class="section note"><dt>Note</dt><dd>An iterator becomes invalid when its referenced entry is erased, the hash map is cleared, or the hash map is destroyed. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00183">183</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="ab450fdaf611a82259dccb7192161f788" name="ab450fdaf611a82259dccb7192161f788"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab450fdaf611a82259dccb7192161f788">&#9670;&#160;</a></span>Iterator() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::Iterator::Iterator </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs an invalid iterator. </p>
+
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00246">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::Next()</a>.</p>
+
+</div>
+</div>
+<a id="aba84a23a1dc209e2ac2a75755eeff5ed" name="aba84a23a1dc209e2ac2a75755eeff5ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba84a23a1dc209e2ac2a75755eeff5ed">&#9670;&#160;</a></span>Iterator() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::Iterator::Iterator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> *&#160;</td>
+          <td class="paramname"><em>buckets</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td>
+          <td class="paramname"><em>buckets_count</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td>
+          <td class="paramname"><em>index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">typename <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a903961704fad36a35adb03d739c26616">BucketList::Iterator</a>&#160;</td>
+          <td class="paramname"><em>item</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">explicit</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs an iterator for a specific bucket entry. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">buckets</td><td>Pointer to the hash map bucket array. </td></tr>
+    <tr><td class="paramname">buckets_count</td><td>Number of buckets in the array. </td></tr>
+    <tr><td class="paramname">index</td><td>Index of the current bucket. </td></tr>
+    <tr><td class="paramname">item</td><td><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> referencing the current bucket entry. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00293">293</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  299</span>                : <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a73a82c99d58689b9a041c6500969bd29">m_buckets</a>(buckets),</div>
+<div class="line"><span class="lineno">  300</span>                <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a9111a25fcc17e08870ed9b1ab23429f8">m_buckets_count</a>(buckets_count),</div>
+<div class="line"><span class="lineno">  301</span>                <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ad679b8149ab8acca75653089143a29af">m_bucket_index</a>(index),</div>
+<div class="line"><span class="lineno">  302</span>                <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a266e600498d5421a4e0883e88882e2a9">m_bucket_item</a>(item) {}</div>
+<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1Iterator_html_a266e600498d5421a4e0883e88882e2a9"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1Iterator.html#a266e600498d5421a4e0883e88882e2a9">Stacky::HashMapTraits::Iterator::m_bucket_item</a></div><div class="ttdeci">BucketList::Iterator m_bucket_item</div><div class="ttdoc">Iterator to the current bucket entry.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00307">HashMap.h:307</a></div></div>
+<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1Iterator_html_a73a82c99d58689b9a041c6500969bd29"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1Iterator.html#a73a82c99d58689b9a041c6500969bd29">Stacky::HashMapTraits::Iterator::m_buckets</a></div><div class="ttdeci">BucketList * m_buckets</div><div class="ttdoc">Pointer to the bucket array.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00304">HashMap.h:304</a></div></div>
+<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1Iterator_html_a9111a25fcc17e08870ed9b1ab23429f8"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1Iterator.html#a9111a25fcc17e08870ed9b1ab23429f8">Stacky::HashMapTraits::Iterator::m_buckets_count</a></div><div class="ttdeci">uint16_t m_buckets_count</div><div class="ttdoc">Number of buckets.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00305">HashMap.h:305</a></div></div>
+<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1Iterator_html_ad679b8149ab8acca75653089143a29af"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1Iterator.html#ad679b8149ab8acca75653089143a29af">Stacky::HashMapTraits::Iterator::m_bucket_index</a></div><div class="ttdeci">uint16_t m_bucket_index</div><div class="ttdoc">Index of the current bucket.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00306">HashMap.h:306</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
 <a id="a61e472584a9877d459e998599447f511" name="a61e472584a9877d459e998599447f511"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a61e472584a9877d459e998599447f511">&#9670;&#160;</a></span>GetKey()</h2>
 
@@ -150,14 +286,15 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00045">45</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   45</span>                                {</div>
-<div class="line"><span class="lineno">   46</span>                <span class="keywordflow">return</span> <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a266e600498d5421a4e0883e88882e2a9">m_bucket_item</a>-&gt;Key;</div>
-<div class="line"><span class="lineno">   47</span>            }</div>
-<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1Iterator_html_a266e600498d5421a4e0883e88882e2a9"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1Iterator.html#a266e600498d5421a4e0883e88882e2a9">Stacky::HashMapTraits::Iterator::m_bucket_item</a></div><div class="ttdeci">BucketList::Iterator m_bucket_item</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00055">HashMap.h:55</a></div></div>
-</div><!-- fragment -->
-<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00055">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_bucket_item</a>.</p>
+<p>Gets the key of the current entry. </p>
+<dl class="section return"><dt>Returns</dt><dd>Constant reference to the current entry's key.</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>The iterator must be valid. </dd></dl>
 
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00211">211</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  211</span>                                {</div>
+<div class="line"><span class="lineno">  212</span>                <span class="keywordflow">return</span> (*m_bucket_item).key;</div>
+<div class="line"><span class="lineno">  213</span>            }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="ab2936d632424f58a6042e65349dacf68" name="ab2936d632424f58a6042e65349dacf68"></a>
@@ -185,17 +322,96 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00049">49</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   49</span>                              {</div>
-<div class="line"><span class="lineno">   50</span>                <span class="keywordflow">return</span> <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a266e600498d5421a4e0883e88882e2a9">m_bucket_item</a>-&gt;Value;</div>
-<div class="line"><span class="lineno">   51</span>            }</div>
+<p>Gets the value of the current entry. </p>
+<dl class="section return"><dt>Returns</dt><dd>Reference to the current entry's value.</dd></dl>
+<dl class="section pre"><dt>Precondition</dt><dd>The iterator must be valid.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>The returned reference allows modification of the stored value. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00225">225</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  225</span>                              {</div>
+<div class="line"><span class="lineno">  226</span>                <span class="keywordflow">return</span> (*m_bucket_item).value;</div>
+<div class="line"><span class="lineno">  227</span>            }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00055">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_bucket_item</a>.</p>
+</div>
+</div>
+<a id="ae2591cee530a5d7bfdb18514ec444eec" name="ae2591cee530a5d7bfdb18514ec444eec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2591cee530a5d7bfdb18514ec444eec">&#9670;&#160;</a></span>Next()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html">Iterator</a> <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::Iterator::Next </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Advances the iterator to the next hash map entry. </p>
+<p>First attempts to advance within the current bucket. If the current bucket has no more entries, searches subsequent buckets until a nonempty bucket is found.</p>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> pointing to the next entry, or an invalid iterator if the current entry is invalid or no subsequent entry exists.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Empty buckets are skipped automatically.</dd></dl>
+<p>@complexity O(1) when the next entry is in the current bucket; O(Capacity) in the worst case when searching subsequent buckets. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00246">246</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  246</span>                            {</div>
+<div class="line"><span class="lineno">  247</span>                <span class="keywordflow">if</span> (!*<span class="keyword">this</span>) {</div>
+<div class="line"><span class="lineno">  248</span>                    <span class="keywordflow">return</span> {};</div>
+<div class="line"><span class="lineno">  249</span>                }</div>
+<div class="line"><span class="lineno">  250</span> </div>
+<div class="line"><span class="lineno">  251</span>                <span class="keyword">auto</span> next = <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a266e600498d5421a4e0883e88882e2a9">m_bucket_item</a>.Next();</div>
+<div class="line"><span class="lineno">  252</span> </div>
+<div class="line"><span class="lineno">  253</span>                <span class="keywordflow">if</span> (next) {</div>
+<div class="line"><span class="lineno">  254</span>                    <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ab450fdaf611a82259dccb7192161f788">Iterator</a>(</div>
+<div class="line"><span class="lineno">  255</span>                        <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a73a82c99d58689b9a041c6500969bd29">m_buckets</a>,</div>
+<div class="line"><span class="lineno">  256</span>                        <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a9111a25fcc17e08870ed9b1ab23429f8">m_buckets_count</a>,</div>
+<div class="line"><span class="lineno">  257</span>                        <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ad679b8149ab8acca75653089143a29af">m_bucket_index</a>,</div>
+<div class="line"><span class="lineno">  258</span>                        next</div>
+<div class="line"><span class="lineno">  259</span>                    );</div>
+<div class="line"><span class="lineno">  260</span>                }</div>
+<div class="line"><span class="lineno">  261</span> </div>
+<div class="line"><span class="lineno">  262</span>                <span class="keywordflow">for</span> (<a class="code hl_typedef" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> index =</div>
+<div class="line"><span class="lineno">  263</span>                    <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a><span class="keyword">&gt;</span>(<a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ad679b8149ab8acca75653089143a29af">m_bucket_index</a> + 1);</div>
+<div class="line"><span class="lineno">  264</span>                    index &lt; <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a9111a25fcc17e08870ed9b1ab23429f8">m_buckets_count</a>;</div>
+<div class="line"><span class="lineno">  265</span>                    ++index</div>
+<div class="line"><span class="lineno">  266</span>                    ) {</div>
+<div class="line"><span class="lineno">  267</span> </div>
+<div class="line"><span class="lineno">  268</span>                    <span class="keyword">auto</span> head = <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a73a82c99d58689b9a041c6500969bd29">m_buckets</a>[index].<a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7">Head</a>();</div>
+<div class="line"><span class="lineno">  269</span> </div>
+<div class="line"><span class="lineno">  270</span>                    <span class="keywordflow">if</span> (head) {</div>
+<div class="line"><span class="lineno">  271</span>                        <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ab450fdaf611a82259dccb7192161f788">Iterator</a>(</div>
+<div class="line"><span class="lineno">  272</span>                            <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a73a82c99d58689b9a041c6500969bd29">m_buckets</a>,</div>
+<div class="line"><span class="lineno">  273</span>                            <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a9111a25fcc17e08870ed9b1ab23429f8">m_buckets_count</a>,</div>
+<div class="line"><span class="lineno">  274</span>                            index,</div>
+<div class="line"><span class="lineno">  275</span>                            head</div>
+<div class="line"><span class="lineno">  276</span>                        );</div>
+<div class="line"><span class="lineno">  277</span>                    }</div>
+<div class="line"><span class="lineno">  278</span>                }</div>
+<div class="line"><span class="lineno">  279</span> </div>
+<div class="line"><span class="lineno">  280</span>                <span class="keywordflow">return</span> {};</div>
+<div class="line"><span class="lineno">  281</span>            }</div>
+<div class="ttc" id="aStdInt_8h_html_a64be82add362de7c99ce6671d7f4f0a6"><div class="ttname"><a href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a></div><div class="ttdeci">unsigned short uint16_t</div><div class="ttdef"><b>Definition:</b> <a href="StdInt_8h_source.html#l00028">StdInt.h:28</a></div></div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#a8f5cb3e93fb0f56b4c8b7fdc2c11f6f7">Stacky::BasicLinkedList::Head</a></div><div class="ttdeci">Iterator Head() override</div><div class="ttdoc">Gets an iterator to the first element.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00370">LinkedList.h:370</a></div></div>
+<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1Iterator_html_ab450fdaf611a82259dccb7192161f788"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1Iterator.html#ab450fdaf611a82259dccb7192161f788">Stacky::HashMapTraits::Iterator::Iterator</a></div><div class="ttdeci">Iterator()=default</div><div class="ttdoc">Constructs an invalid iterator.</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00370">Stacky::BasicLinkedList&lt; Item &gt;::Head()</a>, <a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html#ab450fdaf611a82259dccb7192161f788">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::Iterator()</a>, <a class="el" href="HashMap_8h_source.html#l00306">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_bucket_index</a>, <a class="el" href="HashMap_8h_source.html#l00307">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_bucket_item</a>, <a class="el" href="HashMap_8h_source.html#l00304">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_buckets</a>, and <a class="el" href="HashMap_8h_source.html#l00305">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_buckets_count</a>.</p>
 
 </div>
 </div>
-<a id="abc9d6e68ef898251164aa5da52c8337f" name="abc9d6e68ef898251164aa5da52c8337f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc9d6e68ef898251164aa5da52c8337f">&#9670;&#160;</a></span>operator bool()</h2>
+<a id="ae3a174a5ffc6dbe48b52f1fc230b7885" name="ae3a174a5ffc6dbe48b52f1fc230b7885"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3a174a5ffc6dbe48b52f1fc230b7885">&#9670;&#160;</a></span>operator bool()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -209,7 +425,7 @@ template&lt;class Key , class Value &gt; </div>
           <td class="memname"><a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::Iterator::operator bool </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
-          <td></td>
+          <td> const</td>
         </tr>
       </table>
   </td>
@@ -219,32 +435,33 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00041">41</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   41</span>                            {</div>
-<div class="line"><span class="lineno">   42</span>                <span class="keywordflow">return</span> <span class="keyword">nullptr</span> != m_item &amp;&amp; <span class="keyword">nullptr</span> != <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a5d48a6a1fa75497d8bf5623840f4982a">m_buckets</a>;</div>
-<div class="line"><span class="lineno">   43</span>            }</div>
-<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1Iterator_html_a5d48a6a1fa75497d8bf5623840f4982a"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1Iterator.html#a5d48a6a1fa75497d8bf5623840f4982a">Stacky::HashMapTraits::Iterator::m_buckets</a></div><div class="ttdeci">IArray&lt; BucketList &gt; * m_buckets</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00053">HashMap.h:53</a></div></div>
+<p>Checks whether the iterator references a valid entry. </p>
+<dl class="section return"><dt>Returns</dt><dd>true if the iterator references a valid entry; false otherwise. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00199">199</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  199</span>                                  {</div>
+<div class="line"><span class="lineno">  200</span>                <span class="keywordflow">return</span> <span class="keyword">nullptr</span> != <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a73a82c99d58689b9a041c6500969bd29">m_buckets</a> &amp;&amp;</div>
+<div class="line"><span class="lineno">  201</span>                    <span class="keyword">static_cast&lt;</span><span class="keywordtype">bool</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1Iterator.html#a266e600498d5421a4e0883e88882e2a9">m_bucket_item</a>);</div>
+<div class="line"><span class="lineno">  202</span>            }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00053">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_buckets</a>.</p>
+<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00307">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_bucket_item</a>, and <a class="el" href="HashMap_8h_source.html#l00304">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::m_buckets</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Friends And Related Function Documentation</h2>
-<a id="abc6c32b5efc6d14fe90f0388ccd9fcb6" name="abc6c32b5efc6d14fe90f0388ccd9fcb6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc6c32b5efc6d14fe90f0388ccd9fcb6">&#9670;&#160;</a></span>HashMap&lt; Key, Value, Capacity &gt;</h2>
+<a id="a48453f9d7c28502e63fd76328e8e190c" name="a48453f9d7c28502e63fd76328e8e190c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48453f9d7c28502e63fd76328e8e190c">&#9670;&#160;</a></span>::HashMap_Fixtures</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
 template&lt;class Key , class Value &gt; </div>
-<div class="memtemplate">
-template&lt;<a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">friend class <a class="el" href="classStacky_1_1HashMap.html">HashMap</a>&lt; Key, Value, Capacity &gt;</td>
+          <td class="memname">friend class ::HashMap_Fixtures</td>
         </tr>
       </table>
   </td>
@@ -254,7 +471,35 @@ template&lt;<a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00035">35</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00185">185</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="a9a94990e0a2af4a345a060301a2bb410" name="a9a94990e0a2af4a345a060301a2bb410"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a94990e0a2af4a345a060301a2bb410">&#9670;&#160;</a></span>HashMap</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<div class="memtemplate">
+template&lt;class K , class V , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> N&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class <a class="el" href="classStacky_1_1HashMap.html">HashMap</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00184">184</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
 
 </div>
 </div>
@@ -281,7 +526,11 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00054">54</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<p>Index of the current bucket. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00306">306</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00246">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::Next()</a>.</p>
 
 </div>
 </div>
@@ -307,14 +556,16 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00055">55</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<p><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> to the current bucket entry. </p>
 
-<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00045">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::GetKey()</a>, and <a class="el" href="HashMap_8h_source.html#l00049">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::GetValue()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00307">307</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00246">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::Next()</a>, and <a class="el" href="HashMap_8h_source.html#l00199">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::operator bool()</a>.</p>
 
 </div>
 </div>
-<a id="a5d48a6a1fa75497d8bf5623840f4982a" name="a5d48a6a1fa75497d8bf5623840f4982a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5d48a6a1fa75497d8bf5623840f4982a">&#9670;&#160;</a></span>m_buckets</h2>
+<a id="a73a82c99d58689b9a041c6500969bd29" name="a73a82c99d58689b9a041c6500969bd29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73a82c99d58689b9a041c6500969bd29">&#9670;&#160;</a></span>m_buckets</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -325,7 +576,7 @@ template&lt;class Key , class Value &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structStacky_1_1IArray.html">IArray</a>&lt;<a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a>&gt;* <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::Iterator::m_buckets = nullptr</td>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a>* <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::Iterator::m_buckets = nullptr</td>
         </tr>
       </table>
   </td>
@@ -335,9 +586,41 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00053">53</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<p>Pointer to the bucket array. </p>
 
-<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00041">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::operator bool()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00304">304</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00246">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::Next()</a>, and <a class="el" href="HashMap_8h_source.html#l00199">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::operator bool()</a>.</p>
+
+</div>
+</div>
+<a id="a9111a25fcc17e08870ed9b1ab23429f8" name="a9111a25fcc17e08870ed9b1ab23429f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9111a25fcc17e08870ed9b1ab23429f8">&#9670;&#160;</a></span>m_buckets_count</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::Iterator::m_buckets_count = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Number of buckets. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00305">305</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00246">Stacky::HashMapTraits&lt; Key, Value &gt;::Iterator::Next()</a>.</p>
 
 </div>
 </div>

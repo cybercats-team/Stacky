@@ -1,6 +1,6 @@
 <map id="Stacky/HashMap.h" name="Stacky/HashMap.h">
-<area shape="rect" id="node1" title=" " alt="" coords="21,5,162,33"/>
-<area shape="rect" id="node2" href="$Array_8h.html" title="Fixed&#45;capacity statically allocated array container." alt="" coords="5,157,72,184"/>
+<area shape="rect" id="node1" title="Statically bucketed hash map implementation." alt="" coords="21,5,162,33"/>
+<area shape="rect" id="node2" href="$Hash_8h.html" title="FNV&#45;1a 32&#45;bit hash implementation." alt="" coords="5,157,72,184"/>
 <area shape="rect" id="node4" href="$LinkedList_8h.html" title="Statically allocated doubly linked list implementation." alt="" coords="92,81,190,109"/>
 <area shape="rect" id="node3" href="$StdInt_8h.html" title=" " alt="" coords="56,232,128,260"/>
 <area shape="rect" id="node5" href="$StackAlloc_8h.html" title="Abstract interface for fixed&#45;capacity static memory allocators." alt="" coords="96,157,197,184"/>

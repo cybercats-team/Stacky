@@ -1,6 +1,6 @@
 <map id="Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList" name="Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList">
-<area shape="rect" id="node1" title=" " alt="" coords="156,1223,351,1376"/>
+<area shape="rect" id="node1" title="Linked list used to store elements within a bucket." alt="" coords="156,1223,351,1563"/>
 <area shape="rect" id="node2" href="$classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="8,513,243,1158"/>
 <area shape="rect" id="node3" href="$structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="5,5,246,464"/>
-<area shape="rect" id="node4" href="$structStacky_1_1IStackAlloc.html" title=" " alt="" coords="267,717,496,954"/>
+<area shape="rect" id="node4" href="$structStacky_1_1IStackAlloc.html" title=" " alt="" coords="267,734,496,937"/>
 </map>

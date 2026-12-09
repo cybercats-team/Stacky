@@ -76,6 +76,7 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#pub-types">Public Types</a> &#124;
+<a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
 <a href="#friends">Friends</a> &#124;
@@ -84,13 +85,16 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
+<p>Linked list used to store elements within a bucket.  
+ <a href="classStacky_1_1HashMapTraits_1_1BucketList.html#details">More...</a></p>
+
 <p><code>#include &lt;<a class="el" href="HashMap_8h_source.html">HashMap.h</a>&gt;</code></p>
 <div class="dynheader">
 Inheritance diagram for Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList:</div>
 <div class="dyncontent">
 <div class="center"><img src="classStacky_1_1HashMapTraits_1_1BucketList__inherit__graph.png" border="0" usemap="#aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1BucketList_inherit__map" alt="Inheritance graph"/></div>
 <map name="aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1BucketList_inherit__map" id="aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1BucketList_inherit__map">
-<area shape="rect" title=" " alt="" coords="28,1205,223,1374"/>
+<area shape="rect" title="Linked list used to store elements within a bucket." alt="" coords="28,1205,223,1561"/>
 <area shape="rect" href="classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="8,512,243,1157"/>
 <area shape="rect" href="structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="5,5,246,464"/>
 </map>
@@ -100,18 +104,20 @@ Collaboration diagram for Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList:
 <div class="dyncontent">
 <div class="center"><img src="classStacky_1_1HashMapTraits_1_1BucketList__coll__graph.png" border="0" usemap="#aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1BucketList_coll__map" alt="Collaboration graph"/></div>
 <map name="aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1BucketList_coll__map" id="aStacky_1_1HashMapTraits_3_01Key_00_01Value_01_4_1_1BucketList_coll__map">
-<area shape="rect" title=" " alt="" coords="156,1223,351,1376"/>
+<area shape="rect" title="Linked list used to store elements within a bucket." alt="" coords="156,1223,351,1563"/>
 <area shape="rect" href="classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="8,513,243,1158"/>
 <area shape="rect" href="structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="5,5,246,464"/>
-<area shape="rect" href="structStacky_1_1IStackAlloc.html" title=" " alt="" coords="267,717,496,954"/>
+<area shape="rect" href="structStacky_1_1IStackAlloc.html" title=" " alt="" coords="267,734,496,937"/>
 </map>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
 <tr class="memitem:a903961704fad36a35adb03d739c26616"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a903961704fad36a35adb03d739c26616">Iterator</a> = typename <a class="el" href="classStacky_1_1BasicLinkedList.html">BasicLinkedList</a>&lt; <a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a> &gt;::Iterator</td></tr>
+<tr class="memdesc:a903961704fad36a35adb03d739c26616"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> for traversing bucket entries.  <br /></td></tr>
 <tr class="separator:a903961704fad36a35adb03d739c26616"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adbd9fddfe764f0fae1b74a0ed5be0203"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">ListItem</a> = typename <a class="el" href="classStacky_1_1BasicLinkedList.html">BasicLinkedList</a>&lt; <a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a> &gt;::ListItem</td></tr>
+<tr class="memdesc:adbd9fddfe764f0fae1b74a0ed5be0203"><td class="mdescLeft">&#160;</td><td class="mdescRight">Linked list node type used to store bucket entries.  <br /></td></tr>
 <tr class="separator:adbd9fddfe764f0fae1b74a0ed5be0203"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_types_classStacky_1_1BasicLinkedList"><td colspan="2" onclick="javascript:toggleInherit('pub_types_classStacky_1_1BasicLinkedList')"><img src="closed.png" alt="-"/>&#160;Public Types inherited from <a class="el" href="classStacky_1_1BasicLinkedList.html">Stacky::BasicLinkedList&lt; BucketItem &gt;</a></td></tr>
 <tr class="memitem:ab64afe686a64c59338f0a559f9daae0a inherit pub_types_classStacky_1_1BasicLinkedList"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1BasicLinkedList.html#ab64afe686a64c59338f0a559f9daae0a">Iterator</a> = typename <a class="el" href="structStacky_1_1ILinkedList.html">ILinkedList</a>&lt; BucketItem &gt;::Iterator</td></tr>
@@ -126,34 +132,26 @@ Public Types</h2></td></tr>
 <tr class="memdesc:a9504df064104627a41ab20a436fdf357 inherit pub_types_structStacky_1_1ILinkedList"><td class="mdescLeft">&#160;</td><td class="mdescRight">Node type used to store linked-list elements.  <br /></td></tr>
 <tr class="separator:a9504df064104627a41ab20a436fdf357 inherit pub_types_structStacky_1_1ILinkedList"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
-Protected Member Functions</h2></td></tr>
-<tr class="memitem:aa0326a762e947e01cc604c9bce0fae4e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#aa0326a762e947e01cc604c9bce0fae4e">Alloc</a> () override</td></tr>
-<tr class="memdesc:aa0326a762e947e01cc604c9bce0fae4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtains storage for a new list node.  <br /></td></tr>
-<tr class="separator:aa0326a762e947e01cc604c9bce0fae4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a704ca498cbc8f62b0cff6ca505590f9a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a704ca498cbc8f62b0cff6ca505590f9a">Free</a> (<a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a> *item_ptr) override</td></tr>
-<tr class="separator:a704ca498cbc8f62b0cff6ca505590f9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pro_methods_classStacky_1_1BasicLinkedList"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classStacky_1_1BasicLinkedList')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classStacky_1_1BasicLinkedList.html">Stacky::BasicLinkedList&lt; BucketItem &gt;</a></td></tr>
-<tr class="memitem:a9aede7273c131fc4520e677dd87ef523 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classStacky_1_1BasicLinkedList.html#aac2b00f3ccbd1f33d344f6558954cb21">ListItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523">Alloc</a> ()=0</td></tr>
-<tr class="memdesc:a9aede7273c131fc4520e677dd87ef523 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtains storage for a new list node.  <br /></td></tr>
-<tr class="separator:a9aede7273c131fc4520e677dd87ef523 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa43d1185ba62ac4919ec05a1074540a2 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a> (<a class="el" href="classStacky_1_1BasicLinkedList.html#aac2b00f3ccbd1f33d344f6558954cb21">ListItem</a> *)=0</td></tr>
-<tr class="memdesc:aa43d1185ba62ac4919ec05a1074540a2 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases a list node back to its allocator.  <br /></td></tr>
-<tr class="separator:aa43d1185ba62ac4919ec05a1074540a2 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
-Private Attributes</h2></td></tr>
-<tr class="memitem:a06df42afd21bdf1ea06cc15ac0b775a5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structStacky_1_1IStackAlloc.html">IStackAlloc</a>&lt; <a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a06df42afd21bdf1ea06cc15ac0b775a5">m_alloc</a> = nullptr</td></tr>
-<tr class="separator:a06df42afd21bdf1ea06cc15ac0b775a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
-Friends</h2></td></tr>
-<tr class="memitem:abc6c32b5efc6d14fe90f0388ccd9fcb6"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </td></tr>
-<tr class="memitem:abc6c32b5efc6d14fe90f0388ccd9fcb6"><td class="memTemplItemLeft" align="right" valign="top">class&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#abc6c32b5efc6d14fe90f0388ccd9fcb6">HashMap&lt; Key, Value, Capacity &gt;</a></td></tr>
-<tr class="separator:abc6c32b5efc6d14fe90f0388ccd9fcb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
-Additional Inherited Members</h2></td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:a1311e9d5330a036d32f7c4853c4690ce"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a1311e9d5330a036d32f7c4853c4690ce">BucketList</a> ()=default</td></tr>
+<tr class="memdesc:a1311e9d5330a036d32f7c4853c4690ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an empty bucket list.  <br /></td></tr>
+<tr class="separator:a1311e9d5330a036d32f7c4853c4690ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af575da022eebbe813a9e186beeff8b99"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#af575da022eebbe813a9e186beeff8b99">~BucketList</a> () override</td></tr>
+<tr class="memdesc:af575da022eebbe813a9e186beeff8b99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys the bucket list.  <br /></td></tr>
+<tr class="separator:af575da022eebbe813a9e186beeff8b99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f6b35a7a0159711addc87a3096e872e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a9f6b35a7a0159711addc87a3096e872e">BucketList</a> (const <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a9f6b35a7a0159711addc87a3096e872e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy construction is disabled.  <br /></td></tr>
+<tr class="separator:a9f6b35a7a0159711addc87a3096e872e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a57c563afb0f551e58b7fdb1be93c9f9f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a57c563afb0f551e58b7fdb1be93c9f9f">operator=</a> (const <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;)=delete</td></tr>
+<tr class="memdesc:a57c563afb0f551e58b7fdb1be93c9f9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy assignment is disabled.  <br /></td></tr>
+<tr class="separator:a57c563afb0f551e58b7fdb1be93c9f9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08ce47721b5a58a3bdd64f80a00bda98"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a08ce47721b5a58a3bdd64f80a00bda98">BucketList</a> (<a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;&amp;)=delete</td></tr>
+<tr class="memdesc:a08ce47721b5a58a3bdd64f80a00bda98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move construction is disabled.  <br /></td></tr>
+<tr class="separator:a08ce47721b5a58a3bdd64f80a00bda98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abfbd8ae1d81efae527551cf674473c19"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#abfbd8ae1d81efae527551cf674473c19">operator=</a> (<a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;&amp;)=delete</td></tr>
+<tr class="memdesc:abfbd8ae1d81efae527551cf674473c19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move assignment is disabled.  <br /></td></tr>
+<tr class="separator:abfbd8ae1d81efae527551cf674473c19"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classStacky_1_1BasicLinkedList"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classStacky_1_1BasicLinkedList')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classStacky_1_1BasicLinkedList.html">Stacky::BasicLinkedList&lt; BucketItem &gt;</a></td></tr>
 <tr class="memitem:a7515e4568364c739b573516c3756710a inherit pub_methods_classStacky_1_1BasicLinkedList"><td class="memItemLeft" align="right" valign="top"><a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1BasicLinkedList.html#a7515e4568364c739b573516c3756710a">Size</a> () override</td></tr>
 <tr class="memdesc:a7515e4568364c739b573516c3756710a inherit pub_methods_classStacky_1_1BasicLinkedList"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of elements currently stored in the list.  <br /></td></tr>
@@ -231,11 +229,45 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a37726e69b49e945e891204264148ea2a inherit pub_methods_structStacky_1_1ILinkedList"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structStacky_1_1ILinkedList.html#a4c28d443f4f694d9624f4a4d38cce5e7">Iterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1ILinkedList.html#a37726e69b49e945e891204264148ea2a">DeleteAndPrev</a> (const <a class="el" href="structStacky_1_1ILinkedList.html#a4c28d443f4f694d9624f4a4d38cce5e7">Iterator</a> &amp;at)=0</td></tr>
 <tr class="memdesc:a37726e69b49e945e891204264148ea2a inherit pub_methods_structStacky_1_1ILinkedList"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the element referenced by an iterator and returns an iterator to the previous element.  <br /></td></tr>
 <tr class="separator:a37726e69b49e945e891204264148ea2a inherit pub_methods_structStacky_1_1ILinkedList"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a105483f45656f6a5c0e6fd0115ada4ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">ListItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a105483f45656f6a5c0e6fd0115ada4ce">Alloc</a> () override</td></tr>
+<tr class="memdesc:a105483f45656f6a5c0e6fd0115ada4ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates storage for a new bucket list node.  <br /></td></tr>
+<tr class="separator:a105483f45656f6a5c0e6fd0115ada4ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62126654d07e7046d4a94284ce6b07fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a62126654d07e7046d4a94284ce6b07fa">Free</a> (<a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">ListItem</a> *item_ptr) override</td></tr>
+<tr class="memdesc:a62126654d07e7046d4a94284ce6b07fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases a bucket list node.  <br /></td></tr>
+<tr class="separator:a62126654d07e7046d4a94284ce6b07fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classStacky_1_1BasicLinkedList"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classStacky_1_1BasicLinkedList')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classStacky_1_1BasicLinkedList.html">Stacky::BasicLinkedList&lt; BucketItem &gt;</a></td></tr>
+<tr class="memitem:a9aede7273c131fc4520e677dd87ef523 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classStacky_1_1BasicLinkedList.html#aac2b00f3ccbd1f33d344f6558954cb21">ListItem</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523">Alloc</a> ()=0</td></tr>
+<tr class="memdesc:a9aede7273c131fc4520e677dd87ef523 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtains storage for a new list node.  <br /></td></tr>
+<tr class="separator:a9aede7273c131fc4520e677dd87ef523 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa43d1185ba62ac4919ec05a1074540a2 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1BasicLinkedList.html#aa43d1185ba62ac4919ec05a1074540a2">Free</a> (<a class="el" href="classStacky_1_1BasicLinkedList.html#aac2b00f3ccbd1f33d344f6558954cb21">ListItem</a> *)=0</td></tr>
+<tr class="memdesc:aa43d1185ba62ac4919ec05a1074540a2 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases a list node back to its allocator.  <br /></td></tr>
+<tr class="separator:aa43d1185ba62ac4919ec05a1074540a2 inherit pro_methods_classStacky_1_1BasicLinkedList"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private Attributes</h2></td></tr>
+<tr class="memitem:a7a6c086fb03341beb6044b82d5dd5b2c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structStacky_1_1IStackAlloc.html">IStackAlloc</a>&lt; <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">ListItem</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a7a6c086fb03341beb6044b82d5dd5b2c">m_alloc</a> = nullptr</td></tr>
+<tr class="memdesc:a7a6c086fb03341beb6044b82d5dd5b2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Non-owning pointer to the node allocator.  <br /></td></tr>
+<tr class="separator:a7a6c086fb03341beb6044b82d5dd5b2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a9a94990e0a2af4a345a060301a2bb410"><td class="memTemplParams" colspan="2">template&lt;class K , class V , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> N&gt; </td></tr>
+<tr class="memitem:a9a94990e0a2af4a345a060301a2bb410"><td class="memTemplItemLeft" align="right" valign="top">class&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a9a94990e0a2af4a345a060301a2bb410">HashMap</a></td></tr>
+<tr class="separator:a9a94990e0a2af4a345a060301a2bb410"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48453f9d7c28502e63fd76328e8e190c"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a48453f9d7c28502e63fd76328e8e190c">::HashMap_Fixtures</a></td></tr>
+<tr class="separator:a48453f9d7c28502e63fd76328e8e190c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;class Key, class Value&gt;<br />
-class Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList</div>
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00016">16</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+class Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList</div><p>Linked list used to store elements within a bucket. </p>
+<p>Extends <a class="el" href="classStacky_1_1BasicLinkedList.html" title="A statically allocated doubly linked list.">BasicLinkedList</a> to use an externally supplied stack allocator for allocating and releasing list nodes.</p>
+<p>The allocator is configured by <a class="el" href="classStacky_1_1HashMap.html" title="Fixed-bucket hash map implementation.">HashMap</a> and is not owned by the bucket list.</p>
+<dl class="section note"><dt>Note</dt><dd>The allocator must outlive the bucket list. </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00067">67</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a903961704fad36a35adb03d739c26616" name="a903961704fad36a35adb03d739c26616"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a903961704fad36a35adb03d739c26616">&#9670;&#160;</a></span>Iterator</h2>
@@ -251,7 +283,9 @@ template&lt;class Key , class Value &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00019">19</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<p><a class="el" href="classStacky_1_1HashMapTraits_1_1Iterator.html" title="Iterator for traversing hash map entries.">Iterator</a> for traversing bucket entries. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00071">71</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
 
 </div>
 </div>
@@ -269,13 +303,15 @@ template&lt;class Key , class Value &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00020">20</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<p>Linked list node type used to store bucket entries. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00072">72</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
 
 </div>
 </div>
-<h2 class="groupheader">Member Function Documentation</h2>
-<a id="aa0326a762e947e01cc604c9bce0fae4e" name="aa0326a762e947e01cc604c9bce0fae4e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa0326a762e947e01cc604c9bce0fae4e">&#9670;&#160;</a></span>Alloc()</h2>
+<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a1311e9d5330a036d32f7c4853c4690ce" name="a1311e9d5330a036d32f7c4853c4690ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1311e9d5330a036d32f7c4853c4690ce">&#9670;&#160;</a></span>BucketList() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -286,7 +322,138 @@ template&lt;class Key , class Value &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a> * <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::Alloc </td>
+          <td class="memname"><a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::BucketList </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs an empty bucket list. </p>
+<p>The allocator is configured by the owning <a class="el" href="classStacky_1_1HashMap.html" title="Fixed-bucket hash map implementation.">HashMap</a>. </p>
+
+</div>
+</div>
+<a id="af575da022eebbe813a9e186beeff8b99" name="af575da022eebbe813a9e186beeff8b99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af575da022eebbe813a9e186beeff8b99">&#9670;&#160;</a></span>~BucketList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::~BucketList </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Destroys the bucket list. </p>
+<p>Releases all remaining nodes through the configured allocator. </p>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00087">87</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   87</span>                                   {</div>
+<div class="line"><span class="lineno">   88</span>                this-&gt;<a class="code hl_function" href="classStacky_1_1BasicLinkedList.html#abb90bbe6c943ed6f2c520078f6b91842">Clear</a>();</div>
+<div class="line"><span class="lineno">   89</span>            }</div>
+<div class="ttc" id="aclassStacky_1_1BasicLinkedList_html_abb90bbe6c943ed6f2c520078f6b91842"><div class="ttname"><a href="classStacky_1_1BasicLinkedList.html#abb90bbe6c943ed6f2c520078f6b91842">Stacky::BasicLinkedList&lt; BucketItem &gt;::Clear</a></div><div class="ttdeci">void Clear() override</div><div class="ttdoc">Removes all elements from the list.</div><div class="ttdef"><b>Definition:</b> <a href="LinkedList_8h_source.html#l00394">LinkedList.h:394</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="LinkedList_8h_source.html#l00394">Stacky::BasicLinkedList&lt; BucketItem &gt;::Clear()</a>.</p>
+
+</div>
+</div>
+<a id="a9f6b35a7a0159711addc87a3096e872e" name="a9f6b35a7a0159711addc87a3096e872e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f6b35a7a0159711addc87a3096e872e">&#9670;&#160;</a></span>BucketList() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::BucketList </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copy construction is disabled. </p>
+<p>A bucket list references an external allocator and manages allocated nodes. Copying is not supported. </p>
+
+</div>
+</div>
+<a id="a08ce47721b5a58a3bdd64f80a00bda98" name="a08ce47721b5a58a3bdd64f80a00bda98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08ce47721b5a58a3bdd64f80a00bda98">&#9670;&#160;</a></span>BucketList() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::BucketList </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;&amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move construction is disabled. </p>
+<p>Bucket lists retain a pointer to an external allocator and are not movable. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a105483f45656f6a5c0e6fd0115ada4ce" name="a105483f45656f6a5c0e6fd0115ada4ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a105483f45656f6a5c0e6fd0115ada4ce">&#9670;&#160;</a></span>Alloc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">ListItem</a> * <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::Alloc </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -299,25 +466,26 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Obtains storage for a new list node. </p>
-<p>Implementations provide the node storage used by insertion operations.</p>
-<dl class="section return"><dt>Returns</dt><dd>Pointer to an available node, or nullptr if no node can be allocated. </dd></dl>
+<p>Allocates storage for a new bucket list node. </p>
+<p>Forwards the allocation request to the configured external allocator.</p>
+<dl class="section return"><dt>Returns</dt><dd>Pointer to the allocated list node, or nullptr if no allocator is configured or allocation fails. </dd></dl>
 
 <p>Implements <a class="el" href="classStacky_1_1BasicLinkedList.html#a9aede7273c131fc4520e677dd87ef523">Stacky::BasicLinkedList&lt; BucketItem &gt;</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00023">23</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   23</span>                                         { </div>
-<div class="line"><span class="lineno">   24</span>                <span class="keywordflow">return</span> <span class="keyword">nullptr</span> == <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a06df42afd21bdf1ea06cc15ac0b775a5">m_alloc</a> </div>
-<div class="line"><span class="lineno">   25</span>                    ? nullptr : <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a06df42afd21bdf1ea06cc15ac0b775a5">m_alloc</a>-&gt;Alloc(); </div>
-<div class="line"><span class="lineno">   26</span>            };</div>
-<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1BucketList_html_a06df42afd21bdf1ea06cc15ac0b775a5"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1BucketList.html#a06df42afd21bdf1ea06cc15ac0b775a5">Stacky::HashMapTraits::BucketList::m_alloc</a></div><div class="ttdeci">IStackAlloc&lt; BucketItem &gt; * m_alloc</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00035">HashMap.h:35</a></div></div>
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00138">138</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  138</span>                                       {</div>
+<div class="line"><span class="lineno">  139</span>                <span class="keywordflow">return</span> <span class="keyword">nullptr</span> == <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a7a6c086fb03341beb6044b82d5dd5b2c">m_alloc</a></div>
+<div class="line"><span class="lineno">  140</span>                    ? nullptr : <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a7a6c086fb03341beb6044b82d5dd5b2c">m_alloc</a>-&gt;<a class="code hl_function" href="structStacky_1_1IStackAlloc.html#a76fc5dfdb149274ee2f19c063b828818">Alloc</a>();</div>
+<div class="line"><span class="lineno">  141</span>            }</div>
+<div class="ttc" id="aclassStacky_1_1HashMapTraits_1_1BucketList_html_a7a6c086fb03341beb6044b82d5dd5b2c"><div class="ttname"><a href="classStacky_1_1HashMapTraits_1_1BucketList.html#a7a6c086fb03341beb6044b82d5dd5b2c">Stacky::HashMapTraits::BucketList::m_alloc</a></div><div class="ttdeci">IStackAlloc&lt; ListItem &gt; * m_alloc</div><div class="ttdoc">Non-owning pointer to the node allocator.</div><div class="ttdef"><b>Definition:</b> <a href="HashMap_8h_source.html#l00158">HashMap.h:158</a></div></div>
+<div class="ttc" id="astructStacky_1_1IStackAlloc_html_a76fc5dfdb149274ee2f19c063b828818"><div class="ttname"><a href="structStacky_1_1IStackAlloc.html#a76fc5dfdb149274ee2f19c063b828818">Stacky::IStackAlloc::Alloc</a></div><div class="ttdeci">virtual Item * Alloc()=0</div><div class="ttdoc">Allocates a single block from the pool.</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00035">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList::m_alloc</a>.</p>
+<p class="reference">References <a class="el" href="structStacky_1_1IStackAlloc.html#a76fc5dfdb149274ee2f19c063b828818">Stacky::IStackAlloc&lt; Item &gt;::Alloc()</a>, and <a class="el" href="HashMap_8h_source.html#l00158">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList::m_alloc</a>.</p>
 
 </div>
 </div>
-<a id="a704ca498cbc8f62b0cff6ca505590f9a" name="a704ca498cbc8f62b0cff6ca505590f9a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a704ca498cbc8f62b0cff6ca505590f9a">&#9670;&#160;</a></span>Free()</h2>
+<a id="a62126654d07e7046d4a94284ce6b07fa" name="a62126654d07e7046d4a94284ce6b07fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62126654d07e7046d4a94284ce6b07fa">&#9670;&#160;</a></span>Free()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -330,7 +498,7 @@ template&lt;class Key , class Value &gt; </div>
         <tr>
           <td class="memname">void <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::Free </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a> *&#160;</td>
+          <td class="paramtype"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">ListItem</a> *&#160;</td>
           <td class="paramname"><em>item_ptr</em></td><td>)</td>
           <td></td>
         </tr>
@@ -342,33 +510,105 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00028">28</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">   28</span>                                                     {</div>
-<div class="line"><span class="lineno">   29</span>                <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> != <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a06df42afd21bdf1ea06cc15ac0b775a5">m_alloc</a>) {</div>
-<div class="line"><span class="lineno">   30</span>                    <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a06df42afd21bdf1ea06cc15ac0b775a5">m_alloc</a>-&gt;Free(item_ptr);</div>
-<div class="line"><span class="lineno">   31</span>                }</div>
-<div class="line"><span class="lineno">   32</span>            };</div>
+<p>Releases a bucket list node. </p>
+<p>Forwards the release request to the configured external allocator.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">item_ptr</td><td>Pointer to the node to release. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00151">151</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">  151</span>                                                   {</div>
+<div class="line"><span class="lineno">  152</span>                <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> != <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a7a6c086fb03341beb6044b82d5dd5b2c">m_alloc</a>) {</div>
+<div class="line"><span class="lineno">  153</span>                    <a class="code hl_variable" href="classStacky_1_1HashMapTraits_1_1BucketList.html#a7a6c086fb03341beb6044b82d5dd5b2c">m_alloc</a>-&gt;<a class="code hl_function" href="structStacky_1_1IStackAlloc.html#a2298026508ae1534bff9e34be28c4065">Free</a>(item_ptr);</div>
+<div class="line"><span class="lineno">  154</span>                }</div>
+<div class="line"><span class="lineno">  155</span>            }</div>
+<div class="ttc" id="astructStacky_1_1IStackAlloc_html_a2298026508ae1534bff9e34be28c4065"><div class="ttname"><a href="structStacky_1_1IStackAlloc.html#a2298026508ae1534bff9e34be28c4065">Stacky::IStackAlloc::Free</a></div><div class="ttdeci">virtual void Free(Item *item_ptr)=0</div><div class="ttdoc">Returns a previously allocated block back to the pool.</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="HashMap_8h_source.html#l00035">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList::m_alloc</a>.</p>
+<p class="reference">References <a class="el" href="structStacky_1_1IStackAlloc.html#a2298026508ae1534bff9e34be28c4065">Stacky::IStackAlloc&lt; Item &gt;::Free()</a>, and <a class="el" href="HashMap_8h_source.html#l00158">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList::m_alloc</a>.</p>
 
 </div>
 </div>
-<h2 class="groupheader">Friends And Related Function Documentation</h2>
-<a id="abc6c32b5efc6d14fe90f0388ccd9fcb6" name="abc6c32b5efc6d14fe90f0388ccd9fcb6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc6c32b5efc6d14fe90f0388ccd9fcb6">&#9670;&#160;</a></span>HashMap&lt; Key, Value, Capacity &gt;</h2>
+<a id="abfbd8ae1d81efae527551cf674473c19" name="abfbd8ae1d81efae527551cf674473c19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfbd8ae1d81efae527551cf674473c19">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
 template&lt;class Key , class Value &gt; </div>
-<div class="memtemplate">
-template&lt;<a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> Capacity&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">friend class <a class="el" href="classStacky_1_1HashMap.html">HashMap</a>&lt; Key, Value, Capacity &gt;</td>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp; <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::operator= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;&amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move assignment is disabled. </p>
+<p>Move assignment is not supported because the bucket list manages nodes allocated through an external allocator.</p>
+<dl class="section return"><dt>Returns</dt><dd>Reference to this bucket list. </dd></dl>
+
+</div>
+</div>
+<a id="a57c563afb0f551e58b7fdb1be93c9f9f" name="a57c563afb0f551e58b7fdb1be93c9f9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57c563afb0f551e58b7fdb1be93c9f9f">&#9670;&#160;</a></span>operator=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp; <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html">BucketList</a> &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">delete</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copy assignment is disabled. </p>
+<p>Copy assignment is not supported because the bucket list manages nodes allocated through an external allocator.</p>
+<dl class="section return"><dt>Returns</dt><dd>Reference to this bucket list. </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">Friends And Related Function Documentation</h2>
+<a id="a48453f9d7c28502e63fd76328e8e190c" name="a48453f9d7c28502e63fd76328e8e190c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48453f9d7c28502e63fd76328e8e190c">&#9670;&#160;</a></span>::HashMap_Fixtures</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class ::HashMap_Fixtures</td>
         </tr>
       </table>
   </td>
@@ -378,13 +618,41 @@ template&lt;<a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00013">13</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00069">69</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+</div>
+</div>
+<a id="a9a94990e0a2af4a345a060301a2bb410" name="a9a94990e0a2af4a345a060301a2bb410"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a94990e0a2af4a345a060301a2bb410">&#9670;&#160;</a></span>HashMap</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class Key , class Value &gt; </div>
+<div class="memtemplate">
+template&lt;class K , class V , <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> N&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class <a class="el" href="classStacky_1_1HashMap.html">HashMap</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00068">68</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a06df42afd21bdf1ea06cc15ac0b775a5" name="a06df42afd21bdf1ea06cc15ac0b775a5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a06df42afd21bdf1ea06cc15ac0b775a5">&#9670;&#160;</a></span>m_alloc</h2>
+<a id="a7a6c086fb03341beb6044b82d5dd5b2c" name="a7a6c086fb03341beb6044b82d5dd5b2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a6c086fb03341beb6044b82d5dd5b2c">&#9670;&#160;</a></span>m_alloc</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -395,7 +663,7 @@ template&lt;class Key , class Value &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structStacky_1_1IStackAlloc.html">IStackAlloc</a>&lt;<a class="el" href="structStacky_1_1HashMapTraits_1_1BucketItem.html">BucketItem</a>&gt;* <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::m_alloc = nullptr</td>
+          <td class="memname"><a class="el" href="structStacky_1_1IStackAlloc.html">IStackAlloc</a>&lt;<a class="el" href="classStacky_1_1HashMapTraits_1_1BucketList.html#adbd9fddfe764f0fae1b74a0ed5be0203">ListItem</a>&gt;* <a class="el" href="structStacky_1_1HashMapTraits.html">Stacky::HashMapTraits</a>&lt; Key, Value &gt;::BucketList::m_alloc = nullptr</td>
         </tr>
       </table>
   </td>
@@ -405,9 +673,11 @@ template&lt;class Key , class Value &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00035">35</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+<p>Non-owning pointer to the node allocator. </p>
 
-<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00023">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList::Alloc()</a>, and <a class="el" href="HashMap_8h_source.html#l00028">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList::Free()</a>.</p>
+<p class="definition">Definition at line <a class="el" href="HashMap_8h_source.html#l00158">158</a> of file <a class="el" href="HashMap_8h_source.html">HashMap.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="HashMap_8h_source.html#l00138">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList::Alloc()</a>, and <a class="el" href="HashMap_8h_source.html#l00151">Stacky::HashMapTraits&lt; Key, Value &gt;::BucketList::Free()</a>.</p>
 
 </div>
 </div>
