@@ -426,5 +426,4 @@ if (slot != nullptr) {
 
 ## Doxygen reference
 
-The Doxygen documentation is maintained in the corresponding header files. For full declarations, preconditions, and implementation details, consult the links in the [header table](#headers-and-interfaces).
-Browse the generated API documentation at [cybercats-team.github.io/Stacky](https://cybercats-team.github.io/Stacky/namespaces.html)
+The [API documentation](https://cybercats-team.github.io/Stacky/namespaces.html) is maintained in the corresponding header files. For full declarations, preconditions, and implementation details, consult the links in the [header table](#headers-and-interfaces).
