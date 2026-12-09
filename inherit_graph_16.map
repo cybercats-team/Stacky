@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$structStacky_1_1ILinkedList.html" title="Interface for a doubly linked list." alt="" coords="5,40,146,85"/>
+<area shape="rect" id="node2" href="$classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="194,5,365,50"/>
+<area shape="rect" id="node4" href="$classStacky_1_1BasicLinkedList.html" title="A statically allocated doubly linked list." alt="" coords="194,75,365,119"/>
+<area shape="rect" id="node3" href="$classStacky_1_1HashMapTraits_1_1BucketList.html" title=" " alt="" coords="413,5,607,50"/>
+<area shape="rect" id="node5" href="$classStacky_1_1LinkedList.html" title="Doubly linked list backed by an external stack allocator." alt="" coords="442,75,578,119"/>
+</map>
