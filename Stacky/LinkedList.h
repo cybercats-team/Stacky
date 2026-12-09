@@ -69,6 +69,7 @@ namespace Stacky {
             friend class ::LinkedList_Fixtures;
 
         public:
+            Iterator() = default;
 
             /**
              * @brief Checks whether the iterator references a valid node.
@@ -76,7 +77,7 @@ namespace Stacky {
              * @return true if the iterator references a node;
              *         false otherwise.
              */
-            operator bool() {
+            operator bool() const {
                 return nullptr != m_item;
             }
 
@@ -121,7 +122,7 @@ namespace Stacky {
              * @param item Pointer to the node to reference.
              *             Defaults to nullptr.
              */
-            explicit Iterator(ListItem* item = nullptr)
+            explicit Iterator(ListItem* item)
                 : m_item(item) {}
 
             ListItem* m_item = nullptr; ///< Pointer to the referenced node.

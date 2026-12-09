@@ -109,6 +109,7 @@
     <ClCompile Include="Fnv1a.test.cpp" />
     <ClCompile Include="Global.test.cpp" />
     <ClCompile Include="Hash.test.cpp" />
+    <ClCompile Include="HashMap.test.cpp" />
     <ClCompile Include="LinkedList.test.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="pch.cpp">
