@@ -9,6 +9,8 @@ This guide summarizes the public types and operations documented in the headers.
 ## Contents
 
 - [Design overview](#design-overview)
+- [Default-Constructibility Requirement](#default-constructibility-requirement)
+- [Allocator sharing](#allocator-sharing)
 - [Headers and interfaces](#headers-and-interfaces)
 - [Usage examples](#usage-examples)
 - [Important behavior and constraints](#important-behavior-and-constraints)
@@ -119,6 +121,75 @@ The pointer is initialized to `nullptr` to avoid using an uninitialized pointer.
 If exposing a public `SetDep()` method is undesirable, you can use friendship to grant another class access to the dependency internally.
 
 A good example of this approach can be found in Stacky's own `HashMap` implementation.
+
+## Allocator sharing
+
+A single `StackAlloc` can be shared by multiple containers when they require the **same node type**. This is useful when containers have compatible storage layouts and their combined number of allocated nodes can be managed as one pool.
+
+The allocator type must match exactly: sharing is based on the allocator's `Item` type (`IStackAlloc<Item>`), not merely on the containers having the same key, value, or element type. The allocator capacity is a **shared total** across every container using it. Each container returns its nodes to that same pool when entries are erased, the container is cleared, or it is destroyed.
+
+### Sharing one pool between a hash map and a linked list
+
+A `HashMap<Key, Value, BucketCount>` stores each key-value pair in its public `BucketItem` type. Its node type, `BucketListItem`, is the same node type used by `LinkedList<HashMap::BucketItem>`. That lets both containers use one allocator:
+
+```cpp
+#include "Stacky/HashMap.h"
+#include "Stacky/LinkedList.h"
+#include "Stacky/StackAlloc.h"
+
+using Map = Stacky::HashMap<int, int, 7>;
+using Entry = Map::BucketItem;
+using List = Stacky::LinkedList<Entry>;
+using Node = Map::BucketListItem;
+
+int main() {
+    // One pool with 16 nodes shared by both containers.
+    Stacky::StackAlloc<Node, 16> shared_nodes;
+
+    // Declare the allocator first so it outlives both containers.
+    Map map(shared_nodes);
+    List list(shared_nodes);
+
+    map.Emplace(1, 100);          // Consumes one node from shared_nodes.
+    list.Append(Entry{2, 200});   // Consumes another node from the same pool.
+
+    // Available() reports the remaining slots for both containers combined.
+    const uint16_t available = shared_nodes.Available(); // 14
+
+    return available == 14 ? 0 : 1;
+}
+```
+
+The same pattern also applies to multiple `LinkedList<T>` instances: create `StackAlloc<LinkedList<T>::ListItem, N>` and pass that allocator to each list. Their combined number of elements cannot exceed `N`.
+
+### Giving a hash map its own entry budget
+
+The third template parameter of `HashMap<Key, Value, BucketCount>` specifies the **number of buckets**, not the maximum number of key-value pairs. The actual number of entries that can be stored is bounded by the capacity of the supplied allocator. If the map should have a dedicated maximum of 32 entries, give it a dedicated pool with 32 `BucketListItem` slots:
+
+```cpp
+#include "Stacky/HashMap.h"
+#include "Stacky/StackAlloc.h"
+
+using Map = Stacky::HashMap<int, int, 7>; // 7 buckets
+constexpr uint16_t MaxEntries = 32;
+
+int main() {
+    // This pool is dedicated to the map and can hold 32 entries in total.
+    Stacky::StackAlloc<Map::BucketListItem, MaxEntries> map_nodes;
+    Map map(map_nodes);
+
+    for (int key = 0; key < MaxEntries; ++key) {
+        map.Emplace(key, key * 10);
+    }
+
+    // The pool is now full; further Emplace() calls do not insert an entry.
+    const uint16_t available = map_nodes.Available(); // 0
+
+    return map.Size() == MaxEntries && available == 0 ? 0 : 1;
+}
+```
+
+Here, `7` controls how entries are distributed among buckets, while `MaxEntries` controls the map's total node budget. All buckets use the same `map_nodes` allocator; the capacity is not multiplied by the number of buckets. Since `Emplace()` does not return an insertion status, use `Size()` and/or the allocator's `Available()` count when you need to verify whether capacity remains.
 
 ## Headers and interfaces
 
