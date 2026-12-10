@@ -14,6 +14,7 @@ This guide summarizes the public types and operations documented in the headers.
 - [Headers and interfaces](#headers-and-interfaces)
 - [Usage examples](#usage-examples)
 - [Important behavior and constraints](#important-behavior-and-constraints)
+- [API Documentation](#doxygen-reference)
 
 ## Design overview
 
