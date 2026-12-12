@@ -494,7 +494,7 @@ if (slot != nullptr) {
 
 ## Header dependencies
 
-`Array.h`, `ArrayView.h`, `Hash.h`, and `StackAlloc.h` include `StdInt.h`. That dependency was not present in the supplied archive, so ensure the repository's `StdInt.h` is available on the compiler's include path. `LinkedList.h` includes `StackAlloc.h`; `HashMap.h` includes `Hash.h` and `LinkedList.h`.
+`Array.h`, `ArrayView.h`, `Hash.h`, and `StackAlloc.h` include `Platform.h`. That dependency was not present in the supplied archive, so ensure the repository's `Platform.h` is available on the compiler's include path. `LinkedList.h` includes `StackAlloc.h`; `HashMap.h` includes `Hash.h` and `LinkedList.h`.
 
 ## Doxygen reference
 

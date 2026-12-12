@@ -15,7 +15,7 @@
  * (at your option) any later version.
  */
 
-#include "StdInt.h"
+#include "Platform.h"
 
 class Fnv1a_Fixtures;
 

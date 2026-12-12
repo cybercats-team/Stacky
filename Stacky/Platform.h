@@ -23,6 +23,7 @@
  //    Checked BEFORE desktop compilers because avr-g++ and arm-none-eabi-g++ define __GNUC__.
 #if defined(__AVR__) || defined(ARDUINO) || defined(__arm__) || defined(__thumb__) || \
     defined(ESP_PLATFORM) || defined(ESP8266) || defined(__riscv)
+#define STACKY_NO_VIRTUAL_DTOR
 #include <stdint.h>
 #include <stddef.h>
 
@@ -36,6 +37,7 @@
 
 // 3. Fallback for bare-metal / custom toolchains without standard C headers
 #else
+#define STACKY_NO_VIRTUAL_DTOR
 using int8_t = signed char;
 using uint8_t = unsigned char;
 using int16_t = short;

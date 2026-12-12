@@ -22,7 +22,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-#include "StdInt.h"
+#include "Platform.h"
 
 class Array_Fixtures;
 
@@ -35,8 +35,9 @@ namespace Stacky {
      */
     template <class Item>
     struct IArray {
+#ifndef STACKY_NO_VIRTUAL_DTOR
         virtual ~IArray() = default;
-
+#endif
         // Element access
 
         /**
@@ -143,6 +144,10 @@ namespace Stacky {
     class Array : public IArray<Item> {
         friend class ::Array_Fixtures;
     public:
+        ~Array() {
+            Clear();
+        };
+
         // Element access
 
         /**

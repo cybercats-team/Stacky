@@ -27,7 +27,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-#include "StdInt.h"
+#include "Platform.h"
 
 class ArrayView_Fixtures;
 
@@ -40,7 +40,9 @@ namespace Stacky {
      */
     template <class Item>
     struct IArrayView {    
+#ifndef STACKY_NO_VIRTUAL_DTOR
         virtual ~IArrayView() = default;
+#endif
 
         /** @name Capacity and Size
          *  @{

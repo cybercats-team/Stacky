@@ -380,7 +380,9 @@ namespace Stacky {
          * Ensures proper destruction of derived implementations
          * through an interface pointer.
          */
+#ifndef STACKY_NO_VIRTUAL_DTOR
         virtual ~IHashMap() = default;
+#endif
 
         /**
          * @brief Searches for an entry with the specified key.

@@ -157,7 +157,9 @@ namespace Stacky {
          * Provides a virtual destructor to ensure proper destruction
          * of derived linked list implementations through an interface pointer.
          */
+#ifndef STACKY_NO_VIRTUAL_DTOR
         virtual ~ILinkedList() = default;
+#endif
 
         /**
          * @brief Gets the number of elements currently stored in the list.

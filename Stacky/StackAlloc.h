@@ -22,7 +22,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-#include "StdInt.h"
+#include "Platform.h"
 
 class StackAlloc_Fixtures;
 
@@ -37,7 +37,9 @@ namespace Stacky {
      */
     template <class Item>
     struct IStackAlloc {
+#ifndef STACKY_NO_VIRTUAL_DTOR
         virtual ~IStackAlloc() = default;
+#endif
 
         /**
          * @brief Returns the number of unallocated blocks currently available.
