@@ -1,5 +1,5 @@
-<map id="Stacky/StdInt.h" name="Stacky/StdInt.h">
-<area shape="rect" id="node1" title=" " alt="" coords="211,5,329,33"/>
+<map id="Stacky/Platform.h" name="Stacky/Platform.h">
+<area shape="rect" id="node1" title=" " alt="" coords="202,5,338,33"/>
 <area shape="rect" id="node2" href="$Array_8h.html" title="Fixed&#45;capacity statically allocated array container." alt="" coords="5,81,119,109"/>
 <area shape="rect" id="node3" href="$ArrayView_8h.html" title="Fixed&#45;capacity circular array container." alt="" coords="142,81,288,109"/>
 <area shape="rect" id="node4" href="$Hash_8h.html" title="FNV&#45;1a 32&#45;bit hash implementation." alt="" coords="259,157,372,184"/>

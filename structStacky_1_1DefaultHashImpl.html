@@ -96,11 +96,11 @@ Collaboration diagram for Stacky::DefaultHashImpl&lt; T &gt;:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ac146384fc8dd33724c1ffe03df4bed04"><td class="memItemLeft" align="right" valign="top"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1DefaultHashImpl.html#ac146384fc8dd33724c1ffe03df4bed04">operator()</a> (const T &amp;value) const noexcept</td></tr>
+<tr class="memitem:ac146384fc8dd33724c1ffe03df4bed04"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Platform_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1DefaultHashImpl.html#ac146384fc8dd33724c1ffe03df4bed04">operator()</a> (const T &amp;value) const noexcept</td></tr>
 <tr class="memdesc:ac146384fc8dd33724c1ffe03df4bed04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the hash of an object's representation.  <br /></td></tr>
 <tr class="separator:ac146384fc8dd33724c1ffe03df4bed04"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adce1adade9985286ea4b604246e0a683"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> N&gt; </td></tr>
-<tr class="memitem:adce1adade9985286ea4b604246e0a683"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structStacky_1_1DefaultHashImpl.html#adce1adade9985286ea4b604246e0a683">operator()</a> (const T(&amp;value)[N]) const noexcept</td></tr>
+<tr class="memitem:adce1adade9985286ea4b604246e0a683"><td class="memTemplParams" colspan="2">template&lt;<a class="el" href="Platform_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> N&gt; </td></tr>
+<tr class="memitem:adce1adade9985286ea4b604246e0a683"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="Platform_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a>&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structStacky_1_1DefaultHashImpl.html#adce1adade9985286ea4b604246e0a683">operator()</a> (const T(&amp;value)[N]) const noexcept</td></tr>
 <tr class="memdesc:adce1adade9985286ea4b604246e0a683"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calculates the hash of an array's object representation.  <br /></td></tr>
 <tr class="separator:adce1adade9985286ea4b604246e0a683"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -133,7 +133,7 @@ template&lt;typename T &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> <a class="el" href="structStacky_1_1DefaultHashImpl.html">Stacky::DefaultHashImpl</a>&lt; T &gt;::operator() </td>
+          <td class="memname"><a class="el" href="Platform_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> <a class="el" href="structStacky_1_1DefaultHashImpl.html">Stacky::DefaultHashImpl</a>&lt; T &gt;::operator() </td>
           <td>(</td>
           <td class="paramtype">const T &amp;&#160;</td>
           <td class="paramname"><em>value</em></td><td>)</td>
@@ -159,11 +159,11 @@ template&lt;typename T &gt; </div>
 <p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00206">206</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">  206</span>                                                           {</div>
 <div class="line"><span class="lineno">  207</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Fnv1a::HashBytes</a>(</div>
-<div class="line"><span class="lineno">  208</span>                <span class="keyword">reinterpret_cast&lt;</span><span class="keyword">const </span><a class="code hl_typedef" href="StdInt_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a>*<span class="keyword">&gt;</span>(&amp;value),</div>
+<div class="line"><span class="lineno">  208</span>                <span class="keyword">reinterpret_cast&lt;</span><span class="keyword">const </span><a class="code hl_typedef" href="Platform_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a>*<span class="keyword">&gt;</span>(&amp;value),</div>
 <div class="line"><span class="lineno">  209</span>                <span class="keyword">sizeof</span>(T)</div>
 <div class="line"><span class="lineno">  210</span>            );</div>
 <div class="line"><span class="lineno">  211</span>        }</div>
-<div class="ttc" id="aStdInt_8h_html_a0ba18cab9bd5513695cbe748e9bb4879"><div class="ttname"><a href="StdInt_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a></div><div class="ttdeci">unsigned char uint8_t</div><div class="ttdef"><b>Definition:</b> <a href="StdInt_8h_source.html#l00040">StdInt.h:40</a></div></div>
+<div class="ttc" id="aPlatform_8h_html_a0ba18cab9bd5513695cbe748e9bb4879"><div class="ttname"><a href="Platform_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a></div><div class="ttdeci">unsigned char uint8_t</div><div class="ttdef"><b>Definition:</b> <a href="Platform_8h_source.html#l00042">Platform.h:42</a></div></div>
 <div class="ttc" id="aclassStacky_1_1Fnv1a_html_ae096c935f598d4ae252dfce9e59b5f78"><div class="ttname"><a href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Stacky::Fnv1a::HashBytes</a></div><div class="ttdeci">static uint32_t HashBytes(const uint8_t *first, uint32_t count)</div><div class="ttdoc">Calculates the FNV-1a hash of binary data.</div><div class="ttdef"><b>Definition:</b> <a href="Hash_8h_source.html#l00402">Hash.h:402</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Hash_8h_source.html#l00402">Stacky::Fnv1a::HashBytes()</a>.</p>
@@ -178,13 +178,13 @@ template&lt;typename T &gt; </div>
 <div class="memtemplate">
 template&lt;typename T &gt; </div>
 <div class="memtemplate">
-template&lt;<a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> N&gt; </div>
+template&lt;<a class="el" href="Platform_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> N&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> <a class="el" href="structStacky_1_1DefaultHashImpl.html">Stacky::DefaultHashImpl</a>&lt; T &gt;::operator() </td>
+          <td class="memname"><a class="el" href="Platform_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a> <a class="el" href="structStacky_1_1DefaultHashImpl.html">Stacky::DefaultHashImpl</a>&lt; T &gt;::operator() </td>
           <td>(</td>
           <td class="paramtype">const T(&amp;)&#160;</td>
           <td class="paramname"><em>value</em>[N]</td><td>)</td>
@@ -217,11 +217,11 @@ template&lt;<a class="el" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5
 <p class="definition">Definition at line <a class="el" href="Hash_8h_source.html#l00224">224</a> of file <a class="el" href="Hash_8h_source.html">Hash.h</a>.</p>
 <div class="fragment"><div class="line"><span class="lineno">  224</span>                                                               {</div>
 <div class="line"><span class="lineno">  225</span>            <span class="keywordflow">return</span> <a class="code hl_function" href="classStacky_1_1Fnv1a.html#ae096c935f598d4ae252dfce9e59b5f78">Fnv1a::HashBytes</a>(</div>
-<div class="line"><span class="lineno">  226</span>                <span class="keyword">reinterpret_cast&lt;</span><span class="keyword">const </span><a class="code hl_typedef" href="StdInt_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a>*<span class="keyword">&gt;</span>(value),</div>
-<div class="line"><span class="lineno">  227</span>                <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a><span class="keyword">&gt;</span>(N * <span class="keyword">sizeof</span>(T))</div>
+<div class="line"><span class="lineno">  226</span>                <span class="keyword">reinterpret_cast&lt;</span><span class="keyword">const </span><a class="code hl_typedef" href="Platform_8h.html#a0ba18cab9bd5513695cbe748e9bb4879">uint8_t</a>*<span class="keyword">&gt;</span>(value),</div>
+<div class="line"><span class="lineno">  227</span>                <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="Platform_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a><span class="keyword">&gt;</span>(N * <span class="keyword">sizeof</span>(T))</div>
 <div class="line"><span class="lineno">  228</span>            );</div>
 <div class="line"><span class="lineno">  229</span>        }</div>
-<div class="ttc" id="aStdInt_8h_html_ab551ebe9463ca1d57f79f7accd491ed5"><div class="ttname"><a href="StdInt_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a></div><div class="ttdeci">unsigned long uint32_t</div><div class="ttdef"><b>Definition:</b> <a href="StdInt_8h_source.html#l00044">StdInt.h:44</a></div></div>
+<div class="ttc" id="aPlatform_8h_html_ab551ebe9463ca1d57f79f7accd491ed5"><div class="ttname"><a href="Platform_8h.html#ab551ebe9463ca1d57f79f7accd491ed5">uint32_t</a></div><div class="ttdeci">unsigned long uint32_t</div><div class="ttdef"><b>Definition:</b> <a href="Platform_8h_source.html#l00046">Platform.h:46</a></div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="Hash_8h_source.html#l00402">Stacky::Fnv1a::HashBytes()</a>.</p>
 

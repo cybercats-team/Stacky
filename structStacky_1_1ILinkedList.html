@@ -91,11 +91,11 @@ Inheritance diagram for Stacky::ILinkedList&lt; Item &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="structStacky_1_1ILinkedList__inherit__graph.png" border="0" usemap="#aStacky_1_1ILinkedList_3_01Item_01_4_inherit__map" alt="Inheritance graph"/></div>
 <map name="aStacky_1_1ILinkedList_3_01Item_01_4_inherit__map" id="aStacky_1_1ILinkedList_3_01Item_01_4_inherit__map">
-<area shape="rect" title="Interface for a doubly linked list." alt="" coords="132,5,372,464"/>
-<area shape="rect" href="classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="5,512,241,1157"/>
-<area shape="rect" href="classStacky_1_1BasicLinkedList.html" title="A statically allocated doubly linked list." alt="" coords="265,529,501,1140"/>
-<area shape="rect" href="classStacky_1_1HashMapTraits_1_1BucketList.html" title="Linked list used to store elements within a bucket." alt="" coords="26,1205,220,1561"/>
-<area shape="rect" href="classStacky_1_1LinkedList.html" title="Doubly linked list backed by an external stack allocator." alt="" coords="294,1273,472,1493"/>
+<area shape="rect" title="Interface for a doubly linked list." alt="" coords="132,5,372,430"/>
+<area shape="rect" href="classStacky_1_1BasicLinkedList.html" title=" " alt="" coords="5,478,241,1123"/>
+<area shape="rect" href="classStacky_1_1BasicLinkedList.html" title="A statically allocated doubly linked list." alt="" coords="265,495,501,1106"/>
+<area shape="rect" href="classStacky_1_1HashMapTraits_1_1BucketList.html" title="Linked list used to store elements within a bucket." alt="" coords="26,1171,220,1527"/>
+<area shape="rect" href="classStacky_1_1LinkedList.html" title="Doubly linked list backed by an external stack allocator." alt="" coords="294,1239,472,1459"/>
 </map>
 </div>
 <div class="dynheader">
@@ -103,7 +103,7 @@ Collaboration diagram for Stacky::ILinkedList&lt; Item &gt;:</div>
 <div class="dyncontent">
 <div class="center"><img src="structStacky_1_1ILinkedList__coll__graph.png" border="0" usemap="#aStacky_1_1ILinkedList_3_01Item_01_4_coll__map" alt="Collaboration graph"/></div>
 <map name="aStacky_1_1ILinkedList_3_01Item_01_4_coll__map" id="aStacky_1_1ILinkedList_3_01Item_01_4_coll__map">
-<area shape="rect" title="Interface for a doubly linked list." alt="" coords="5,5,246,464"/>
+<area shape="rect" title="Interface for a doubly linked list." alt="" coords="5,5,246,430"/>
 </map>
 </div>
 <table class="memberdecls">
@@ -118,11 +118,8 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ad6b8215cfb41bbaa19d3f1b7fdae2cf8"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1ILinkedList.html#ad6b8215cfb41bbaa19d3f1b7fdae2cf8">~ILinkedList</a> ()=default</td></tr>
-<tr class="memdesc:ad6b8215cfb41bbaa19d3f1b7fdae2cf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys the linked list interface.  <br /></td></tr>
-<tr class="separator:ad6b8215cfb41bbaa19d3f1b7fdae2cf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aefc36ed24ba0b5993fc719b521506e53"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1ILinkedList.html#aefc36ed24ba0b5993fc719b521506e53">Size</a> ()=0</td></tr>
-<tr class="memdesc:aefc36ed24ba0b5993fc719b521506e53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the number of elements currently stored in the list.  <br /></td></tr>
+<tr class="memitem:aefc36ed24ba0b5993fc719b521506e53"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="Platform_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1ILinkedList.html#aefc36ed24ba0b5993fc719b521506e53">Size</a> ()=0</td></tr>
+<tr class="memdesc:aefc36ed24ba0b5993fc719b521506e53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys the linked list interface.  <br /></td></tr>
 <tr class="separator:aefc36ed24ba0b5993fc719b521506e53"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acba4040b92c4bf1219c9e90de99fb7b4"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structStacky_1_1ILinkedList.html#a4c28d443f4f694d9624f4a4d38cce5e7">Iterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structStacky_1_1ILinkedList.html#acba4040b92c4bf1219c9e90de99fb7b4">Head</a> ()=0</td></tr>
 <tr class="memdesc:acba4040b92c4bf1219c9e90de99fb7b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets an iterator to the first element.  <br /></td></tr>
@@ -208,37 +205,6 @@ template&lt;class Item &gt; </div>
 <p>Node type used to store linked-list elements. </p>
 
 <p class="definition">Definition at line <a class="el" href="LinkedList_8h_source.html#l00152">152</a> of file <a class="el" href="LinkedList_8h_source.html">LinkedList.h</a>.</p>
-
-</div>
-</div>
-<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="ad6b8215cfb41bbaa19d3f1b7fdae2cf8" name="ad6b8215cfb41bbaa19d3f1b7fdae2cf8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad6b8215cfb41bbaa19d3f1b7fdae2cf8">&#9670;&#160;</a></span>~ILinkedList()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;class Item &gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual <a class="el" href="structStacky_1_1ILinkedList.html">Stacky::ILinkedList</a>&lt; Item &gt;::~<a class="el" href="structStacky_1_1ILinkedList.html">ILinkedList</a> </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">default</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Destroys the linked list interface. </p>
-<p>Provides a virtual destructor to ensure proper destruction of derived linked list implementations through an interface pointer. </p>
 
 </div>
 </div>
@@ -661,7 +627,7 @@ template&lt;class Item &gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual <a class="el" href="StdInt_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> <a class="el" href="structStacky_1_1ILinkedList.html">Stacky::ILinkedList</a>&lt; Item &gt;::Size </td>
+          <td class="memname">virtual <a class="el" href="Platform_8h.html#a64be82add362de7c99ce6671d7f4f0a6">uint16_t</a> <a class="el" href="structStacky_1_1ILinkedList.html">Stacky::ILinkedList</a>&lt; Item &gt;::Size </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -674,7 +640,9 @@ template&lt;class Item &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Gets the number of elements currently stored in the list. </p>
+<p>Destroys the linked list interface. </p>
+<p>Provides a virtual destructor to ensure proper destruction of derived linked list implementations through an interface pointer.</p>
+<p>Gets the number of elements currently stored in the list.</p>
 <dl class="section return"><dt>Returns</dt><dd>Current number of elements. </dd></dl>
 
 <p>Implemented in <a class="el" href="classStacky_1_1BasicLinkedList.html#a7515e4568364c739b573516c3756710a">Stacky::BasicLinkedList&lt; Item &gt;</a>, and <a class="el" href="classStacky_1_1BasicLinkedList.html#a7515e4568364c739b573516c3756710a">Stacky::BasicLinkedList&lt; BucketItem &gt;</a>.</p>

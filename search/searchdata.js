@@ -3,11 +3,12 @@ var indexSectionsWithContent =
   0: ":abcdefghiklmnopstuv~",
   1: "abdfghils",
   2: "s",
-  3: "aghls",
+  3: "aghlps",
   4: "abcdefghilnopst~",
   5: "kmnpsv",
   6: "bdfiklsuv",
-  7: ":bdh"
+  7: ":bdh",
+  8: "s"
 };
 
 var indexSectionNames =
@@ -19,7 +20,8 @@ var indexSectionNames =
   4: "functions",
   5: "variables",
   6: "typedefs",
-  7: "related"
+  7: "related",
+  8: "defines"
 };
 
 var indexSectionLabels =
@@ -31,6 +33,7 @@ var indexSectionLabels =
   4: "Functions",
   5: "Variables",
   6: "Typedefs",
-  7: "Friends"
+  7: "Friends",
+  8: "Macros"
 };
 

@@ -8,5 +8,5 @@ var searchData=
   ['deleteandprev_5',['DeleteAndPrev',['../structStacky_1_1ILinkedList.html#a37726e69b49e945e891204264148ea2a',1,'Stacky::ILinkedList::DeleteAndPrev()'],['../classStacky_1_1BasicLinkedList.html#a669aa2b76f6499ab0195f8e320d5a0ff',1,'Stacky::BasicLinkedList::DeleteAndPrev()']]],
   ['deletehead_6',['DeleteHead',['../structStacky_1_1ILinkedList.html#a69ce1a650bb5060fc9bab5622eabe2b3',1,'Stacky::ILinkedList::DeleteHead()'],['../classStacky_1_1BasicLinkedList.html#a7e3934f7d3084f6891bf955ca61576e6',1,'Stacky::BasicLinkedList::DeleteHead()']]],
   ['deletetail_7',['DeleteTail',['../structStacky_1_1ILinkedList.html#a114a532c4e25661d9a4390664e1531ef',1,'Stacky::ILinkedList::DeleteTail()'],['../classStacky_1_1BasicLinkedList.html#aefe38e6ccd11e35341251a5d6b81576e',1,'Stacky::BasicLinkedList::DeleteTail()']]],
-  ['double_5ft_8',['double_t',['../StdInt_8h.html#a8b0daa9c087aab901d5a05c155b62581',1,'StdInt.h']]]
+  ['double_5ft_8',['double_t',['../Platform_8h.html#a8b0daa9c087aab901d5a05c155b62581',1,'Platform.h']]]
 ];
