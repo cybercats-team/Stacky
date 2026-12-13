@@ -185,7 +185,7 @@ public:
 
         const uint8_t cell_to_free = static_cast<uint8_t>(
             (static_cast<uint32_t>(rnd) * m_allocated) / 0x10000UL
-            );
+        );
 
         // Count allocated elements while traversing the pool.
         uint8_t cells_visited = 0;
