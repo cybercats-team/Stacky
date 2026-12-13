@@ -6,6 +6,7 @@
   <Folder Name="/examples/">
     <File Path="examples/example1.cpp" />
     <File Path="examples/example2.cpp" />
+    <File Path="examples/example3.cpp" />
     <File Path="examples/Makefile" />
     <File Path="examples/Readme.md" />
   </Folder>

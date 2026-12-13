@@ -21,6 +21,7 @@
   *
   * Stacky::ArrayView is used to manage the active LED region without
   * dynamic memory allocation.
+  * 
   * Stacky - A lightweight container library for embedded projects.
   *
   * Copyright (C) 2026 cybercats-team <alexcyberneticist@gmail.com>.
@@ -141,7 +142,7 @@ private:
 int main(void) {
     // Obtain the statically allocated animation instance.
     // No dynamic heap allocation is involved.
-    auto& animation = Stacky::Global<Pulsar>::Get();
+    auto& pulsar = Stacky::Global<Pulsar>::Get();
 
     // Disable USART0 so PD0 and PD1 can be used as GPIO pins.
     UCSR0B = 0;
@@ -150,9 +151,9 @@ int main(void) {
     DDRD = 0xFF;
 
     while (1) {
-        PORTD = animation;       // Display the current animation frame.
+        PORTD = pulsar;       // Display the current animation frame.
         _delay_ms(500);          // Hold the frame for 500 ms.
-        animation.NextTick();    // Advance to the next frame.
+        pulsar.NextTick();    // Advance to the next frame.
     }
 
     return 0; // Never reached in normal bare-metal operation.
