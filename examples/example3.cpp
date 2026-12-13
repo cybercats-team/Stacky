@@ -1,4 +1,6 @@
-#define F_CPU 16000000UL // CPU clock frequency (must match the hardware clock configuration)
+#ifndef F_CPU
+#define F_CPU 16000000UL
+#endif
 
 #include <avr/io.h>
 #include <stdint.h>
@@ -267,7 +269,7 @@ int main(void) {
     // Configure all eight pins of Port D as outputs.
     DDRD = 0xFF;
 
-    while (1) {
+    for (;;) {
         PORTD = visualizer;       // Display the current allocation state.
         _delay_ms(500);           // Hold the current state for 500 ms.
         visualizer.NextTick();    // Perform the next allocation operation.

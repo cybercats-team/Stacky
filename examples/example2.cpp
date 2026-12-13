@@ -1,4 +1,6 @@
-#define F_CPU 16000000UL // 16 MHz external crystal clock frequency (required by <util/delay.h>)
+#ifndef F_CPU
+#define F_CPU 16000000UL
+#endif
 
 #include <avr/io.h>
 #include <util/delay.h>
@@ -150,7 +152,7 @@ int main(void) {
     // Configure all eight pins of Port D as outputs.
     DDRD = 0xFF;
 
-    while (1) {
+    for (;;) {
         PORTD = pulsar;       // Display the current animation frame.
         _delay_ms(500);          // Hold the frame for 500 ms.
         pulsar.NextTick();    // Advance to the next frame.

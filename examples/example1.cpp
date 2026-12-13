@@ -1,4 +1,6 @@
-#define F_CPU 16000000UL // 16 MHz external crystal clock frequency (required by <util/delay.h>)
+#ifndef F_CPU
+#define F_CPU 16000000UL
+#endif
 
 #include <avr/io.h>
 #include <util/delay.h>
@@ -89,7 +91,7 @@ int main(void) {
     // Configure all 8 pins of Port D (PD0..PD7 / Arduino Digital Pins 0..7) as outputs
     DDRD = 0xFF;
 
-    while (1) {
+    for (;;) {
         PORTD = bounce;    // Drive all 8 LEDs simultaneously via implicit uint8_t conversion
         _delay_ms(500);    // Hold current frame for 500 ms
         bounce.NextTick(); // Compute next LED position
