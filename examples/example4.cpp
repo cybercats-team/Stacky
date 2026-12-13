@@ -33,11 +33,10 @@
 #define F_CPU 16000000UL
 #endif
 
- // Enable bit reversal for boards with reversed physical LED order.
+// Enable bit reversal for boards with reversed physical LED order.
 #define STACKY_EXAMPLE4_REVERSE_BITS
 
 #include <avr/io.h>
-#include <stdint.h>
 #include <util/delay.h>
 
 #include <Stacky/LinkedList.h>

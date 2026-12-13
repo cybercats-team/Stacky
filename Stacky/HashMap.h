@@ -84,7 +84,7 @@ namespace Stacky {
              * Releases all remaining nodes through the configured
              * allocator.
              */
-            ~BucketList() override {
+            ~BucketList() {
                 this->Clear();
             }
 
