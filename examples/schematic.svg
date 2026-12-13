@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" role="img" aria-labelledby="title desc">
+  <title id="title">Arduino Pro Mini with eight LEDs</title>
+  <desc id="desc">A 5 volt USB socket powers an Arduino Pro Mini. Digital pins D0 through D7 each drive an LED through an individual 200 ohm current-limiting resistor. All LED cathodes return to common ground.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #203044; }
+      .title { font-size: 30px; font-weight: 700; letter-spacing: .2px; }
+      .subtitle { font-size: 15px; fill: #607086; }
+      .section { font-size: 13px; font-weight: 700; letter-spacing: 1.2px; fill: #64748b; }
+      .chiptext { fill: #ffffff; }
+      .label { font-size: 16px; font-weight: 600; }
+      .small { font-size: 13px; fill: #526277; }
+      .tiny { font-size: 11px; fill: #64748b; }
+      .pin { font-size: 14px; font-weight: 700; }
+      .wire { fill: none; stroke: #425466; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .power { fill: none; stroke: #d64a43; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .signal { fill: none; stroke: #267caa; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .ground { fill: none; stroke: #334155; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .board { fill: #f3f7f8; stroke: #35566b; stroke-width: 3; }
+      .component { fill: #ffffff; stroke: #334155; stroke-width: 2.5; }
+      .pad { fill: #d5e2e8; stroke: #35566b; stroke-width: 2; }
+      .node { fill: #334155; }
+      .led { fill: #fff8f0; stroke: #c44b35; stroke-width: 2.5; }
+      .ledarrow { fill: none; stroke: #c44b35; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .card { fill: #fbfcfd; stroke: #d9e2e8; stroke-width: 1.5; }
+    </style>
+    <marker id="arrowRed" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7" fill="none" stroke="#c44b35" stroke-width="1.2"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="980" fill="#ffffff"/>
+  <text x="64" y="66" class="title">Arduino Pro Mini · 8 LED outputs</text>
+  <text x="64" y="94" class="subtitle">USB-powered 5 V circuit · one 200 Ω current-limiting resistor per LED</text>
+  <line x1="64" y1="122" x2="1376" y2="122" stroke="#e5ebef" stroke-width="2"/>
+
+  <text x="76" y="205" class="section">USB POWER INPUT</text>
+  <text x="480" y="205" class="section">MICROCONTROLLER</text>
+  <text x="985" y="205" class="section">LED OUTPUTS · ACTIVE HIGH</text>
+
+  <!-- USB-A receptacle, used only as a 5 V power input -->
+  <rect x="76" y="255" width="274" height="365" rx="18" class="card"/>
+  <rect x="108" y="295" width="210" height="54" rx="12" fill="#e9eef2" stroke="#aebdc8" stroke-width="2"/>
+  <rect x="126" y="311" width="174" height="22" rx="5" fill="#cbd5dc"/>
+  <text x="213" y="382" text-anchor="middle" class="label">USB-A socket</text>
+  <text x="213" y="405" text-anchor="middle" class="small">5 V supply only</text>
+
+  <circle cx="128" cy="452" r="7" fill="#d64a43"/>
+  <text x="150" y="457" class="label">1 · VBUS</text>
+  <text x="150" y="476" class="tiny">+5 V</text>
+  <circle cx="128" cy="500" r="7" fill="#8b98a5"/>
+  <text x="150" y="505" class="label">2 · D−</text>
+  <text x="274" y="505" class="small">NC</text>
+  <circle cx="128" cy="548" r="7" fill="#8b98a5"/>
+  <text x="150" y="553" class="label">3 · D+</text>
+  <text x="274" y="553" class="small">NC</text>
+  <circle cx="128" cy="596" r="7" fill="#334155"/>
+  <text x="150" y="601" class="label">4 · GND</text>
+
+  <!-- USB power wiring -->
+  <path d="M350 452 H408 V300 H455" class="power"/>
+  <circle cx="408" cy="452" r="4.5" fill="#d64a43"/>
+  <path d="M350 596 H390 V720 H455" class="ground"/>
+  <circle cx="390" cy="596" r="4.5" class="node"/>
+
+  <!-- Arduino Pro Mini functional module -->
+  <rect x="480" y="235" width="420" height="520" rx="20" class="board"/>
+  <rect x="500" y="255" width="310" height="62" rx="10" fill="#e7f0f2" stroke="#c2d2d9" stroke-width="1.5"/>
+  <text x="655" y="282" text-anchor="middle" font-size="22" font-weight="700" fill="#24485b">ARDUINO PRO MINI</text>
+  <text x="655" y="303" text-anchor="middle" class="small">ATmega328P · 5 V / 16 MHz</text>
+
+  <!-- Simplified MCU package -->
+  <rect x="588" y="410" width="204" height="150" rx="10" fill="#253746" stroke="#172b3a" stroke-width="3"/>
+  <rect x="608" y="430" width="164" height="110" rx="5" fill="#344b5c" stroke="#718797" stroke-width="1.5"/>
+  <text x="690" y="478" text-anchor="middle" font-size="18" font-weight="700" class="chiptext">ATmega</text>
+  <text x="690" y="502" text-anchor="middle" font-size="18" font-weight="700" class="chiptext">328P</text>
+  <circle cx="624" cy="446" r="4" fill="#dbe4e9"/>
+  <g stroke="#8ea3b0" stroke-width="5" stroke-linecap="round">
+    <path d="M570 430 H588 M570 452 H588 M570 474 H588 M570 496 H588 M570 518 H588 M570 540 H588"/>
+    <path d="M792 430 H810 M792 452 H810 M792 474 H810 M792 496 H810 M792 518 H810 M792 540 H810"/>
+  </g>
+
+  <!-- Power pins on left side -->
+  <rect x="455" y="288" width="25" height="24" rx="4" class="pad"/>
+  <text x="445" y="282" text-anchor="end" class="pin" fill="#d64a43">VCC</text>
+  <path d="M455 300 H480" class="power"/>
+  <circle cx="455" cy="300" r="4.5" fill="#d64a43"/>
+
+  <rect x="455" y="708" width="25" height="24" rx="4" class="pad"/>
+  <text x="445" y="704" text-anchor="end" class="pin">GND</text>
+  <path d="M455 720 H480" class="ground"/>
+  <circle cx="455" cy="720" r="4.5" class="node"/>
+
+  <!-- Digital output pins D0-D7 -->
+  <g>
+    <rect x="900" y="288" width="25" height="24" rx="4" class="pad"/><text x="880" y="305" text-anchor="end" class="pin">D0 / RX</text>
+    <rect x="900" y="343" width="25" height="24" rx="4" class="pad"/><text x="880" y="360" text-anchor="end" class="pin">D1 / TX</text>
+    <rect x="900" y="398" width="25" height="24" rx="4" class="pad"/><text x="880" y="415" text-anchor="end" class="pin">D2</text>
+    <rect x="900" y="453" width="25" height="24" rx="4" class="pad"/><text x="880" y="470" text-anchor="end" class="pin">D3</text>
+    <rect x="900" y="508" width="25" height="24" rx="4" class="pad"/><text x="880" y="525" text-anchor="end" class="pin">D4</text>
+    <rect x="900" y="563" width="25" height="24" rx="4" class="pad"/><text x="880" y="580" text-anchor="end" class="pin">D5</text>
+    <rect x="900" y="618" width="25" height="24" rx="4" class="pad"/><text x="880" y="635" text-anchor="end" class="pin">D6</text>
+    <rect x="900" y="673" width="25" height="24" rx="4" class="pad"/><text x="880" y="690" text-anchor="end" class="pin">D7</text>
+  </g>
+
+  <!-- LED branch 0 -->
+  <path d="M925 300 H1005" class="signal"/>
+  <rect x="1005" y="288" width="78" height="24" rx="2" class="component"/>
+  <text x="1044" y="279" text-anchor="middle" class="small">200 Ω</text>
+  <path d="M1083 300 H1136" class="signal"/>
+  <polygon points="1140,286 1140,314 1170,300" class="led"/>
+  <path d="M1175 283 V317 M1175 300 H1285" class="wire"/>
+  <path d="M1151 280 L1166 265 M1158 265 L1166 265 L1166 273 M1166 292 L1181 277 M1173 277 L1181 277 L1181 285" class="ledarrow"/>
+  <text x="1210" y="279" class="small">LED 1</text>
+
+  <!-- LED branch 1 -->
+  <path d="M925 355 H1005" class="signal"/>
+  <rect x="1005" y="343" width="78" height="24" rx="2" class="component"/>
+  <text x="1044" y="334" text-anchor="middle" class="small">200 Ω</text>
+  <path d="M1083 355 H1136" class="signal"/>
+  <polygon points="1140,341 1140,369 1170,355" class="led"/>
+  <path d="M1175 338 V372 M1175 355 H1285" class="wire"/>
+  <path d="M1151 335 L1166 320 M1158 320 L1166 320 L1166 328 M1166 347 L1181 332 M1173 332 L1181 332 L1181 340" class="ledarrow"/>
+  <text x="1210" y="334" class="small">LED 2</text>
+
+  <!-- LED branch 2 -->
+  <path d="M925 410 H1005" class="signal"/>
+  <rect x="1005" y="398" width="78" height="24" rx="2" class="component"/>
+  <text x="1044" y="389" text-anchor="middle" class="small">200 Ω</text>
+  <path d="M1083 410 H1136" class="signal"/>
+  <polygon points="1140,396 1140,424 1170,410" class="led"/>
+  <path d="M1175 393 V427 M1175 410 H1285" class="wire"/>
+  <path d="M1151 390 L1166 375 M1158 375 L1166 375 L1166 383 M1166 402 L1181 387 M1173 387 L1181 387 L1181 395" class="ledarrow"/>
+  <text x="1210" y="389" class="small">LED 3</text>
+
+  <!-- LED branch 3 -->
+  <path d="M925 465 H1005" class="signal"/>
+  <rect x="1005" y="453" width="78" height="24" rx="2" class="component"/>
+  <text x="1044" y="444" text-anchor="middle" class="small">200 Ω</text>
+  <path d="M1083 465 H1136" class="signal"/>
+  <polygon points="1140,451 1140,479 1170,465" class="led"/>
+  <path d="M1175 448 V482 M1175 465 H1285" class="wire"/>
+  <path d="M1151 445 L1166 430 M1158 430 L1166 430 L1166 438 M1166 457 L1181 442 M1173 442 L1181 442 L1181 450" class="ledarrow"/>
+  <text x="1210" y="444" class="small">LED 4</text>
+
+  <!-- LED branch 4 -->
+  <path d="M925 520 H1005" class="signal"/>
+  <rect x="1005" y="508" width="78" height="24" rx="2" class="component"/>
+  <text x="1044" y="499" text-anchor="middle" class="small">200 Ω</text>
+  <path d="M1083 520 H1136" class="signal"/>
+  <polygon points="1140,506 1140,534 1170,520" class="led"/>
+  <path d="M1175 503 V537 M1175 520 H1285" class="wire"/>
+  <path d="M1151 500 L1166 485 M1158 485 L1166 485 L1166 493 M1166 512 L1181 497 M1173 497 L1181 497 L1181 505" class="ledarrow"/>
+  <text x="1210" y="499" class="small">LED 5</text>
+
+  <!-- LED branch 5 -->
+  <path d="M925 575 H1005" class="signal"/>
+  <rect x="1005" y="563" width="78" height="24" rx="2" class="component"/>
+  <text x="1044" y="554" text-anchor="middle" class="small">200 Ω</text>
+  <path d="M1083 575 H1136" class="signal"/>
+  <polygon points="1140,561 1140,589 1170,575" class="led"/>
+  <path d="M1175 558 V592 M1175 575 H1285" class="wire"/>
+  <path d="M1151 555 L1166 540 M1158 540 L1166 540 L1166 548 M1166 567 L1181 552 M1173 552 L1181 552 L1181 560" class="ledarrow"/>
+  <text x="1210" y="554" class="small">LED 6</text>
+
+  <!-- LED branch 6 -->
+  <path d="M925 630 H1005" class="signal"/>
+  <rect x="1005" y="618" width="78" height="24" rx="2" class="component"/>
+  <text x="1044" y="609" text-anchor="middle" class="small">200 Ω</text>
+  <path d="M1083 630 H1136" class="signal"/>
+  <polygon points="1140,616 1140,644 1170,630" class="led"/>
+  <path d="M1175 613 V647 M1175 630 H1285" class="wire"/>
+  <path d="M1151 610 L1166 595 M1158 595 L1166 595 L1166 603 M1166 622 L1181 607 M1173 607 L1181 607 L1181 615" class="ledarrow"/>
+  <text x="1210" y="609" class="small">LED 7</text>
+
+  <!-- LED branch 7 -->
+  <path d="M925 685 H1005" class="signal"/>
+  <rect x="1005" y="673" width="78" height="24" rx="2" class="component"/>
+  <text x="1044" y="664" text-anchor="middle" class="small">200 Ω</text>
+  <path d="M1083 685 H1136" class="signal"/>
+  <polygon points="1140,671 1140,699 1170,685" class="led"/>
+  <path d="M1175 668 V702 M1175 685 H1285" class="wire"/>
+  <path d="M1151 665 L1166 650 M1158 650 L1166 650 L1166 658 M1166 677 L1181 662 M1173 662 L1181 662 L1181 670" class="ledarrow"/>
+  <text x="1210" y="664" class="small">LED 8</text>
+
+  <!-- Common ground return for all LEDs, tied to Pro Mini GND and USB GND -->
+  <path d="M1285 300 V820 H440 V720 H455" class="ground"/>
+  <circle cx="1285" cy="820" r="5" class="node"/>
+  <circle cx="440" cy="720" r="5" class="node"/>
+  <text x="1305" y="818" class="label">GND</text>
+
+  <!-- Net and wiring annotations -->
+  <rect x="76" y="862" width="1288" height="78" rx="12" class="card"/>
+  <text x="100" y="891" class="label">Connection notes</text>
+  <text x="100" y="916" class="small">USB VBUS → VCC; USB GND → Pro Mini GND and the common LED return. USB D− / D+ are not connected.</text>
+  <text x="785" y="891" class="label">LED polarity</text>
+  <text x="785" y="916" class="small">D0–D7 → 200 Ω → LED anode; LED cathode → GND. Output HIGH turns the LED on.</text>
+
+  <text x="76" y="962" class="tiny">Use the 5 V / 16 MHz Pro Mini version. D0 (RX) and D1 (TX) are UART pins and may be affected by the attached LEDs.</text>
+</svg>

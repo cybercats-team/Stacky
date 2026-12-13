@@ -22,7 +22,7 @@ Bare-metal C++11 firmware examples for AVR microcontrollers (default: **ATmega32
 
 2. **Grant serial port permissions** (avoids running `make flash` with `sudo`):
    ```bash
-   sudo usermod -aG dialout \$USER
+   sudo usermod -aG dialout $USER
    ```
    Log out and log back in (or reboot) for the group change to take effect.
 
@@ -39,7 +39,7 @@ Bare-metal C++11 firmware examples for AVR microcontrollers (default: **ATmega32
    ```bash
    sudo apt update
    sudo apt install gcc-avr binutils-avr avr-libc avrdude make
-   sudo usermod -aG dialout \$USER
+   sudo usermod -aG dialout $USER
    ```
    Restart WSL from **Windows PowerShell** so the `dialout` group membership takes effect:
    ```powershell
@@ -145,3 +145,13 @@ You can override any parameter directly on the command line:
   * Confirm your user is in the `dialout` group (`groups $USER`) and restart your login session (or run `wsl --shutdown` on Windows).
 * **USB device disappears in WSL after board reset:**
   * Some USB-to-Serial bridges momentarily re-enumerate on reset. Re-run `usbipd attach --wsl --busid <BUSID>` in PowerShell (or add `--auto-attach` when attaching: `usbipd attach --wsl --auto-attach --busid <BUSID>`).
+
+---
+
+## Hardware Schematic
+
+The following schematic shows an **Arduino Pro Mini (5 V, 16 MHz)** powered from a USB socket. Eight LEDs are connected to digital pins **D0–D7**, each through its own **200 Ω current-limiting resistor**. The LED cathodes share the common ground with the Pro Mini.
+
+![Arduino Pro Mini with eight LEDs](schematic.svg)
+
+> **Note:** D0 and D1 are also the UART RX/TX pins. The USB socket in this schematic provides power only; its D+ and D− data lines are not connected. Check the ATmega328P I/O and aggregate current limits when driving multiple LEDs simultaneously.

@@ -3,7 +3,7 @@
 #-------------------------------------------------
 PROJECT_NAME           = "Stacky"
 PROJECT_BRIEF          = "Lightweight static container library for embedded projects"
-PROJECT_NUMBER         = 1.0
+PROJECT_NUMBER         = 1.0.1
 OUTPUT_DIRECTORY       = docs
 
 #-------------------------------------------------
